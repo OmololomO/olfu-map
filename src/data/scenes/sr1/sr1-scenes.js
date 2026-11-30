@@ -4,7 +4,7 @@ import sr1Floor3 from "./sr1-floor3"
 import sr1Floor4 from "./sr1-floor4"
 import sr1Floor5 from "./sr1-floor5"
 
-const sr1Scenes = {
+const scenes = {
   ...sr1Floor1,
   ...sr1Floor2,
   ...sr1Floor3,
@@ -12,4 +12,4 @@ const sr1Scenes = {
   ...sr1Floor5,
 };
 
-export default sr1Scenes;
+export default scenes;

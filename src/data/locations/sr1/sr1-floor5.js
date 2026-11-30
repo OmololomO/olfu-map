@@ -1,5 +1,3 @@
-import "../../pins.css";
-
 const sr1Floor5 = {
 
 };

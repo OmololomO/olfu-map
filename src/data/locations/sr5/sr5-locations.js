@@ -1,4 +1,3 @@
-import "../../pins.css";
 import sr5Floor1 from "./sr5-floor1";
 import sr5Floor2 from "./sr5-floor2";
 import sr5Floor3 from "./sr5-floor3";

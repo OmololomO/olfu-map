@@ -18,7 +18,6 @@ const scenes = {
   //   ],
   // },
 
-  // Floor 1
   "Canteen": {
     title: "Canteen",
     description: "",
@@ -51,11 +50,6 @@ const scenes = {
     ],
   },
 
-
-  // Floor 2
-  // Floor 3
-  // Floor 4
-  // Floor 5
 };
 
 export default scenes;

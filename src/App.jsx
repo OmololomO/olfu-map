@@ -13,7 +13,7 @@ import { FLOOR_MAPS, BUILDING_MAPS } from "./data/floors";
 function App() {
   const [sceneId, setSceneId] = useState("1"); // Current Scene(Starting at Scene ID 1)
   const [view, setView] = useState("map"); // Starting View("tour" or "map")
-  const [floor, setFloor] = useState(1); // Current Floor(Starting at Floor 1)
+  const [floor, setFloor] = useState(null); // Current Floor
   const [mapBuilding, setMapBuilding] = useState("Outside");
   const [mapFocus, setMapFocus] = useState(null);
   const [selectedInfo, setSelectedInfo] = useState(null);
@@ -39,6 +39,7 @@ function App() {
     if (sceneFloor) setFloor(sceneFloor);
   }, [sceneId]);
 
+  // Go To Scene In Tour Mode
   function goToScene(id) {
     setSceneId(id);
     setSelectedInfo(null);

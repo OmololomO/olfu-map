@@ -1,5 +1,3 @@
-import "../../pins.css";
-
 const sr2Floor1 = {
   "L21": {
     locationType: "facility",
