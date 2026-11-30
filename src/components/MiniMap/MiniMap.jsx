@@ -7,6 +7,7 @@ import { FLOORS, FLOOR_MAPS, BUILDING_MAPS } from "../../data/floors";
 
 export default function MiniMap({
   scenes,
+  locations,
   floor,
   building,
   onFloorChange,
@@ -83,13 +84,13 @@ export default function MiniMap({
 
             <MapPins
               scenes={scenes}
+              locations={locations}
               activeId={startingSceneID}
               floor={floor}
               building={building}
               zoom={view.zoom}
               dragged={dragged}
               onPinClick={onPinClick}
-              showLabels={false}
               devMode={devMode}
             />
           </div>

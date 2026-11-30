@@ -98,7 +98,7 @@ const sr1Floor1 = {
       },
        {
         type: "info",
-        text: "Men'sRestrooms",
+        text: "Men's Restrooms",
         cssClass: "hotspot-pin men-restroom",
         pitch: 3.3,
         yaw: 179,
