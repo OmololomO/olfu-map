@@ -1,8 +1,9 @@
 import { useState } from "react";
 import "./SearchBar.css";
 
-export default function SearchBar({ scenes, onSelect }) {
+export default function SearchBar({ locations, onSelect }) {
   const [query, setQuery] = useState("");
+
   function highlightMatch(text, search) {
     const trimmedSearch = search.trim();
 
@@ -21,30 +22,8 @@ export default function SearchBar({ scenes, onSelect }) {
     );
   }
 
-  const results = Object.entries(scenes).filter(
-    ([id, scene], index, entries) => {
-      if (
-        !["facility", "room"].includes(scene.sceneType) ||
-        !scene.title?.trim().toLowerCase().includes(query.trim().toLowerCase())
-      ) {
-        return false;
-      }
-
-      // Show only one search result per facility in each building
-      if (scene.sceneType === "facility") {
-        const firstMatch = entries.find(
-          ([otherId, otherScene]) =>
-            otherScene.sceneType === "facility" &&
-            otherScene.building === scene.building &&
-            otherScene.title?.trim().toLowerCase() ===
-              scene.title.trim().toLowerCase(),
-        );
-
-        return firstMatch?.[0] === id;
-      }
-
-      return true;
-    },
+  const results = Object.entries(locations).filter(([, location]) =>
+    location.title?.trim().toLowerCase().includes(query.trim().toLowerCase()),
   );
 
   function handleSearch() {
@@ -89,7 +68,7 @@ export default function SearchBar({ scenes, onSelect }) {
       {query.trim() && (
         <div className="search-results">
           {results.length > 0 ? (
-            results.slice(0, 6).map(([id, scene]) => (
+            results.slice(0, 6).map(([id, location]) => (
               <button
                 key={id}
                 type="button"
@@ -98,7 +77,7 @@ export default function SearchBar({ scenes, onSelect }) {
                   setQuery("");
                 }}
               >
-                {highlightMatch(scene.title, query)}
+                {highlightMatch(location.title, query)}
               </button>
             ))
           ) : (

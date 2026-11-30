@@ -2,7 +2,7 @@ import "../../pins.css";
 
 const sr4Floor1 = {
       "S41": {
-    sceneType: "facility",
+    
     title: "SR4 Library",
     description: "",
     panorama: "/panoramas/SR4/Floor1/B4-GF-LRC-NAV01.jpg",
@@ -46,7 +46,7 @@ const sr4Floor1 = {
   },
 
   "S42": {
-    sceneType: "facility",
+    
     title: "SR4 Library",
     description: "",
     panorama: "/panoramas/SR4/Floor1/B4-GF-LRC-NAV02.jpg",
@@ -90,7 +90,7 @@ const sr4Floor1 = {
   },
 
   "S43": {
-    sceneType: "navigation",
+    
     title: "S43",
     description: "",
     panorama: "/panoramas/SR4/Floor1/B4-GF-NAV01.jpg",

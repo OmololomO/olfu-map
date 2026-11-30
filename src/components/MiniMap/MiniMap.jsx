@@ -44,7 +44,7 @@ export default function MiniMap({
       ? centerScene?.map
       : centerScene?.buildingMap;
 
-  const { viewportRef, contentRef, contentStyle, view, dragged, bind, zoomBy } =
+  const { viewportRef, contentRef, contentStyle, view, dragged, bind, zoomBy, focusOn } =
     usePanZoom({
       zoomOutLimit: 1,
       zoomInLimit: 8,

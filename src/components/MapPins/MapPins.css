@@ -31,6 +31,7 @@
 
 /* Facility and room markers */
 .location-marker {
+  --marker-color: #000000; /* Default Color of Marker */
   position: absolute;
   display: flex;
   align-items: center;
@@ -43,8 +44,15 @@
   z-index: 2;
 }
 
+/* Marker Colors */
+.facility-marker { --marker-color: #963d32; }
+.room-marker     { --marker-color: #397a56; }
+.restroom-marker { --marker-color: #3103ff; }
+
+
 /* Icon */
 .location-icon {
+  background: var(--marker-color);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -62,18 +70,11 @@
   height: 14px;
 }
 
-/* Facility */
-.facility-marker .location-icon {
-  background: #963d32;
-}
-
-/* Room */
-.room-marker .location-icon {
-  background: #397a56;
-}
 
 /* Labels */
 .location-label {
+  position: absolute;
+  left: 28px;  
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -83,15 +84,11 @@
 .location-name {
   padding: 3px 6px;
   border-radius: 4px;
-  background: #963d32;
+  background: var(--marker-color);
   color: #fff;
   font-size: 0.65rem;
   font-weight: 600;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
-}
-
-.room-marker .location-name {
-  background: #397a56;
 }
 
 .location-description {
@@ -111,14 +108,6 @@
 
 
 /* Developer Mode pins */
-.pin.dev-pin,
-.pin.dev-pin.active {
-  background: #1565c0;
-  width: 14px;
-  height: 14px;
-  z-index: 5;
-}
-
 .dev-pin-label {
   position: absolute;
   left: 100%;

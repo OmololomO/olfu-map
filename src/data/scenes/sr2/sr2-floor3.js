@@ -2,7 +2,7 @@ import "../../pins.css";
 
 const sr2Floor3 = {
   "B2-F3-NAV-01": {
-    sceneType: "navigation",
+    
     title: "B2-F3-NAV-01",
     description: "",
     panorama: "/panoramas/SR2/Floor3/B2-F3-NAV-01.jpg",
@@ -62,7 +62,7 @@ const sr2Floor3 = {
   },
   
   "B2-F3-NAV-02": {
-    sceneType: "navigation",
+    
     title: "B2-F3-NAV-02",
     description: "",
     panorama: "/panoramas/SR2/Floor3/B2-F3-NAV-02.jpg",
@@ -132,7 +132,7 @@ const sr2Floor3 = {
   },
 
   "B2-F3-NAV-03": {
-    sceneType: "navigation",
+    
     title: "B2-F3-NAV-03",
     description: "",
     panorama: "/panoramas/SR2/Floor3/B2-F3-NAV-03.jpg",
@@ -200,7 +200,7 @@ const sr2Floor3 = {
   },
 
   "B2-F3-NAV-04": {
-    sceneType: "navigation",
+    
     title: "B2-F3-NAV-04",
     description: "",
     panorama: "/panoramas/SR2/Floor3/B2-F3-NAV-04.jpg",
@@ -252,7 +252,7 @@ const sr2Floor3 = {
   },
 
   "B2-F3-NAV-05": {
-    sceneType: "navigation",
+    
     title: "B2-F3-NAV-05",
     description: "",
     panorama: "/panoramas/SR2/Floor3/B2-F3-NAV-05.jpg",
@@ -296,7 +296,7 @@ const sr2Floor3 = {
   },
 
   "B2-F3-NAV-06": {
-    sceneType: "navigation",
+    
     title: "B2-F3-NAV-06",
     description: "",
     panorama: "/panoramas/SR2/Floor3/B2-F3-NAV-06.jpg",
@@ -340,7 +340,7 @@ const sr2Floor3 = {
   },
 
   "B2-F3-NAV-07": {
-    sceneType: "navigation",
+    
     title: "B2-F3-NAV-07",
     description: "",
     panorama: "/panoramas/SR2/Floor3/B2-F3-NAV-07.jpg",
@@ -394,7 +394,7 @@ const sr2Floor3 = {
   },
 
   "B2-F3-NAV-08": {
-    sceneType: "navigation",
+    
     title: "B2-F3-NAV-08",
     description: "",
     panorama: "/panoramas/SR2/Floor3/B2-F3-NAV-08.jpg",

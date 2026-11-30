@@ -46,7 +46,7 @@ const sr3Floor1 = {
   },
 
   "S31": {
-    sceneType: "navigation",
+    
     title: "S31",
     description: "",
     panorama: "/panoramas/SR3/Floor1/S31.jpg",
@@ -101,7 +101,7 @@ const sr3Floor1 = {
   },
 
   "S32": {
-    sceneType: "navigation",
+    
     title: "S32",
     description: "",
     panorama: "/panoramas/SR3/Floor1/S32.jpg",
@@ -145,7 +145,7 @@ const sr3Floor1 = {
   },
 
   "S33": {
-    sceneType: "navigation",
+    
     title: "S33",
     description: "",
     panorama: "/panoramas/SR3/Floor1/S33.jpg",
@@ -207,7 +207,7 @@ const sr3Floor1 = {
   },
 
   "S34": {
-    sceneType: "navigation",
+    
     title: "S34",
     description: "",
     panorama: "/panoramas/SR3/Floor1/S34.jpg",
@@ -269,7 +269,7 @@ const sr3Floor1 = {
   },
 
   "S35": {
-    sceneType: "navigation",
+    
     title: "S35",
     description: "",
     panorama: "/panoramas/SR3/Floor1/S35.jpg",
@@ -323,7 +323,7 @@ const sr3Floor1 = {
   },
 
   "S36": {
-    sceneType: "navigation",
+    
     title: "S36",
     description: "",
     panorama: "/panoramas/SR3/Floor1/S36.jpg",
@@ -357,7 +357,7 @@ const sr3Floor1 = {
   },
 
   "S37": {
-    sceneType: "navigation",
+    
     title: "S37",
     description: "",
     panorama: "/panoramas/SR3/Floor1/S37.jpg",
@@ -401,7 +401,7 @@ const sr3Floor1 = {
   },
 
   "S38": {
-    sceneType: "navigation",
+    
     title: "S38",
     description: "",
     panorama: "/panoramas/SR3/Floor1/S38.jpg",
@@ -425,7 +425,7 @@ const sr3Floor1 = {
   },
 
   "S39": {
-    sceneType: "navigation",
+    
     title: "S39",
     description: "",
     panorama: "/panoramas/SR3/Floor1/S39.jpg",

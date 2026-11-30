@@ -2,18 +2,21 @@ import "./MapPins.css";
 
 export default function MapPins({
   scenes,
+  locations = {},
   activeId,
   floor,
   building,
   zoom,
+  scenePinMinZoom = 0, // scene pins only show at this zoom or higher (0 = always)
   dragged,
   onPinClick,
-  showLabels = false,
+  onLocationClick, // The description will appear in the MapViewer, currently not implemented yet
   devMode = false,
 }) {
-  const entries = Object.entries(scenes);
 
-  return entries.map(([id, s]) => {
+  // Pins for panoramas (scenes)
+  const scenePins = Object.entries(scenes).map(([id, s]) => {
+    if (!devMode && zoom < scenePinMinZoom) return null;
     if (s.floor !== floor) return null;
 
     // Show only the selected building's scenes
@@ -31,82 +34,52 @@ export default function MapPins({
 
     if (!pinPosition) return null;
 
-    const cleanTitle = s.title?.trim();
+    return (
+      <button
+        key={`scene-${id}`}
+        type="button"
+        className={`pin ${id === activeId ? "active" : ""}`}
+        style={{
+          left: `${pinPosition.x}%`,
+          top: `${pinPosition.y}%`,
+          transform: `translate(-50%, -50%) scale(${1 / zoom})`,
+        }}
+        title={devMode ? id : undefined}
+        onClick={() => {
+          if (!dragged.current) onPinClick(id);
+        }}
+      >
+        {/* DEVELOPER MODE: label every scene pin with its ID */}
+        {devMode && <span className="dev-pin-label">{id}</span>}
+      </button>
+    );
+  });
 
-    // DEVELOPER MODE: Show every scene as a blue pin with its ID
-    if (devMode) {
-      return (
-        <button
-          key={id}
-          type="button"
-          className="pin dev-pin"
-          style={{
-            left: `${pinPosition.x}%`,
-            top: `${pinPosition.y}%`,
-            transform: `translate(-50%, -50%) scale(${1 / zoom})`,
-          }}
-          title={id}
-          onClick={() => {
-            if (!dragged.current) onPinClick(id);
-          }}
-        >
-          <span className="dev-pin-label">{id}</span>
-        </button>
-      );
-    }
-
-    // NORMAL MODE: Navigation pins show no name
-    if (s.sceneType === "navigation") {
-      return (
-        <button
-          key={id}
-          type="button"
-          className={`pin ${id === activeId ? "active" : ""}`}
-          style={{
-            left: `${pinPosition.x}%`,
-            top: `${pinPosition.y}%`,
-            transform: `translate(-50%, -50%) scale(${1 / zoom})`,
-          }}
-          onClick={() => {
-            if (!dragged.current) onPinClick(id);
-          }}
-        />
-      );
-    }
-
-    // Only facilities and rooms get location markers in normal mode
-    if (!["facility", "room"].includes(s.sceneType)) {
+  // Pins for locations
+  const locationPins = Object.entries(locations).map(([id, loc]) => {
+    if (loc.floor !== floor || !loc.map) return null;
+    
+    if (
+      building !== "Outside" &&
+      building !== "Canteen" &&
+      loc.building !== building
+    ) {
       return null;
     }
 
-    // Prevent duplicate facility markers
-    if (s.sceneType === "facility") {
-      const firstFacility = entries.find(([otherId, other]) => {
-        const sameFacility =
-          other.sceneType === "facility" &&
-          other.floor === s.floor &&
-          other.building === s.building &&
-          other.title?.trim().toLowerCase() === cleanTitle?.toLowerCase();
+    const cleanTitle = loc.title?.trim();
+    const isFacility = loc.locationType === "facility";
+    // Use the correct position for the current map
+    const pinPosition =
+      building === "Outside" || building === "Canteen" ? loc.map : loc.buildingMap;
 
-        const hasPosition =
-          building === "Outside" || building === "Canteen"
-            ? other.map
-            : other.buildingMap;
-
-        return sameFacility && hasPosition;
-      });
-
-      if (firstFacility?.[0] !== id) return null;
-    }
-
-    const markerClass =
-      s.sceneType === "facility" ? "facility-marker" : "room-marker";
+    if (!pinPosition) return null;
 
     return (
       <button
-        key={id}
+        key={`location-${id}`}
         type="button"
-        className={`location-marker ${markerClass}`}
+        className={`location-marker ${loc.locationType}-marker`}
         style={{
           left: `${pinPosition.x}%`,
           top: `${pinPosition.y}%`,
@@ -114,11 +87,11 @@ export default function MapPins({
         }}
         title={cleanTitle || undefined}
         onClick={() => {
-          if (!dragged.current) onPinClick(id);
+          if (!dragged.current) onLocationClick?.(id, loc);
         }}
       >
         <span className="location-icon">
-          {s.sceneType === "facility" ? (
+          {isFacility ? (
             <svg
               viewBox="0 0 24 24"
               width="23"
@@ -152,13 +125,16 @@ export default function MapPins({
         {zoom >= 1.5 && (
           <span className="location-label">
             <span className="location-name">{cleanTitle || id}</span>
-
-            {s.description?.trim() && (
-              <span className="location-description">{s.description}</span>
-            )}
           </span>
         )}
       </button>
     );
   });
+
+  return (
+    <>
+      {scenePins}
+      {locationPins}
+    </>
+  );
 }

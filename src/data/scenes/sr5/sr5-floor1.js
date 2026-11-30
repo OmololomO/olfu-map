@@ -2,7 +2,7 @@ import "../../pins.css";
 
 const sr5Floor1 = {
   "S51": {
-    sceneType: "navigation",
+    
     title: "S51",
     description: "",
     panorama: "/panoramas/SR5/Floor1/B5-GF-NAV01.jpg",

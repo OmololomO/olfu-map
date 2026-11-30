@@ -6,6 +6,7 @@ import InfoCard from "./components/InfoCard/InfoCard";
 import MiniMap from "./components/MiniMap/MiniMap";
 import SearchBar from "./components/SearchBar/SearchBar";
 import scenes from "./data/scenes";
+import locations from "./data/locations"
 import "./App.css";
 import { FLOOR_MAPS, BUILDING_MAPS } from "./data/floors";
 
@@ -14,6 +15,7 @@ function App() {
   const [view, setView] = useState("map"); // Starting View("tour" or "map")
   const [floor, setFloor] = useState(1); // Current Floor(Starting at Floor 1)
   const [mapBuilding, setMapBuilding] = useState("Outside");
+  const [mapFocus, setMapFocus] = useState(null);
   const [selectedInfo, setSelectedInfo] = useState(null);
   const [devMode, setDevMode] = useState(false);
   const info = selectedInfo?.sceneId === sceneId ? selectedInfo : null;
@@ -43,6 +45,16 @@ function App() {
     setView("tour");
   }
 
+  // Go To Map & Focus View on Location
+  function focusLocation(id) {
+    const location = locations[id];
+    if (!location?.map) return;
+    setFloor(location.floor);
+    setView("map");
+    setMapFocus({ x: location.map.x, y: location.map.y, zoom: 5 });
+    setSelectedInfo(id)
+  }
+
   return (
     <div className="d-flex flex-column vh-100">
       {/* Navigation Bar */}
@@ -50,7 +62,7 @@ function App() {
         {/* Website Logo & Name */}
         <div className="d-flex align-items-center gap-2">
           <img src="/website_logo.png" alt="" height="32" />
-          <span className="brand fs-5">OLFU MAP</span>
+          <span className="brand fs-5">FATIMAP</span>
         </div>
 
         {/* Tour/Map Buttons */}
@@ -99,6 +111,7 @@ function App() {
 
             <MiniMap
               scenes={scenes}
+              locations={locations}
               floor={floor}
               building={currentBuilding}
               mapSrc={mapSrc}
@@ -111,17 +124,20 @@ function App() {
         ) : (
           <MapViewer
             scenes={scenes}
+            locations={locations}
             floor={floor}
             building={activeMapBuilding}
             mapSrc={mapSrc}
             onFloorChange={setFloor}
             startingSceneID={sceneId}
             onPinClick={goToScene}
+            onLocationClick={focusLocation}
             devMode={devMode}
+            focus={mapFocus}
           />
         )}
 
-        <SearchBar scenes={scenes} onSelect={goToScene} />
+        <SearchBar locations={locations} onSelect={focusLocation} />
       </main>
     </div>
   );

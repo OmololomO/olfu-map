@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import usePanZoom from "../../utils/usePanZoom";
 import MapPins from "../MapPins/MapPins";
 import "./MapViewer.css";
@@ -6,15 +7,18 @@ import { FLOORS, FLOOR_MAPS, BUILDING_MAPS } from "../../data/floors";
 
 export default function MapViewer({
   scenes,
+  locations,
   floor,
   building,
   onFloorChange,
   startingSceneID,
   onPinClick,
+  onLocationClick,
   devMode,
+  focus,
   mapSrc = FLOOR_MAPS[floor],
 }) {
-  const { viewportRef, contentRef, contentStyle, view, dragged, bind, zoomBy } =
+  const { viewportRef, contentRef, contentStyle, view, dragged, bind, zoomBy, focusOn } =
     usePanZoom({
       zoomOutLimit: 0.5,
       zoomInLimit: 30,
@@ -26,6 +30,10 @@ export default function MapViewer({
   const availableFloors = BUILDING_MAPS[building]
     ? Object.keys(BUILDING_MAPS[building]).map(Number)
     : FLOORS;
+
+  useEffect(() => {
+    if (focus) focusOn({ x: focus.x, y: focus.y }, focus.zoom);
+  }, [focus]);
 
   return (
     <div className="map-viewer">
@@ -48,12 +56,14 @@ export default function MapViewer({
 
           <MapPins
             scenes={scenes}
+            locations={locations}
             floor={floor}
             building={building}
             zoom={view.zoom}
+            scenePinMinZoom={2.5}
             dragged={dragged}
             onPinClick={onPinClick}
-            showLabels
+            onLocationClick={onLocationClick}
             devMode={devMode}
           />
         </div>

@@ -335,12 +335,23 @@ useEffect(() => {
   const measured = size.mapWidth > 0 && size.mapHeight > 0;
   const shown = measured ? limitView(view, size) : view;
 
+  // Jump to a position on the map at a zoom level.
+  function focusOn(position, zoom) {
+    const newZoom = clamp(zoom, zoomOutLimit, zoomInLimit);
+    stopGlide();                          // cancel any glide in progress
+    zoomFrame.current = 0;
+    zoomNow.current = newZoom;            // keep the smooth-zoom values in sync,
+    zoomGoal.current = newZoom;           // or the next wheel zoom would jump from the old zoom
+    setView({ zoom: newZoom, centerX: position.x / 100, centerY: position.y / 100 });
+  }
+
   return {
     viewportRef,
     contentRef,
     view: shown,
     dragged,
     zoomBy,
+    focusOn,
     bind: { onPointerDown, onPointerMove, onPointerUp, onPointerCancel, onWheel },
     contentStyle: {
       // Put the center point in the middle of the window, then zoom around it
