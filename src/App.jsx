@@ -1,14 +1,21 @@
 import { useEffect, useState } from "react";
 import { ButtonGroup, Button } from "react-bootstrap";
+import "./App.css";
+
+// Components
 import PanoViewer from "./components/PanoView/PanoViewer";
 import MapViewer from "./components/MapView/MapViewer";
 import InfoCard from "./components/InfoCard/InfoCard";
 import MiniMap from "./components/MiniMap/MiniMap";
 import SearchBar from "./components/SearchBar/SearchBar";
+import LocationFilter from "./components/LocationFilter/LocationFilter";
+
+// Datas
 import scenes from "./data/scenes";
 import locations from "./data/locations"
-import "./App.css";
 import { FLOOR_MAPS, BUILDING_MAPS } from "./data/floors";
+import { LOCATION_TYPES } from "./data/locations/locationTypes";
+
 
 function App() {
   const [sceneId, setSceneId] = useState("1"); // Current Scene(Starting at Scene ID 1)
@@ -22,6 +29,7 @@ function App() {
   // Identify the active scene's building
   const currentBuilding = scenes[sceneId]?.building;
   const activeMapBuilding = view === "map" ? mapBuilding : currentBuilding;
+  const [locationFilter, setLocationFilter] = useState("all");
 
   // Select the appropriate floor map
   const mapSrc = BUILDING_MAPS[activeMapBuilding]?.[floor] || FLOOR_MAPS[floor];
@@ -135,10 +143,16 @@ function App() {
             onLocationClick={focusLocation}
             devMode={devMode}
             focus={mapFocus}
+            locationFilter={locationFilter}
           />
         )}
 
-        <SearchBar locations={locations} onSelect={focusLocation} />
+        <div className="map-toolbar">
+          <SearchBar locations={locations} onSelect={focusLocation} />
+          {view === "map" && (
+            <LocationFilter types={LOCATION_TYPES} selected={locationFilter} onChange={setLocationFilter} />
+          )}
+        </div>
       </main>
     </div>
   );

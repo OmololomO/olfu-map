@@ -24,3 +24,28 @@ html, body, #root { height: 100%; margin: 0; }
   position: absolute;
   inset: 0;
 }
+
+.map-toolbar {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 10;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+/* Let the search bar sit in the row instead of floating on its own */
+.map-toolbar .search-bar {
+  position: relative;
+  top: auto;
+  left: auto;
+  flex: 0 0 auto;       /* keep its width */
+}
+
+/* The chips take the remaining space, and wrap onto a second line if needed */
+.map-toolbar .location-filter {
+  flex: 1;
+  min-width: 0;
+  align-self: center;
+}

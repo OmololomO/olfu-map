@@ -1,0 +1,47 @@
+/* Position it from the parent (the map viewer), not here */
+.location-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.filter-option {
+  position: relative;
+  cursor: pointer;
+}
+
+/* Hide the real radio button, but keep it usable with the keyboard and screen readers */
+.filter-option input {
+  position: absolute;
+  opacity: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  cursor: pointer;
+}
+
+/* The visible button */
+.filter-option span {
+  display: block;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
+  color: #333;
+  font-size: 0.8rem;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.filter-option:hover span { background: #e8f5e9; }
+
+.filter-option input:checked + span {
+  background: #2e7d32;
+  color: #fff;
+}
+
+/* A visible outline when picked with the keyboard */
+.filter-option input:focus-visible + span {
+  outline: 2px solid #1565c0;
+  outline-offset: 2px;
+}

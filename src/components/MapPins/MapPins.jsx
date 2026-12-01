@@ -8,6 +8,7 @@ export default function MapPins({
   building,
   zoom,
   scenePinMinZoom = 0, // scene pins only show at this zoom or higher (0 = always)
+  locationFilter = "all", // "all" or a locationType value from locationTypes.js
   dragged,
   onPinClick,
   onLocationClick, // The description will appear in the MapViewer, currently not implemented yet
@@ -58,6 +59,8 @@ export default function MapPins({
   // Pins for locations
   const locationPins = Object.entries(locations).map(([id, loc]) => {
     if (loc.floor !== floor || !loc.map) return null;
+
+    if (locationFilter !== "all" && loc.locationType !== locationFilter) return null;
     
     if (
       building !== "Outside" &&

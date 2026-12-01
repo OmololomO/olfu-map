@@ -17,6 +17,7 @@ export default function MapViewer({
   devMode,
   focus,
   mapSrc = FLOOR_MAPS[floor],
+  locationFilter = "all",
 }) {
   const { viewportRef, contentRef, contentStyle, view, dragged, bind, zoomBy, focusOn } =
     usePanZoom({
@@ -61,6 +62,7 @@ export default function MapViewer({
             building={building}
             zoom={view.zoom}
             scenePinMinZoom={2.5}
+            locationFilter={locationFilter}
             dragged={dragged}
             onPinClick={onPinClick}
             onLocationClick={onLocationClick}
