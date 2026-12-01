@@ -1,6 +1,7 @@
 import { useEffect, useRef } from "react";
 import scenes from "../../data/scenes";
 import "./PanoViewer.css";
+import locations from "../../data/locations";
 import withInfoHandlers from "../../utils/withInfoHandlers";
 
 export default function PanoViewer({ sceneId, onSceneChange, onInfoClick }) {
@@ -30,7 +31,7 @@ export default function PanoViewer({ sceneId, onSceneChange, onInfoClick }) {
           showFullscreenCtrl: false,
           hotSpotDebug: true,
         },
-        scenes: withInfoHandlers(scenes, (info) => infoClickRef.current(info)),
+        scenes: withInfoHandlers(scenes, locations, (info) => infoClickRef.current(info)),
       });
       viewer.on("scenechange", onSceneChange);
       const panoElement = containerRef.current;

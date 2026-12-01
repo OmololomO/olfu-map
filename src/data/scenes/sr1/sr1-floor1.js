@@ -35,11 +35,10 @@ const sr1Floor1 = {
       // Info Pins
       {
         type: "info",
-        text: "Admission Office",
+        locationId: "L11",
         cssClass: "hotspot-pin info",
         pitch: -0,
         yaw: 126,
-        description: "",
       },
     ],
   },

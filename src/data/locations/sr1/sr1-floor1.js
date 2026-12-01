@@ -4,7 +4,7 @@ const sr1Floor1 = {
   "L11": {
     locationType: "facility",
     title: "Admissions Office",
-    description: "",
+    description: "AAAAAAAAAAAAAAAAAAAAAA",
     floor: 1,
     map: { x: 56.3, y: 86.1 },
     buildingMap: { x: 9.9, y: 63.0 },

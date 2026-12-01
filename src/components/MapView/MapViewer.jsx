@@ -18,6 +18,7 @@ export default function MapViewer({
   focus,
   mapSrc = FLOOR_MAPS[floor],
   locationFilter = "all",
+  onMapPress,
 }) {
   const { viewportRef, contentRef, contentStyle, view, dragged, bind, zoomBy, focusOn } =
     usePanZoom({
@@ -38,7 +39,15 @@ export default function MapViewer({
 
   return (
     <div className="map-viewer">
-      <div ref={viewportRef} className="map-viewport" {...bind}>
+      <div
+        ref={viewportRef}
+        className="map-viewport"
+        {...bind}
+        onPointerDown={(e) => {
+          bind.onPointerDown(e);
+          onMapPress?.();
+        }}
+      >
         <div ref={contentRef} className="map-content" style={contentStyle}>
           <img
             src={mapSrc}

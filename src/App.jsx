@@ -61,7 +61,7 @@ function App() {
     setFloor(location.floor);
     setView("map");
     setMapFocus({ x: location.map.x, y: location.map.y, zoom: 5 });
-    setSelectedInfo(id)
+    setSelectedInfo({ title: location.title, description: location.description });
   }
 
   return (
@@ -131,20 +131,24 @@ function App() {
             />
           </>
         ) : (
-          <MapViewer
-            scenes={scenes}
-            locations={locations}
-            floor={floor}
-            building={activeMapBuilding}
-            mapSrc={mapSrc}
-            onFloorChange={setFloor}
-            startingSceneID={sceneId}
-            onPinClick={goToScene}
-            onLocationClick={focusLocation}
-            devMode={devMode}
-            focus={mapFocus}
-            locationFilter={locationFilter}
-          />
+          <>
+            <MapViewer
+              scenes={scenes}
+              locations={locations}
+              floor={floor}
+              building={activeMapBuilding}
+              mapSrc={mapSrc}
+              onFloorChange={setFloor}
+              startingSceneID={sceneId}
+              onPinClick={goToScene}
+              onLocationClick={focusLocation}
+              devMode={devMode}
+              focus={mapFocus}
+              locationFilter={locationFilter}
+              onMapPress={() => setSelectedInfo(null)}
+            />
+            {selectedInfo && !selectedInfo.sceneId && <InfoCard info={selectedInfo} />}
+          </>
         )}
 
         <div className="map-toolbar">
