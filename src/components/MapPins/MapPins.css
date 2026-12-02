@@ -45,9 +45,12 @@
 }
 
 /* Marker Colors */
-.facility-marker { --marker-color: #963d32; }
-.room-marker     { --marker-color: #397a56; }
-.restroom-marker { --marker-color: #3103ff; }
+.facility-marker   { --marker-color: #963d32; }
+.faculty-marker    { --marker-color: #7b1fa2; }
+.restroom-marker   { --marker-color: #3103ff; }
+.classroom-marker  { --marker-color: #397a56; }
+.laboratory-marker { --marker-color: #0277bd; }
+.food-marker       { --marker-color: #ef6c00; }
 
 
 /* Icon */

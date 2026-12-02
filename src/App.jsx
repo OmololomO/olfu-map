@@ -7,15 +7,15 @@ import PanoViewer from "./components/PanoView/PanoViewer";
 import MapViewer from "./components/MapView/MapViewer";
 import InfoCard from "./components/InfoCard/InfoCard";
 import MiniMap from "./components/MiniMap/MiniMap";
+import MapLegend from "./components/MapLegend/MapLegend";
 import SearchBar from "./components/SearchBar/SearchBar";
 import LocationFilter from "./components/LocationFilter/LocationFilter";
 
 // Datas
 import scenes from "./data/scenes";
-import locations from "./data/locations"
+import locations from "./data/locations";
 import { FLOOR_MAPS, BUILDING_MAPS } from "./data/floors";
 import { LOCATION_TYPES } from "./data/locations/locationTypes";
-
 
 function App() {
   const [sceneId, setSceneId] = useState("1"); // Current Scene(Starting at Scene ID 1)
@@ -61,7 +61,10 @@ function App() {
     setFloor(location.floor);
     setView("map");
     setMapFocus({ x: location.map.x, y: location.map.y, zoom: 5 });
-    setSelectedInfo({ title: location.title, description: location.description });
+    setSelectedInfo({
+      title: location.title,
+      description: location.description,
+    });
   }
 
   return (
@@ -147,16 +150,24 @@ function App() {
               locationFilter={locationFilter}
               onMapPress={() => setSelectedInfo(null)}
             />
-            {selectedInfo && !selectedInfo.sceneId && <InfoCard info={selectedInfo} />}
+            {selectedInfo && !selectedInfo.sceneId && (
+              <InfoCard info={selectedInfo} />
+            )}
           </>
         )}
 
         <div className="map-toolbar">
           <SearchBar locations={locations} onSelect={focusLocation} />
           {view === "map" && (
-            <LocationFilter types={LOCATION_TYPES} selected={locationFilter} onChange={setLocationFilter} />
+            <LocationFilter
+              types={LOCATION_TYPES}
+              selected={locationFilter}
+              onChange={setLocationFilter}
+            />
           )}
         </div>
+
+        {view === "map" && <MapLegend />}
       </main>
     </div>
   );

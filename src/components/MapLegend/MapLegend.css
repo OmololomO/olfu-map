@@ -1,0 +1,146 @@
+
+.map-legend {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  z-index: 10;
+  width: 190px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+}
+
+.legend-header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 12px;
+  border: none;
+  background: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.legend-content {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding: 10px 12px 12px;
+  overflow: hidden;
+  transition: max-height 0.3s ease, opacity 0.25s ease,
+              padding 0.3s ease;
+}
+
+.legend-content.open {
+  max-height: 300px;
+  opacity: 1;
+}
+
+.legend-content.closed {
+  max-height: 0;
+  opacity: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 0.8rem;
+  color: #333;
+}
+
+/* Legend Marker Colors */
+.legend-marker {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 1.5px solid #fff;
+  color: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+.legend-marker svg {
+  width: 15px;
+  height: 15px;
+}
+
+/* Navigation Point */
+.legend-navigation {
+  width: 14px;
+  height: 14px;
+  margin: 5px;
+  background: #1565c0;
+}
+
+/* Location Categories */
+.legend-faculty {
+  background: #7b1fa2;
+}
+
+.legend-facility {
+  background: #963d32;
+}
+
+.legend-restroom {
+  background: #3103ff;
+}
+
+.legend-classroom {
+  background: #397a56;
+}
+
+.legend-laboratory {
+  background: #0277bd;
+}
+
+.legend-food {
+  background: #ef6c00;
+}
+
+/* Responsive Map Legend */
+@media (max-width: 768px) {
+  .map-legend {
+    width: 165px;
+    bottom: 10px;
+    left: 10px;
+  }
+
+  .legend-header {
+    padding: 8px 10px;
+    font-size: 0.85rem;
+  }
+
+  .legend-content {
+    gap: 7px;
+    padding: 8px 10px 10px;
+  }
+
+  .legend-item {
+    font-size: 0.72rem;
+    gap: 7px;
+  }
+
+  .legend-marker {
+    width: 21px;
+    height: 21px;
+  }
+
+  .legend-marker svg {
+    width: 13px;
+    height: 13px;
+  }
+
+  .legend-navigation {
+    width: 12px;
+    height: 12px;
+    margin: 4.5px;
+  }
+}

@@ -1,18 +1,28 @@
-/* Position it from the parent (the map viewer), not here */
+
+/* Filter container */
 .location-filter {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 6px;
+  width: 100%;
+  min-width: 0;
+  padding: 3px 2px;
+  box-sizing: border-box;
 }
 
+/* Individual filter */
 .filter-option {
   position: relative;
+  display: inline-flex;
+  flex: 0 0 auto;
   cursor: pointer;
 }
 
-/* Hide the real radio button, but keep it usable with the keyboard and screen readers */
+/* Hide the real radio button */
 .filter-option input {
   position: absolute;
+  inset: 0;
   opacity: 0;
   width: 100%;
   height: 100%;
@@ -20,28 +30,58 @@
   cursor: pointer;
 }
 
-/* The visible button */
+/* Visible filter button */
 .filter-option span {
   display: block;
-  padding: 6px 12px;
+  padding: 7px 12px;
+  border: 2px solid transparent;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.95);
-  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
+  background: #fff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
   color: #333;
   font-size: 0.8rem;
+  font-weight: 500;
   line-height: 1;
   white-space: nowrap;
+  transition: background 0.2s ease, color 0.2s ease;
 }
 
-.filter-option:hover span { background: #e8f5e9; }
+/* Hover */
+.filter-option:hover span {
+  background: #e8f5e9;
+}
 
+/* Selected filter */
 .filter-option input:checked + span {
-  background: #2e7d32;
+  background: #1b5e20;
+  border-color: #1b5e20;
   color: #fff;
+  font-weight: 700;
+  box-shadow: 0 2px 6px rgba(27, 94, 32, 0.4);
 }
 
-/* A visible outline when picked with the keyboard */
+/* Keyboard focus */
 .filter-option input:focus-visible + span {
   outline: 2px solid #1565c0;
   outline-offset: 2px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .location-filter {
+    gap: 6px;
+  }
+
+  .filter-option span {
+    padding: 7px 10px;
+    font-size: 0.72rem;
+  }
+}
+
+/* Small mobile screens */
+@media (max-width: 480px) {
+  .filter-option span {
+    padding: 7px 9px;
+    font-size: 0.7rem;
+  }
 }

@@ -49,3 +49,26 @@ html, body, #root { height: 100%; margin: 0; }
   min-width: 0;
   margin-top: 14px;
 }
+
+/* Mobile Map Toolbar */
+@media (max-width: 768px) {
+  .map-toolbar {
+    left: 12px;
+    right: 12px;
+    top: 12px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+
+.map-toolbar .search-bar {
+  width: 100%;
+  max-width: calc(100% - 110px);
+}
+
+  .map-toolbar .location-filter {
+    flex: none;
+    width: 100%;
+    margin-top: 0;
+  }
+}
