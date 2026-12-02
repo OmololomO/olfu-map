@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { ButtonGroup, Button } from "react-bootstrap";
 import "./App.css";
 
@@ -7,13 +7,12 @@ import PanoViewer from "./components/PanoView/PanoViewer";
 import MapViewer from "./components/MapView/MapViewer";
 import InfoCard from "./components/InfoCard/InfoCard";
 import MiniMap from "./components/MiniMap/MiniMap";
-import MapLegend from "./components/MapLegend/MapLegend";
 import SearchBar from "./components/SearchBar/SearchBar";
 import LocationFilter from "./components/LocationFilter/LocationFilter";
 
 // Datas
 import scenes from "./data/scenes";
-import locations from "./data/locations";
+import locations from "./data/locations"
 import { FLOOR_MAPS, BUILDING_MAPS } from "./data/floors";
 import { LOCATION_TYPES } from "./data/locations/locationTypes";
 
@@ -30,6 +29,7 @@ function App() {
   const currentBuilding = scenes[sceneId]?.building;
   const activeMapBuilding = view === "map" ? mapBuilding : currentBuilding;
   const [locationFilter, setLocationFilter] = useState("all");
+  const lastMapView = useRef(null);   // import useRef from "react"
 
   // Select the appropriate floor map
   const mapSrc = BUILDING_MAPS[activeMapBuilding]?.[floor] || FLOOR_MAPS[floor];
@@ -90,7 +90,20 @@ function App() {
           <Button
             variant={view === "map" ? "light" : "outline-light"}
             onClick={() => {
+              const saved = lastMapView.current;
               setMapBuilding("Outside");
+
+              // reopen where you left off, if that was the same map
+              if (saved && saved.building === "Outside" && saved.floor === floor) {
+                setMapFocus({
+                  x: saved.view.centerX * 100,   // the hook stores the center as 0 to 1, focus wants percent
+                  y: saved.view.centerY * 100,
+                  zoom: saved.view.zoom,
+                  isInstant: true,
+                });
+              } else {
+                setMapFocus(null);
+              }
               setView("map");
             }}
           >
@@ -149,25 +162,18 @@ function App() {
               focus={mapFocus}
               locationFilter={locationFilter}
               onMapPress={() => setSelectedInfo(null)}
+              onLeave={(info) => { lastMapView.current = info; }}
             />
-            {selectedInfo && !selectedInfo.sceneId && (
-              <InfoCard info={selectedInfo} />
-            )}
+            {selectedInfo && !selectedInfo.sceneId && <InfoCard info={selectedInfo} />}
           </>
         )}
 
         <div className="map-toolbar">
           <SearchBar locations={locations} onSelect={focusLocation} />
           {view === "map" && (
-            <LocationFilter
-              types={LOCATION_TYPES}
-              selected={locationFilter}
-              onChange={setLocationFilter}
-            />
+            <LocationFilter types={LOCATION_TYPES} selected={locationFilter} onChange={setLocationFilter} />
           )}
         </div>
-
-        {view === "map" && <MapLegend />}
       </main>
     </div>
   );

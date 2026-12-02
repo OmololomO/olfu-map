@@ -32,9 +32,9 @@
   font-size: 1.1rem; line-height: 1;
 }
 
-/* .pnlm-load-box {
+.pnlm-load-box {
     display: none !important;
-} */
+}
 
 .pnlm-about-msg {
     display: none !important;

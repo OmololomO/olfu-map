@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 import usePanZoom from "../../utils/usePanZoom";
 import MapPins from "../MapPins/MapPins";
 import "./MapViewer.css";
@@ -19,6 +19,7 @@ export default function MapViewer({
   mapSrc = FLOOR_MAPS[floor],
   locationFilter = "all",
   onMapPress,
+  onLeave,
 }) {
   const { viewportRef, contentRef, contentStyle, view, dragged, bind, zoomBy, focusOn } =
     usePanZoom({
@@ -34,8 +35,14 @@ export default function MapViewer({
     : FLOORS;
 
   useEffect(() => {
-    if (focus) focusOn({ x: focus.x, y: focus.y }, focus.zoom);
+    if (focus) focusOn({ x: focus.x, y: focus.y }, focus.zoom, focus.isInstant);
   }, [focus]);
+
+  const latest = useRef({ view, floor, building });
+  useEffect(() => {
+    latest.current = { view, floor, building };   // always the newest values
+  });
+  useEffect(() => () => onLeave?.(latest.current), []);   // runs once, when the map is removed
 
   return (
     <div className="map-viewer">

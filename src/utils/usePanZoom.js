@@ -81,6 +81,15 @@ export default function usePanZoom({
   const zoomFrame = useRef(0);
   const lastZoomTime = useRef(0);
 
+  // How long the move to a location takes, in milliseconds. 0 = jump instantly.
+  const FOCUS_DURATION_MS = 500;
+  const focusFrame = useRef(0);   // the animation of moving to a location
+  const viewRef = useRef(view);   // always holds the current view, for focusOn to start from
+  
+  useEffect(() => {
+    viewRef.current = view;
+  });
+
   // Measure the window and map right now
   function measure() {
     const box = viewportRef.current.getBoundingClientRect();
@@ -336,14 +345,41 @@ useEffect(() => {
   const shown = measured ? limitView(view, size) : view;
 
   // Jump to a position on the map at a zoom level.
-  function focusOn(position, zoom) {
-    const newZoom = clamp(zoom, zoomOutLimit, zoomInLimit);
-    stopGlide();                          // cancel any glide in progress
-    zoomFrame.current = 0;
-    zoomNow.current = newZoom;            // keep the smooth-zoom values in sync,
-    zoomGoal.current = newZoom;           // or the next wheel zoom would jump from the old zoom
-    setView({ zoom: newZoom, centerX: position.x / 100, centerY: position.y / 100 });
+  // Move to a spot on the map at a zoom level. position is { x, y } in percent.
+function focusOn(position, zoom, isInstant = false) {
+  const targetZoom = clamp(zoom, zoomOutLimit, zoomInLimit);
+  const targetX = position.x / 100;
+  const targetY = position.y / 100;
+
+  stopGlide(); // also cancels an earlier move that is still running
+  cancelAnimationFrame(zoomFrame.current);
+  zoomFrame.current = 0;
+
+  if (isInstant || FOCUS_DURATION_MS <= 0) {
+    zoomNow.current = zoomGoal.current = targetZoom;
+    setView({ zoom: targetZoom, centerX: targetX, centerY: targetY });
+    return;
   }
+
+  const from = viewRef.current;
+  const startTime = performance.now();
+
+  function step(now) {
+    const t = Math.min((now - startTime) / FOCUS_DURATION_MS, 1);
+    const eased = t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; // slow, fast, slow
+    const zoomNowValue = from.zoom * Math.pow(targetZoom / from.zoom, eased);
+
+    zoomNow.current = zoomGoal.current = zoomNowValue; // keep the smooth-zoom values in sync
+    setView({
+      zoom: zoomNowValue,
+      centerX: from.centerX + (targetX - from.centerX) * eased,
+      centerY: from.centerY + (targetY - from.centerY) * eased,
+    });
+
+    focusFrame.current = t < 1 ? requestAnimationFrame(step) : 0;
+  }
+  focusFrame.current = requestAnimationFrame(step);
+}
 
   return {
     viewportRef,
