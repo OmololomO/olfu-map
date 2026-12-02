@@ -1,3 +1,4 @@
+
 import { useState } from "react";
 import "./SearchBar.css";
 
@@ -77,7 +78,13 @@ export default function SearchBar({ locations, onSelect }) {
                   setQuery("");
                 }}
               >
-                {highlightMatch(location.title, query)}
+                <span className="result-title">
+                  {highlightMatch(location.title, query)}
+                </span>
+
+                <span className="result-details">
+                  {location.building} • Floor {location.floor}
+                </span>
               </button>
             ))
           ) : (
