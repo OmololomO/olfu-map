@@ -7,12 +7,13 @@ import PanoViewer from "./components/PanoView/PanoViewer";
 import MapViewer from "./components/MapView/MapViewer";
 import InfoCard from "./components/InfoCard/InfoCard";
 import MiniMap from "./components/MiniMap/MiniMap";
+import MapLegend from "./components/MapLegend/MapLegend";
 import SearchBar from "./components/SearchBar/SearchBar";
 import LocationFilter from "./components/LocationFilter/LocationFilter";
 
 // Datas
 import scenes from "./data/scenes";
-import locations from "./data/locations"
+import locations from "./data/locations";
 import { FLOOR_MAPS, BUILDING_MAPS } from "./data/floors";
 import { LOCATION_TYPES } from "./data/locations/locationTypes";
 
@@ -164,6 +165,9 @@ function App() {
               onMapPress={() => setSelectedInfo(null)}
               onLeave={(info) => { lastMapView.current = info; }}
             />
+            {selectedInfo && !selectedInfo.sceneId && (
+              <InfoCard info={selectedInfo} />
+            )}
             {selectedInfo && !selectedInfo.sceneId && <InfoCard info={selectedInfo} />}
           </>
         )}
@@ -171,9 +175,15 @@ function App() {
         <div className="map-toolbar">
           <SearchBar locations={locations} onSelect={focusLocation} />
           {view === "map" && (
-            <LocationFilter types={LOCATION_TYPES} selected={locationFilter} onChange={setLocationFilter} />
+            <LocationFilter
+              types={LOCATION_TYPES}
+              selected={locationFilter}
+              onChange={setLocationFilter}
+            />
           )}
         </div>
+
+         {view === "map" && <MapLegend />}
       </main>
     </div>
   );
