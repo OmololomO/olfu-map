@@ -1,5 +1,78 @@
-const sr2Floor3 = {
+import descriptions from "../locationDescriptions";
 
+const sr2Floor3 = {
+  "B2-F3-RESTROOM-MEN": {
+    locationType: "restroom",
+    title: "Men's Restroom",
+    description: descriptions["restroom-men"].description,
+    floor: 3,
+    map: { x: 93.9, y: 61.8 },
+  },
+
+  "B2-F3-RESTROOM-WOMEN": {
+    locationType: "restroom",
+    title: "Women's Restroom",
+    description: descriptions["restroom-women"].description,
+    floor: 3,
+    map: { x: 91.9, y: 61.8 },
+  },
+
+  "B2-F3-ROOM-301": {
+    locationType: "laboratory",
+    title: "Room 301 (Anatomy & Physiology Laboratory 1)",
+    description: descriptions["anatomy-physiology-laboratory"].description,
+    floor: 3,
+    map: { x: 66.1, y: 52.8 },
+  },
+
+  "B2-F3-ROOM-303": {
+    locationType: "laboratory",
+    title: "Room 303 (Pharmacy Laboratory 1)",
+    description: descriptions["pharmacy-laboratory"].description,
+    floor: 3,
+    map: { x: 88.9, y: 52.8 },
+  },
+
+  "B2-F3-ROOM-304": {
+    locationType: "laboratory",
+    title: "Room 304 (Chemical Laboratory 1)",
+    description: descriptions["chemical-laboratory"].description,
+    floor: 3,
+    map: { x: 86.4, y: 59.2 },
+  },
+  
+  "B2-F3-ROOM-305": {
+    locationType: "laboratory",
+    title: "Room 305 (Chemical Laboratory 2)",
+    description: descriptions["chemical-laboratory"].description,
+    floor: 3,
+    map: { x: 81.8, y: 59.2 },
+  },
+
+  "B2-F3-MEETING-ROOM": {
+    locationType: "facility",
+    title: "Meeting Room",
+    description: descriptions["meeting-room"].description,
+    floor: 3,
+    map: { x: 81.4, y: 52.8 },
+  },
+
+  "B2-F3-FACULTY-ROOM": {
+    locationType: "faculty",
+    title: "Faculty Room",
+    description: descriptions["faculty"].description,
+    floor: 3,
+    map: { x: 77.5, y: 52.8 },
+  },
+
+  "B2-F3-CSR": {
+    locationType: "facility",
+    title: "Chemical Storage Room",
+    description: descriptions["chemical-storage-room"].description,
+    floor: 3,
+    map: { x: 73.9, y: 52.8 },
+  },
+  
 }
 
 export default sr2Floor3;

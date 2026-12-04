@@ -36,11 +36,10 @@ const sr2Floor4 = {
       // Info Pins
       {
         type: "info",
-        text: "SR2 Room 403 / Pharmacy Labratory 1",
+        locationId: "B2-F4-ROOM-403",
         cssClass: "hotspot-pin info",
         pitch: -2.4,
         yaw: 18.2,
-        description: "",
       },
       {
         type: "info",
@@ -98,43 +97,38 @@ const sr2Floor4 = {
       // Info Pins
       {
         type: "info",
-        text: "SR2 Room 404 / Pharmacy Labratory 2",
+        locationId: "B2-F4-ROOM-404",
         cssClass: "hotspot-pin info",
         pitch: -6.7,
         yaw: 233.5,
-        description: "",
       },
       {
         type: "info",
-        text: "SR2 Room 404 / Pharmacy Labratory 2",
+        locationId: "B2-F4-ROOM-404",
         cssClass: "hotspot-pin info",
         pitch: -4.7,
         yaw: 113.4,
-        description: "",
       },
       {
         type: "info",
-        text: "SR2 Room 403 / Pharmacy Labratory 1",
+        locationId: "B2-F4-ROOM-403",
         cssClass: "hotspot-pin info",
         pitch: -5,
         yaw: -65.2,
-        description: "",
       },
       {
         type: "info",
-        text: "Stock Room For Cheminal & Glassware",
+        locationId: "B2-F4-SRFCHAG",
         cssClass: "hotspot-pin info",
         pitch: -5,
         yaw: 278,
-        description: "",
       },
       {
         type: "info",
-        text: "SR2 Room 405 / Physical Science Labratory",
+        locationId: "B2-F4-ROOM-405",
         cssClass: "hotspot-pin info",
         pitch: -5.8,
         yaw: 248.4,
-        description: "",
       },
     ],
   },
@@ -174,37 +168,33 @@ const sr2Floor4 = {
       // Info Pins
       {
         type: "info",
-        text: "Stock Room For Cheminal & Glassware",
+        locationId: "B2-F4-SRFCHAG",
         cssClass: "hotspot-pin info",
         pitch: -3.4,
         yaw: 55.6,
-        description: "",
       },
       {
         type: "info",
-        text: "Stock Room For Cheminal & Glassware",
+        locationId: "B2-F4-SRFCHAG",
         cssClass: "hotspot-pin info",
         pitch: -4.1,
         yaw: -60.7,
-        description: "",
       },
       {
         type: "info",
-        text: "SR2 Room 405 / Physical Science Labratory",
+        locationId: "B2-F4-ROOM-405",
         cssClass: "hotspot-pin info",
         pitch: -3.5,
         yaw: -128.3,
-        description: "",
       },
       {
         type: "info",
-        text: "SR2 Room 405 / Physical Science Labratory",
+        locationId: "B2-F4-ROOM-405",
         cssClass: "hotspot-pin info",
         pitch: -3.8,
         yaw: -245.4,
-        description: "",
       },
-              {
+      {
         type: "info",
         text: "Faculty Room",
         cssClass: "hotspot-pin info",
@@ -266,27 +256,24 @@ const sr2Floor4 = {
       },
       {
         type: "info",
-        text: "Stock Room For Cheminal & Glassware",
+        locationId: "B2-F4-SRFCHAG",
         cssClass: "hotspot-pin info",
         pitch: -4.2,
         yaw: 153.5,
-        description: "",
       },
       {
         type: "info",
-        text: "SR2 Room 405 / Physical Science Labratory",
+        locationId: "B2-F4-ROOM-405",
         cssClass: "hotspot-pin info",
         pitch: -4.6,
         yaw: 194.2,
-        description: "",
       },
       {
         type: "info",
-        text: "Tabletting Room / Capsuling Room",
+        locationId: "B2-F4-STOCK-TRCR",
         cssClass: "hotspot-pin info",
         pitch: -4.4,
         yaw: 17.3,
-        description: "",
       },
     ],
   },
@@ -326,19 +313,17 @@ const sr2Floor4 = {
       // Info Pins
       {
         type: "info",
-        text: "Tabletting Room / Capsuling Room",
+        locationId: "B2-F4-STOCK-TRCR",
         cssClass: "hotspot-pin info",
         pitch: -6.8,
         yaw: -148,
-        description: "",
       },
       {
         type: "info",
-        text: "Tabletting Room / Capsuling Room",
+        locationId: "B2-F4-STOCK-TRCR",
         cssClass: "hotspot-pin info",
         pitch: -5.5,
         yaw: -40.5,
-        description: "",
       },
       {
         type: "info",
@@ -350,11 +335,10 @@ const sr2Floor4 = {
       },
       {
         type: "info",
-        text: "Analytical & Instrumentation Room",
+        locationId: "B2-F4-AAIR",
         cssClass: "hotspot-pin info",
         pitch: -5.3,
         yaw: 193.5,
-        description: "",
       },
     ],
   },
@@ -394,19 +378,17 @@ const sr2Floor4 = {
       // Info Pins
       {
         type: "info",
-        text: "Analytical & Instrumentation Room",
+        locationId: "B2-F4-AAIR",
         cssClass: "hotspot-pin info",
         pitch: -2,
         yaw: 18.5,
-        description: "",
       },
       {
         type: "info",
-        text: "Analytical & Instrumentation Room",
+        locationId: "B2-F4-AAIR",
         cssClass: "hotspot-pin info",
         pitch: -3.8,
         yaw: 155.8,
-        description: "",
       },
     ],
   },
@@ -456,19 +438,17 @@ const sr2Floor4 = {
       // Info Pins
       {
         type: "info",
-        text: "Community Pharmacy",
+        locationId: "B2-F4-COMMUNITY-PHARMACY",
         cssClass: "hotspot-pin info",
         pitch: -3.1,
         yaw: 139.5,
-        description: "",
       },
       {
         type: "info",
-        text: "Community Pharmacy",
+        locationId: "B2-F4-COMMUNITY-PHARMACY",
         cssClass: "hotspot-pin info",
         pitch: -2,
         yaw: 163,
-        description: "",
       },
     ],
   },
@@ -518,17 +498,15 @@ const sr2Floor4 = {
       // Info Pins
       {
         type: "info",
-        text: "SR2 Room 403 / Pharmacy Labratory 1",
+        locationId: "B2-F4-ROOM-403",
         cssClass: "hotspot-pin info",
         pitch: -0.4,
         yaw: 9.5,
-        description: "",
       },
     ],
   },
 
   "B2-F4-NAV-09": {
-    
     title: "B2-F4-NAV-09",
     description: "",
     panorama: "/panoramas/SR2/Floor4/B2-F4-NAV-09.jpg",
@@ -588,27 +566,23 @@ const sr2Floor4 = {
         targetPitch: 0,
         targetYaw: 0,
       },
-
       // Info Pins
-       {
+      {
         type: "info",
-        text: "Men's Restrooms",
+        locationId: "B2-F4-RESTROOM-MEN",
         cssClass: "hotspot-pin men-restroom",
         pitch: -3.9,
         yaw: 104.5,
-        description: "",
       },
       {
         type: "info",
-        text: "Women's Restrooms",
+        locationId: "B2-F4-RESTROOM-WOMEN",
         cssClass: "hotspot-pin women-restroom",
         pitch: -4.4,
         yaw: 111.7,
-        description: "",
       },
     ],
   },
-
-}
+};
 
 export default sr2Floor4;

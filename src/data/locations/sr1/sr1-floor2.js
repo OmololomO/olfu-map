@@ -1,5 +1,77 @@
-const sr1Floor2 = {
+import descriptions from "../locationDescriptions";
 
+const sr1Floor2 = {
+  "B1-F2-RESTROOM-WOMEN": {
+    locationType: "restroom",
+    title: "Women's Restroom",
+    description: descriptions["restroom-women"].description,
+    floor: 2,
+    map: { x: 57.8, y: 78.6 },
+    buildingMap: { x: 15.9, y: 17.0 },
+  },
+
+  "B1-F2-RESTROOM-MEN": {
+    locationType: "restroom",
+    title: "Men's Restroom",
+    description: descriptions["restroom-men"].description,
+    floor: 2,
+    map: { x: 57.8, y: 76.9 },
+    buildingMap: { x: 15.9, y: 7.6 },
+  },
+  
+  "B1-F2-ROOM-200": {
+    locationType: "facility",
+    title: "Room 200 (Audio-Visual Room)",
+    description: descriptions["audio-visual-room"].description,
+    floor: 2,
+    map: { x: 59.2, y: 89.1 },
+    buildingMap: { x: 15.9, y: 7.6 },
+  },
+  
+  "B1-F2-ROOM-201": {
+    locationType: "classroom",
+    title: "Room 201",
+    description: descriptions["classroom"].description,
+    floor: 2,
+    map: { x: 64.4, y: 82.1 },
+    buildingMap: { x: 15.9, y: 7.6 },
+  },
+
+  "B1-F2-ROOM-202": {
+    locationType: "classroom",
+    title: "Room 202",
+    description: descriptions["classroom"].description,
+    floor: 2,
+    map: { x: 64.4, y: 77.7 },
+    buildingMap: { x: 15.9, y: 7.6 },
+  },
+
+  "B1-F2-ROOM-203": {
+    locationType: "classroom",
+    title: "Room 203",
+    description: descriptions["classroom"].description,
+    floor: 2,
+    map: { x: 72.1, y: 82.1 },
+    buildingMap: { x: 15.9, y: 7.6 },
+  },
+
+  "B1-F2-ROOM-204": {
+    locationType: "classroom",
+    title: "Room 204",
+    description: descriptions["classroom"].description,
+    floor: 2,
+    map: { x: 72.1, y: 77.7 },
+    buildingMap: { x: 15.9, y: 7.6 },
+  },
+
+  "B1-F2-FACULTY-ROOM": {
+    locationType: "faculty",
+    title: "Faculty Room",
+    description: descriptions["faculty"].description,
+    floor: 2,
+    map: { x: 56.3, y: 84.7 },
+    buildingMap: { x: 15.9, y: 7.6 },
+  },
 };
 
 export default sr1Floor2;

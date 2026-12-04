@@ -1,5 +1,55 @@
+import descriptions from "../locationDescriptions";
+
 const sr2Floor2 = {
- 
+  "B2-F2-RESTROOM-MEN": {
+    locationType: "restroom",
+    title: "Men's Restroom",
+    description: descriptions["restroom-men"].description,
+    floor: 2,
+    map: { x: 93.9, y: 61.8 },
+  },
+
+  "B2-F2-RESTROOM-WOMEN": {
+    locationType: "restroom",
+    title: "Women's Restroom",
+    description: descriptions["restroom-women"].description,
+    floor: 2,
+    map: { x: 91.9, y: 61.8 },
+  },
+
+  "B2-F2-ROOM-201": {
+    locationType: "classroom",
+    title: "Room 201 (Lecture & Demonstration Room A)",
+    description: descriptions["classroom"].description,
+    floor: 2,
+    map: { x: 66.0, y: 52.8 },
+  },
+
+  "B2-F2-ROOM-202": {
+    locationType: "laboratory",
+    title: "Room 202 (Virtual Laboratory)",
+    description: descriptions["virtual-laboratory"].description,
+    floor: 2,
+    map: { x: 77.6, y: 52.8 },
+  },
+  
+  "B2-F2-ROOM-203": {
+    locationType: "classroom",
+    title: "Room 203 (Lecture & Demonstration Room B)",
+    description: descriptions["classroom"].description,
+    floor: 2,
+    map: { x: 88.9, y: 52.8 },
+   },
+
+   "B2-F2-FACULTY": {
+    locationType: "faculty",
+    title: "Faculty Room",
+    description: descriptions["faculty"].description,
+    floor: 2,
+    map: { x: 81.0, y: 56.3 },
+   },
+
+
 };
 
 export default sr2Floor2;

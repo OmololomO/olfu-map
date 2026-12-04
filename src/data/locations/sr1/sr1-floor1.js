@@ -1,33 +1,79 @@
-
+import descriptions from "../locationDescriptions";
 
 const sr1Floor1 = {
-  "L11": {
+  "B1-F1-ADMISSION-OFFICE": {
     locationType: "facility",
     title: "Admissions Office",
-    description: "AAAAAAAAAAAAAAAAAAAAAA",
+    description: descriptions["admission-office"].description,
     floor: 1,
     map: { x: 56.3, y: 86.1 },
-    buildingMap: { x: 9.9, y: 63.0 },
+    buildingMap: { x: 9.9, y: 63.0 },                         
   },
 
-  "L12": {
+  
+  "B1-F1-ITO": {
+    locationType: "facility",
+    title: "ITO",
+    description: descriptions["ito"].description,
+    floor: 1,
+    map: { x: 57.4, y: 83.9 },
+    buildingMap: { x: 9.9, y: 63.0 },                         
+  },
+
+
+  "B1-F1-RESTROOM-WOMEN": {
     locationType: "restroom",
     title: "Women's Restroom",
-    description: "Public restroom facility designated for women.",
+    description: descriptions["restroom-women"].description,
     floor: 1,
     map: { x: 57.8, y: 78.6 },
     buildingMap: { x: 15.9, y: 17.0 },
   },
 
-  "L13": {
+  "B1-F1-RESTROOM-MEN": {
     locationType: "restroom",
     title: "Men's Restroom",
-    description: "Public restroom facility designated for men.",
+    description: descriptions["restroom-men"].description,
     floor: 1,
     map: { x: 57.8, y: 76.9 },
     buildingMap: { x: 15.9, y: 7.6 },
   },
 
+  "B1-F1-SFS": {
+    locationType: "facility",
+    title: "Student Financial Services",
+    description: descriptions["student-financial-services"].description,
+    floor: 1,
+    map: { x: 74.2, y: 79.9 },
+    buildingMap: { x: 15.9, y: 7.6 },
+  },
+
+  "B1-F1-REGISTRAR": {
+    locationType: "facility",
+    title: "Registrar",
+    description: descriptions["registrar"].description,
+    floor: 1,
+    map: { x: 64.6, y: 82.1 },
+    buildingMap: { x: 15.9, y: 7.6 },
+  },
+
+  "B1-F1-HRD": {
+    locationType: "facility",
+    title: "HRD",
+    description: descriptions["hrd"].description,
+    floor: 1,
+    map: { x: 61.7, y: 77.7 },
+    buildingMap: { x: 15.9, y: 7.6 },
+  },
+
+  "B1-F1-CAMPUS-ADMIN": {
+    locationType: "facility",
+    title: "Campus Admin",
+    description: descriptions["campus-admin"].description,
+    floor: 1,
+    map: { x: 65.6, y: 77.7 },
+    buildingMap: { x: 15.9, y: 7.6 },
+  },
 };
 
 export default sr1Floor1;

@@ -1,4 +1,101 @@
+import descriptions from "../locationDescriptions";
+
 const sr3Floor2 = {
+  "B3-F2-RESTROOM-MEN": {
+    locationType: "restroom",
+    title: "Men's Restroom",
+    description: descriptions["restroom-men"].description,
+    floor: 2,
+    map: { x: 66.5, y: 47.3 },
+  },
+
+  "B3-F2-RESTROOM-WOMEN": {
+    locationType: "restroom",
+    title: "Women's Restroom",
+    description: descriptions["restroom-women"].description,
+    floor: 2,
+    map: { x: 90.1, y: 47.1 },
+  },
+  
+  "B3-F2-ROOM-201": {
+    locationType: "laboratory",
+    title: "Room 201 (Computer Laboratory)",
+    description: descriptions["computer-labratory"].description,
+    floor: 2,
+    map: { x: 70.3, y: 45.9 },
+  },
+
+  "B3-F2-ROOM-202": {
+    locationType: "laboratory",
+    title: "Room 202 (Computer Laboratory)",
+    description: descriptions["computer-labratory"].description,
+    floor: 2,
+    map: { x: 74.9, y: 45.9 },
+  },
+
+  "B3-F2-ROOM-203": {
+    locationType: "classroom",
+    title: "Room 203",
+    description: descriptions["classroom"].description,
+    floor: 2,
+    map: { x: 79.4, y: 45.9 },
+  },
+
+  "B3-F2-ROOM-204": {
+    locationType: "classroom",
+    title: "Room 204",
+    description: descriptions["classroom"].description,
+    floor: 2,
+    map: { x: 83.9, y: 45.9 },
+  },
+
+  "B3-F2-ROOM-205": {
+    locationType: "classroom",
+    title: "Room 205",
+    description: descriptions["classroom"].description,
+    floor: 2,
+    map: { x: 65.7, y: 39.7 },
+  },
+
+  "B3-F2-ROOM-206": {
+    locationType: "classroom",
+    title: "Room 206",
+    description: descriptions["classroom"].description,
+    floor: 2,
+    map: { x: 70.3, y: 39.7 },
+  },
+
+  "B3-F2-ROOM-207": {
+    locationType: "classroom",
+    title: "Room 207",
+    description: descriptions["classroom"].description,
+    floor: 2,
+    map: { x: 74.9, y: 39.7 },
+  },
+
+  "B3-F2-ROOM-208": {
+    locationType: "classroom",
+    title: "Room 208",
+    description: descriptions["classroom"].description,
+    floor: 2,
+    map: { x: 79.4, y: 39.7 },
+  },
+
+  "B3-F2-ROOM-209": {
+    locationType: "classroom",
+    title: "Room 209",
+    description: descriptions["classroom"].description,
+    floor: 2,
+    map: { x: 83.9, y: 39.7 },
+  },
+
+  "B3-F2-ROOM-210": {
+    locationType: "classroom",
+    title: "Room 210",
+    description: descriptions["classroom"].description,
+    floor: 2,
+    map: { x: 88.5, y: 39.7 },
+  },
 
 };
 

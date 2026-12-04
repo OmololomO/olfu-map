@@ -1,7 +1,7 @@
 import "../../pins.css";
 
 const sr3Floor1 = {
-    "B3-GF-AUDI": {
+  "B3-GF-AUDI": {
     sceneType: "room",
     title: "Auditorium",
     description: "",
@@ -88,15 +88,13 @@ const sr3Floor1 = {
       },
 
       // Info Pins
-       {
+      {
         type: "info",
-        text: "Men's Restrooms",
+        locationId: "B3-F1-RESTROOM-MEN",
         cssClass: "hotspot-pin men-restroom",
         pitch: 0,
         yaw: -143.2,
-        description: "",
       },
-
     ],
   },
 
@@ -133,7 +131,7 @@ const sr3Floor1 = {
       },
 
       // Info Pins
-       {
+      {
         type: "info",
         text: "Elevator",
         cssClass: "hotspot-pin elevator",
@@ -189,19 +187,17 @@ const sr3Floor1 = {
       // Info Pins
       {
         type: "info",
-        text: "Health & Wellness Center",
+        locationId: "B3-F1-HEALTH-WELLNESS-CENTER",
         cssClass: "hotspot-pin info",
         pitch: 1.8,
         yaw: -310.9,
-        description: "",
       },
       {
         type: "info",
-        text: "Discipline Office",
+        locationId: "B3-F1-DISCIPLINE-OFFICE",
         cssClass: "hotspot-pin info",
         pitch: 0.6,
         yaw: -135.3,
-        description: "",
       },
     ],
   },
@@ -251,19 +247,17 @@ const sr3Floor1 = {
       // Info Pins
       {
         type: "info",
-        text: "Accreditation Room",
+        locationId: "B3-F1-ACCREDITATION-ROOM",
         cssClass: "hotspot-pin info",
         pitch: -1.8,
         yaw: 236.6,
-        description: "",
       },
       {
         type: "info",
-        text: "Center For Guidance Services",
+        locationId: "B3-F1-CENTER-FOR-GUIADANCE-SERVICES",
         cssClass: "hotspot-pin info",
         pitch: -0.4,
         yaw: 318.9,
-        description: "",
       },
     ],
   },
@@ -313,11 +307,10 @@ const sr3Floor1 = {
       // Info Pins
       {
         type: "info",
-        text: "Program Head Office",
+        locationId: "B3-F1-PROGRAM-HEAD-OFFICE",
         cssClass: "hotspot-pin info",
         pitch: -2.4,
         yaw: -82.8,
-        description: "",
       },
     ],
   },

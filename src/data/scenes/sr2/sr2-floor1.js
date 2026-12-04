@@ -35,19 +35,17 @@ const sr2Floor1 = {
       // Info Pins
       {
         type: "info",
-        text: "Discussion Room 1",
+        locationId: "B2-F1-DISCUSSION-ROOM-1",
         cssClass: "hotspot-pin info",
         pitch: -3,
         yaw: 73.2,
-        description: "",
       },
       {
         type: "info",
-        text: "Discussion Room 2",
+        locationId: "B2-F1-DISCUSSION-ROOM-2",
         cssClass: "hotspot-pin info",
         pitch: -3,
         yaw: 98.3,
-        description: "",
       },
     ],
   },
@@ -86,11 +84,10 @@ const sr2Floor1 = {
       // Info Pins
       {
         type: "info",
-        text: "Book Shelves",
+        locationId: "B2-F1-STACK-ROOM",
         cssClass: "hotspot-pin info",
         pitch: -1,
         yaw: 0.6,
-        description: "",
       },
     ],
   },
@@ -302,19 +299,17 @@ const sr2Floor1 = {
       // Info Pins
       {
         type: "info",
-        text: "Men's Restrooms",
+        locationId: "B2-F1-RESTROOM-MEN",
         cssClass: "hotspot-pin men-restroom",
         pitch: -2.9,
         yaw: 194.5,
-        description: "Public restroom facility designated for men.",
       },
       {
         type: "info",
-        text: "Women's Restrooms",
+        locationId: "B2-F1-RESTROOM-WOMEN",
         cssClass: "hotspot-pin women-restroom",
         pitch: -2.9,
         yaw: 200.8,
-        description: "Public restroom facility designated for women.",
       },
     ],
   },
@@ -329,7 +324,7 @@ const sr2Floor1 = {
     floor: 1,
     map: { x: 58.6, y: 54.9 },
     buildingMap: { x: 4.0, y: 30.6 },
-hotSpots: [
+    hotSpots: [
       {
         type: "scene",
         text: "Enter Library",

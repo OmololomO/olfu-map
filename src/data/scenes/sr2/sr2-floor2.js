@@ -90,19 +90,17 @@ const sr2Floor2 = {
       // Info Pins
       {
         type: "info",
-        text: "SR2 Room 203 / Lecture & Demonstration Room B",
+        locationId: "B2-F2-ROOM-203",
         cssClass: "hotspot-pin info",
         pitch: -7.3,
         yaw: 49,
-        description: "",
       },
       {
         type: "info",
-        text: "SR2 Room 203 / Lecture & Demonstration Room B",
+        locationId: "B2-F2-ROOM-203",
         cssClass: "hotspot-pin info",
         pitch: -6,
         yaw: -66,
-        description: "",
       },
     ],
   },
@@ -142,29 +140,25 @@ const sr2Floor2 = {
       // Info Pins
       {
         type: "info",
-        text: "Faculty Room",
+        locationId: "B2-F2-FACULTY",
         cssClass: "hotspot-pin info",
         pitch: -6,
         yaw: 102.5,
-        description: "",
       },
       {
         type: "info",
-        text: "Virtual Labratory",
+        locationId: "B2-F2-ROOM-202",
         cssClass: "hotspot-pin info",
         pitch: -7.7,
         yaw: 39.4,
-        description: "",
       },
       {
         type: "info",
-        text: "Virtual Labratory",
+        locationId: "B2-F2-ROOM-202",
         cssClass: "hotspot-pin info",
         pitch: -6,
         yaw: -55.7,
-        description: "",
       },
-      
     ],
   },
 
@@ -203,19 +197,17 @@ const sr2Floor2 = {
       // Info Pins
       {
         type: "info",
-        text: "SR2 Room 201 / Lecture & Demonstration Room A",
+        locationId: "B2-F2-ROOM-201",
         cssClass: "hotspot-pin info",
         pitch: -6,
         yaw: 42.6,
-        description: "",
       },
       {
         type: "info",
-        text: "SR2 Room 201 / Lecture & Demonstration Room A",
+        locationId: "B2-F2-ROOM-201",
         cssClass: "hotspot-pin info",
         pitch: -5,
         yaw: -52.4,
-        description: "",
       },
     ],
   },
@@ -264,7 +256,7 @@ const sr2Floor2 = {
     ],
   },
 
-"B2-F2-NAV-06": {
+  "B2-F2-NAV-06": {
     
     title: "B2-F2-NAV-06",
     description: "",
@@ -373,19 +365,17 @@ const sr2Floor2 = {
       // Info Pins
       {
         type: "info",
-        text: "Men's Restrooms",
+        locationId: "B2-F2-RESTROOM-MEN",
         cssClass: "hotspot-pin men-restroom",
         pitch: -1.9,
         yaw: 101.9,
-        description: "",
       },
       {
         type: "info",
-        text: "Women's Restrooms",
+        locationId: "B2-F2-RESTROOM-WOMEN",
         cssClass: "hotspot-pin women-restroom",
         pitch: -2.4,
         yaw: 108.3,
-        description: "",
       },
       {
         type: "info",

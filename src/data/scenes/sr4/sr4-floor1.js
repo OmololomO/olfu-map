@@ -1,7 +1,7 @@
 import "../../pins.css";
 
 const sr4Floor1 = {
-      "S41": {
+  "S41": {
     
     title: "SR4 Library",
     description: "",
@@ -134,27 +134,24 @@ const sr4Floor1 = {
       // Info Pins
       {
         type: "info",
-        text: "Classroom 101",
+        locationId: "classroom",
         cssClass: "hotspot-pin info",
         pitch: -3.5,
         yaw: 222.7,
-        description: "",
       },
       {
         type: "info",
-        text: "Classroom 102",
+        locationId: "classroom",
         cssClass: "hotspot-pin info",
         pitch: -5.8,
         yaw: 151.3,
-        description: "",
       },
       {
         type: "info",
-        text: "Classroom 103",
+        locationId: "classroom",
         cssClass: "hotspot-pin info",
         pitch: -3,
         yaw: 117.9,
-        description: "",
       },
     ],
   },

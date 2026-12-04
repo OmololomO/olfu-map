@@ -1,3 +1,5 @@
+import descriptions from "../locationDescriptions";
+
 const sr4Floor3 = {
 
 };

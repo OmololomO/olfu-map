@@ -1,8 +1,10 @@
+import descriptions from "../locationDescriptions";
+
 const sr4Floor1 = {
-  "L41": {
+  "B4-F1-LIBRARY": {
     locationType: "facility",
-    title: "SR4 Library",
-    description: "",
+    title: "Library",
+    description: descriptions["library"].description,
     floor: 1,
     map: { x: 90.4, y: 28.1 },
   },

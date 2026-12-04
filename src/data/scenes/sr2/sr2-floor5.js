@@ -124,29 +124,25 @@ const sr2Floor5 = {
       // Info Pins
       {
         type: "info",
-        text: "Medical Technology Labratory 3",
+        locationId: "B2-F5-ROOM-503",
         cssClass: "hotspot-pin info",
         pitch: -2.2,
         yaw: 196.3,
-        description: "",
       },
       {
         type: "info",
-        text: "Medical Technology Labratory 3",
+        locationId: "B2-F5-ROOM-503",
         cssClass: "hotspot-pin info",
         pitch: -4.5,
         yaw: 322,
-        description: "",
       },
       {
         type: "info",
-        text: "Medical Technology Labratory 2",
+        locationId: "B2-F5-ROOM-502",
         cssClass: "hotspot-pin info",
         pitch: -3.7,
         yaw: 128.3,
-        description: "",
       },
-      
     ],
   },
 
@@ -185,19 +181,17 @@ const sr2Floor5 = {
       // Info Pins
       {
         type: "info",
-        text: "Medical Technology Labratory 1",
+        locationId: "B2-F5-ROOM-501",
         cssClass: "hotspot-pin info",
         pitch: -5.4,
         yaw: 47.3,
-        description: "",
       },
       {
         type: "info",
-        text: "Medical Technology Labratory 2",
+        locationId: "B2-F5-ROOM-502",
         cssClass: "hotspot-pin info",
         pitch: -5.5,
         yaw: 123.3,
-        description: "",
       },
     ],
   },
@@ -237,11 +231,10 @@ const sr2Floor5 = {
       // Info Pins
       {
         type: "info",
-        text: "Medical Technology Labratory 1",
+        locationId: "B2-F5-ROOM-501",
         cssClass: "hotspot-pin info",
         pitch: -1.8,
         yaw: 329.3,
-        description: "",
       },
     ],
   },
@@ -291,11 +284,10 @@ const sr2Floor5 = {
       // Info Pins
       {
         type: "info",
-        text: "Medical Technology Instrumentation Room",
+        locationId: "B2-F5-ROOM-MTIR",
         cssClass: "hotspot-pin info",
         pitch: -4.5,
         yaw: 15.8,
-        description: "",
       },
     ],
   },
@@ -353,41 +345,37 @@ const sr2Floor5 = {
       },
 
       // Info Pins
-       {
+      {
         type: "info",
-        text: "Men's Restrooms",
+        locationId: "B2-F5-RESTROOM-MEN",
         cssClass: "hotspot-pin men-restroom",
         pitch: -1.8,
         yaw: 105.8,
-        description: "",
       },
       {
         type: "info",
-        text: "Women's Restrooms",
+        locationId: "B2-F5-RESTROOM-WOMEN",
         cssClass: "hotspot-pin women-restroom",
         pitch: -2.2,
         yaw: 112.6,
-        description: "",
       },
       {
         type: "info",
-        text: "Medical Technology Instrumentation Room",
+        locationId: "B2-F5-ROOM-MTIR",
         cssClass: "hotspot-pin info",
         pitch: -2,
         yaw: 202.4,
-        description: "",
       },
       {
         type: "info",
-        text: "Medical Technology Instrumentation Room",
+        locationId: "B2-F5-ROOM-MTIR",
         cssClass: "hotspot-pin info",
         pitch: -1.7,
         yaw: 340.5,
-        description: "",
       },
     ],
   },
 
-}
+};
 
 export default sr2Floor5;
