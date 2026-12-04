@@ -82,9 +82,15 @@ export default function SearchBar({ locations, onSelect }) {
                   {highlightMatch(location.title, query)}
                 </span>
 
-                <span className="result-details">
-                  {location.building} • Floor {location.floor}
-                </span>
+                {location.building === "Outside" || location.building === "Canteen" ? (
+                  <span className="result-details">
+                    {location.building}
+                  </span>
+                ) : (
+                  <span className="result-details">
+                    {location.building} • Floor {location.floor}
+                  </span>
+                )}
               </button>
             ))
           ) : (
