@@ -82,7 +82,7 @@ function App() {
       <header className="app-nav d-flex align-items-center justify-content-between px-3">
         {/* Website Logo & Name */}
         <div className="d-flex align-items-center gap-2">
-          <img src="/website_logo.png" alt="" height="32" />
+          <img src="/fatimap-logo.png" alt="" height="32" />
           <span className="brand fs-5">FATIMAP</span>
         </div>
 
