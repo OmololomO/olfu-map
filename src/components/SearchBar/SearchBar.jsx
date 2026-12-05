@@ -1,8 +1,12 @@
-
 import { useState } from "react";
 import "./SearchBar.css";
 
-export default function SearchBar({ locations, onSelect }) {
+export default function SearchBar({
+  locations = {},
+  mainBuildings = {},
+  onSelect,
+  onSelectBuilding,
+}) {
   const [query, setQuery] = useState("");
 
   function highlightMatch(text, search) {
@@ -23,15 +27,47 @@ export default function SearchBar({ locations, onSelect }) {
     );
   }
 
-  const results = Object.entries(locations).filter(([, location]) =>
-    location.title?.trim().toLowerCase().includes(query.trim().toLowerCase()),
-  );
+  const searchText = query.trim().toLowerCase();
+  const matches = (title) => title?.trim().toLowerCase().includes(searchText);
+
+  // Buildings first (typing "SR1" should find the building before its rooms), then locations.
+  // Each result has the same shape, so the list below can draw them the same way.
+  const results = [
+    ...Object.entries(mainBuildings)
+      .filter(([, building]) => matches(building.title))
+      .map(([id, building]) => ({
+        key: `building-${id}`,
+        id,
+        kind: "building",
+        title: building.title,
+        details: "Building", // buildings have no floor or building of their own
+      })),
+
+    ...Object.entries(locations)
+      .filter(([, location]) => matches(location.title) || matches(location.building))
+      .map(([id, location]) => ({
+        key: `location-${id}`,
+        id,
+        kind: "location",
+        title: location.title,
+        details:
+          location.building === "Outside" || location.building === "Canteen"
+            ? location.building
+            : `${location.building} • Floor ${location.floor}`,
+      })),
+  ];
+
+  function choose(result) {
+    if (result.kind === "building") {
+      onSelectBuilding?.(result.id);
+    } else {
+      onSelect?.(result.id);
+    }
+    setQuery("");
+  }
 
   function handleSearch() {
-    if (results.length > 0) {
-      onSelect(results[0][0]);
-      setQuery("");
-    }
+    if (results.length > 0) choose(results[0]);
   }
 
   return (
@@ -69,28 +105,13 @@ export default function SearchBar({ locations, onSelect }) {
       {query.trim() && (
         <div className="search-results">
           {results.length > 0 ? (
-            results.slice(0, 6).map(([id, location]) => (
-              <button
-                key={id}
-                type="button"
-                onClick={() => {
-                  onSelect(id);
-                  setQuery("");
-                }}
-              >
+            results.map((result) => (
+              <button key={result.key} type="button" onClick={() => choose(result)}>
                 <span className="result-title">
-                  {highlightMatch(location.title, query)}
+                  {highlightMatch(result.title, query)}
                 </span>
 
-                {location.building === "Outside" || location.building === "Canteen" ? (
-                  <span className="result-details">
-                    {location.building}
-                  </span>
-                ) : (
-                  <span className="result-details">
-                    {location.building} • Floor {location.floor}
-                  </span>
-                )}
+                <span className="result-details">{result.details}</span>
               </button>
             ))
           ) : (

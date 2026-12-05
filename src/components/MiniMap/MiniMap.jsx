@@ -8,6 +8,7 @@ import { FLOORS, FLOOR_MAPS, BUILDING_MAPS } from "../../data/floors";
 export default function MiniMap({
   scenes,
   locations,
+  mainBuildings,
   floor,
   building,
   onFloorChange,
@@ -47,7 +48,7 @@ export default function MiniMap({
   const { viewportRef, contentRef, contentStyle, view, dragged, bind, zoomBy, focusOn } =
     usePanZoom({
       zoomOutLimit: 1,
-      zoomInLimit: 8,
+      zoomInLimit: 10,
       startZoom: building === "Outside" || building === "Canteen" ? 2 : 1.5,
       panLimit: "to-center",
       centeredPin,
@@ -85,10 +86,12 @@ export default function MiniMap({
             <MapPins
               scenes={scenes}
               locations={locations}
+              mainBuildings={mainBuildings}
               activeId={startingSceneID}
               floor={floor}
               building={building}
               zoom={view.zoom}
+              locationPinLabelMinZoom={2.5}
               dragged={dragged}
               onPinClick={onPinClick}
               devMode={devMode}

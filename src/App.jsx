@@ -14,6 +14,7 @@ import LocationFilter from "./components/LocationFilter/LocationFilter";
 // Datas
 import scenes from "./data/scenes";
 import locations from "./data/locations";
+import mainBuildings from "./data/mainBuildings";
 import { FLOOR_MAPS, BUILDING_MAPS } from "./data/floors";
 import { LOCATION_TYPES } from "./data/locations/locationTypes";
 
@@ -66,6 +67,13 @@ function App() {
       title: location.title,
       description: location.description,
     });
+  }
+
+  function focusBuilding(id) {
+    const building = mainBuildings[id];
+    if (!building?.map) return;
+    setView("map");
+    setMapFocus({ x: building.map.x, y: building.map.y, zoom: 4 });
   }
 
   return (
@@ -138,6 +146,7 @@ function App() {
             <MiniMap
               scenes={scenes}
               locations={locations}
+              mainBuildings={mainBuildings}
               floor={floor}
               building={currentBuilding}
               mapSrc={mapSrc}
@@ -152,6 +161,7 @@ function App() {
             <MapViewer
               scenes={scenes}
               locations={locations}
+              mainBuildings={mainBuildings}
               floor={floor}
               building={activeMapBuilding}
               mapSrc={mapSrc}
@@ -159,6 +169,7 @@ function App() {
               startingSceneID={sceneId}
               onPinClick={goToScene}
               onLocationClick={focusLocation}
+              onBuildingClick={focusBuilding}
               devMode={devMode}
               focus={mapFocus}
               locationFilter={locationFilter}
@@ -173,7 +184,7 @@ function App() {
         )}
 
         <div className="map-toolbar">
-          <SearchBar locations={locations} onSelect={focusLocation} />
+          <SearchBar locations={locations} mainBuildings={mainBuildings} onSelect={focusLocation} onSelectBuilding={focusBuilding} />
           {view === "map" && (
             <LocationFilter
               types={LOCATION_TYPES}

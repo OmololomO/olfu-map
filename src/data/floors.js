@@ -2,6 +2,9 @@
 // Campus-wide floor maps
 export const FLOORS = [1, 2, 3, 4, 5];
 
+
+export const MAP = "/maps/olfu_map.svg";
+
 export const FLOOR_MAPS = {
   1: "/maps/olfu_map_floor_1.svg",
   2: "/maps/olfu_map_floor_2.svg",

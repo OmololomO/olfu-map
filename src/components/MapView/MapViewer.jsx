@@ -3,17 +3,19 @@ import usePanZoom from "../../utils/usePanZoom";
 import MapPins from "../MapPins/MapPins";
 import "./MapViewer.css";
 import FloorControls from "../FloorControls/FloorControls";
-import { FLOORS, FLOOR_MAPS, BUILDING_MAPS } from "../../data/floors";
+import { FLOORS, MAP, FLOOR_MAPS, BUILDING_MAPS } from "../../data/floors";
 
 export default function MapViewer({
   scenes,
   locations,
+  mainBuildings,
   floor,
   building,
   onFloorChange,
   startingSceneID,
   onPinClick,
   onLocationClick,
+  onBuildingClick,
   devMode,
   focus,
   mapSrc = FLOOR_MAPS[floor],
@@ -23,8 +25,8 @@ export default function MapViewer({
 }) {
   const { viewportRef, contentRef, contentStyle, view, dragged, bind, zoomBy, focusOn } =
     usePanZoom({
-      zoomOutLimit: 0.5,
-      zoomInLimit: 30,
+      zoomOutLimit: 1,
+      zoomInLimit: 10,
       startZoom: 1,
       panLimit: "to-center",
       centeredPin: scenes[startingSceneID]?.map,
@@ -56,32 +58,42 @@ export default function MapViewer({
         }}
       >
         <div ref={contentRef} className="map-content" style={contentStyle}>
-          <img
-            src={mapSrc}
-            alt={`Campus map, floor ${floor}`}
-            draggable={false}
-            onClick={(e) => {
-              if (!e.altKey) return;
+          {view.zoom < 2 ? (
+            <img
+              src={MAP}
+              alt={`Zoomed campus map`}
+              draggable={false}
+            />
+          ) : (
+            <img
+              src={mapSrc}
+              alt={`Campus map, floor ${floor}`}
+              draggable={false}
+              onClick={(e) => {
+                if (!e.altKey) return;
 
-              const x = (e.nativeEvent.offsetX / e.target.clientWidth) * 100;
+                const x = (e.nativeEvent.offsetX / e.target.clientWidth) * 100;
+                const y = (e.nativeEvent.offsetY / e.target.clientHeight) * 100;
 
-              const y = (e.nativeEvent.offsetY / e.target.clientHeight) * 100;
-
-              console.log(`map: { x: ${x.toFixed(1)}, y: ${y.toFixed(1)} },`);
-            }}
-          />
+                console.log(`map: { x: ${x.toFixed(1)}, y: ${y.toFixed(1)} },`);
+              }}
+            />
+          )}
 
           <MapPins
             scenes={scenes}
             locations={locations}
             floor={floor}
+            mainBuildings={mainBuildings}
             building={building}
             zoom={view.zoom}
-            scenePinMinZoom={2.5}
+            scenePinMinZoom={3}
+            locationPinMinZoom={2}
             locationFilter={locationFilter}
             dragged={dragged}
             onPinClick={onPinClick}
             onLocationClick={onLocationClick}
+            onBuildingClick={onBuildingClick}
             devMode={devMode}
           />
         </div>

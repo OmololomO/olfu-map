@@ -3,15 +3,19 @@ import "./MapPins.css";
 export default function MapPins({
   scenes,
   locations = {},
+  mainBuildings,
   activeId,
   floor,
   building,
   zoom,
   scenePinMinZoom = 0, // scene pins only show at this zoom or higher (0 = always)
+  locationPinMinZoom = 0,
+  locationPinLabelMinZoom = 0,
   locationFilter = "all", // "all" or a locationType value from locationTypes.js
   dragged,
   onPinClick,
-  onLocationClick, // The description will appear in the MapViewer, currently not implemented yet
+  onLocationClick,
+  onBuildingClick,
   devMode = false,
 }) {
 
@@ -62,9 +66,12 @@ export default function MapPins({
 
     if (locationFilter !== "all" && loc.locationType !== locationFilter) return null;
     
+    if (zoom < locationPinMinZoom && loc.building !== "Outside") {
+      return null
+    }
+    
     if (
       building !== "Outside" &&
-      building !== "Canteen" &&
       loc.building !== building
     ) {
       return null;
@@ -124,12 +131,56 @@ export default function MapPins({
             </svg>
           )}
         </span>
-
-        {zoom >= 1.5 && (
+        
+        {zoom >= locationPinLabelMinZoom && (
           <span className="location-label">
             <span className="location-name">{cleanTitle || id}</span>
           </span>
         )}
+
+      </button>
+    );
+  });
+
+  const mainBuildingPins = Object.entries(mainBuildings).map(([id, b]) => {
+    if (zoom >= locationPinMinZoom) return null;
+
+    const pinPosition = b.map;
+    if (!pinPosition) return null;
+
+    return (
+      <button
+        key={`building-${id}`}
+        type="button"
+        className="building-pin"
+        style={{
+          left: `${pinPosition.x}%`,
+          top: `${pinPosition.y}%`,
+          transform: `translate(-50%, -50%) scale(${1 / zoom})`,
+        }}
+        title={b.title}
+        onClick={() => {
+          if (!dragged.current) onBuildingClick?.(id, b);
+        }}
+      >
+        <span className="building-icon">
+          <svg
+              viewBox="0 0 24 24"
+              width="23"
+              height="23"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            >
+              <path d="M3 21h18M5 21V7l7-4 7 4v14" />
+              <path d="M9 21v-7h6v7M9 9h.01M15 9h.01" />
+            </svg>
+        </span>
+        <span className="building-label">
+          <span className="building-name">{b.title}</span>
+        </span>
       </button>
     );
   });
@@ -138,6 +189,7 @@ export default function MapPins({
     <>
       {scenePins}
       {locationPins}
+      {mainBuildingPins}
     </>
   );
 }
