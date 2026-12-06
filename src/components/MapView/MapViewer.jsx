@@ -58,27 +58,19 @@ export default function MapViewer({
         }}
       >
         <div ref={contentRef} className="map-content" style={contentStyle}>
-          {view.zoom < 2 ? (
-            <img
-              src={MAP}
-              alt={`Zoomed campus map`}
-              draggable={false}
-            />
-          ) : (
-            <img
-              src={mapSrc}
-              alt={`Campus map, floor ${floor}`}
-              draggable={false}
-              onClick={(e) => {
-                if (!e.altKey) return;
+          <img
+            src={view.zoom < 2 && !devMode ? MAP : mapSrc}
+            alt={view.zoom < 2 ? "Zoomed campus map" : `Campus map, floor ${floor}`}
+            draggable={false}
+            onClick={(e) => {
+              if (!e.altKey) return;
 
-                const x = (e.nativeEvent.offsetX / e.target.clientWidth) * 100;
-                const y = (e.nativeEvent.offsetY / e.target.clientHeight) * 100;
+              const x = (e.nativeEvent.offsetX / e.target.clientWidth) * 100;
+              const y = (e.nativeEvent.offsetY / e.target.clientHeight) * 100;
 
-                console.log(`map: { x: ${x.toFixed(1)}, y: ${y.toFixed(1)} },`);
-              }}
-            />
-          )}
+              console.log(`map: { x: ${x.toFixed(1)}, y: ${y.toFixed(1)} },`);
+            }}
+          />
 
           <MapPins
             scenes={scenes}

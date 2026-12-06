@@ -143,6 +143,7 @@ export default function MapPins({
   });
 
   const mainBuildingPins = Object.entries(mainBuildings).map(([id, b]) => {
+    if (devMode) return null;
     if (zoom >= locationPinMinZoom) return null;
 
     const pinPosition = b.map;
