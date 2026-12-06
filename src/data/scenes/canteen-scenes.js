@@ -2,24 +2,8 @@ import "../pins.css";
 
 
 const scenes = {
-  // gate: {                               // ID
-  //   title: "Main Gate",                 // Name of place
-  //   panorama: "/panoramas/test.jpg",    // Image path
-  //   description: "",                    // Description of place
-  //   map: { x: 10, y: 25 },              // Pin Position On The Map 
-  //   hotSpots: [                         // Buttons That Go To Other Panoramas
-  //     {
-  //       pitch: -5,                      // y-axis (up/down)
-  //       yaw: 90,                        // x-axis (left/right)
-  //       type: "scene",                  
-  //       text: "Go to Path",             // Text To Show On Button Focused
-  //       sceneId: "path",                // Panorama To Go To
-  //     },
-  //   ],
-  // },
-
   "CN-01": {
-    panorama: "/panoramas/Canteen/Canteen.jpg",
+    panorama: "/panoramas/Canteen/CN-01.jpg",
     pitch: 0,
     yaw: 0,
     floor: 1,
@@ -41,7 +25,7 @@ const scenes = {
         cssClass: "hotspot-pin exit-door",
         pitch: -0.4,
         yaw: -184,
-        sceneId: "6",
+        sceneId: "RD-02",
         targetPitch: 0,
         targetYaw: 0,
       },

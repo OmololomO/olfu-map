@@ -73,9 +73,9 @@ const sr1Floor1 = {
         cssClass: "hotspot-pin exit-door",
         pitch: 3,
         yaw: 91,
-        sceneId: "S1C",
-        targetPitch: 1,
-        targetYaw: 185,
+        sceneId: "MAIN-RD-02",
+        targetPitch: 4.3,
+        targetYaw: 91,
       },
       // Info Pins
       {
@@ -150,7 +150,7 @@ const sr1Floor1 = {
         cssClass: "hotspot-pin exit-door",
         pitch: 1,
         yaw: 89.6,
-        sceneId: "AAAA",
+        sceneId: "RD-10",
         targetPitch: 2,
         targetYaw: 91,
       },

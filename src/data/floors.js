@@ -3,14 +3,14 @@
 export const FLOORS = [1, 2, 3, 4, 5];
 
 
-export const MAP = "/maps/olfu_map.svg";
+export const MAP = "/maps/olfu-map.svg";
 
 export const FLOOR_MAPS = {
-  1: "/maps/olfu_map_floor_1.svg",
-  2: "/maps/olfu_map_floor_2.svg",
-  3: "/maps/olfu_map_floor_3.svg",
-  4: "/maps/olfu_map_floor_4.svg",
-  5: "/maps/olfu_map_floor_5.svg",
+  1: "/maps/olfu-map-floor-1.svg",
+  2: "/maps/olfu-map-floor-2.svg",
+  3: "/maps/olfu-map-floor-3.svg",
+  4: "/maps/olfu-map-floor-4.svg",
+  5: "/maps/olfu-map-floor-5.svg",
 };
 
 // Individual building floor maps

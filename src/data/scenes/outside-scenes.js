@@ -1,24 +1,8 @@
 import "../pins.css";
 
 const scenes = {
-  // gate: {                               // ID
-  //   title: "Main Gate",                 // Name of place
-  //   panorama: "/panoramas/test.jpg",    // Image path
-  //   description: "",                    // Description of place
-  //   map: { x: 10, y: 25 },              // Pin Position On The Map 
-  //   hotSpots: [                         // Buttons That Go To Other Panoramas
-  //     {
-  //       pitch: -5,                      // y-axis (up/down)
-  //       yaw: 90,                        // x-axis (left/right)
-  //       type: "scene",                  
-  //       text: "Go to Path",             // Text To Show On Button Focused
-  //       sceneId: "path",                // Panorama To Go To
-  //     },
-  //   ],
-  // },
-
   "B1-ENTRANCE-01": {
-    panorama: "panoramas/Outside/OUTSIDE_MAINPATHWAY_NAV03.jpg",
+    panorama: "panoramas/Outside/B1-ENTRANCE-01.jpg",
     pitch: 0,
     yaw: 0,
     floor: 1,
@@ -47,28 +31,28 @@ const scenes = {
     ],
   },
 
-  "MAIN-RD-01": {
-    panorama: "panoramas/Outside/OUTSIDE_MAINPATHWAY_NAV03.jpg",
-    pitch: 0,
-    yaw: 0,
-    floor: 1,
-    map: { x: 50, y: 91.74 },
-    hotSpots: [
-      {
-        type: "scene",
-        text: "Enter SR1",
-        cssClass: "hotspot-pin enter-door",
-        pitch: 0,
-        yaw: 0,
-        sceneId: "S1A",
-        targetPitch: 0,
-        targetYaw: 179,
-      },
-    ],
-  },
+  // "MAIN-RD-01": {
+  //   panorama: "panoramas/Outside/MAIN-RD-01.jpg",
+  //   pitch: 0,
+  //   yaw: 0,
+  //   floor: 1,
+  //   map: { x: 50, y: 91.74 },
+  //   hotSpots: [
+  //     {
+  //       type: "scene",
+  //       text: "Enter SR1",
+  //       cssClass: "hotspot-pin enter-door",
+  //       pitch: 0,
+  //       yaw: 0,
+  //       sceneId: "S1A",
+  //       targetPitch: 0,
+  //       targetYaw: 179,
+  //     },
+  //   ],
+  // },
 
   "MAIN-RD-02": {
-    panorama: "panoramas/Outside/OUTSIDE_RIGHTPATHWAY_NAV01.jpg",
+    panorama: "panoramas/Outside/MAIN-RD-02.jpg",
     pitch: 0,
     yaw: 0,
     floor: 1,
@@ -78,17 +62,37 @@ const scenes = {
         type: "scene",
         text: "Move",
         cssClass: "hotspot-pin move",
-        pitch: 2.8,
-        yaw: 0,
+        pitch: -1,
+        yaw: 0.4,
         sceneId: "GT-01",
         targetPitch: 0.5,
         targetYaw: 177,
+      },
+      {
+        type: "scene",
+        text: "Move",
+        cssClass: "hotspot-pin move",
+        pitch: -6.5,
+        yaw: -177,
+        sceneId: "MAIN-RD-03",
+        targetPitch: 4.7,
+        targetYaw: 180,
+      },
+      {
+        type: "scene",
+        text: "Enter SR1",
+        cssClass: "hotspot-pin enter-door",
+        pitch: 1,
+        yaw: -93,
+        sceneId: "S1B",
+        targetPitch: 2,
+        targetYaw: -84,
       },
     ],
   },
 
   "MAIN-RD-03": {
-    panorama: "panoramas/Outside/OUTSIDE_RIGHTPATHWAY_NAV01.jpg",
+    panorama: "panoramas/Outside/MAIN-RD-03.jpg",
     pitch: 0,
     yaw: 0,
     floor: 1,
@@ -98,11 +102,11 @@ const scenes = {
         type: "scene",
         text: "Move",
         cssClass: "hotspot-pin move",
-        pitch: 2.8,
-        yaw: 0,
-        sceneId: "GT-01",
-        targetPitch: 0.5,
-        targetYaw: 177,
+        pitch: -4.3,
+        yaw: 1,
+        sceneId: "MAIN-RD-02",
+        targetPitch: 0,
+        targetYaw: 0,
       },
       {
         type: "scene",
@@ -114,11 +118,21 @@ const scenes = {
         targetPitch: 2.7,
         targetYaw: -177.5,
       },
+      {
+        type: "scene",
+        text: "Move",
+        cssClass: "hotspot-pin move",
+        pitch: 2.4,
+        yaw: 267.6,
+        sceneId: "RD-10",
+        targetPitch: 0,
+        targetYaw: -179,
+      },
     ],
   },
 
   "MAIN-RD-04": {
-    panorama: "panoramas/Outside/OUTSIDE_RIGHTPATHWAY_NAV02.jpg",
+    panorama: "panoramas/Outside/MAIN-RD-04.jpg",
     pitch: 0,
     yaw: 0,
     floor: 1,
@@ -144,31 +158,41 @@ const scenes = {
         targetPitch: 3,
         targetYaw: -177.5,
       },
-    ],
-  },
-
-  "MAIN-RD-05": {
-    panorama: "panoramas/Outside/OUTSIDE_RIGHTPATHWAY_NAV03.jpg",
-    pitch: 0,
-    yaw: 0,
-    floor: 1,
-    map: { x: 50, y: 56.15 },
-    hotSpots: [
       {
-        pitch: -2,
-        yaw: -90.5,
         type: "scene",
         text: "Move",
-        sceneId: "B2-F1-FAC-06",
-        targetYaw: 0,
-        targetPitch: 0,
         cssClass: "hotspot-pin move",
+        pitch: 2,
+        yaw: -89.9,
+        sceneId: "RD-09",
+        targetPitch: 0,
+        targetYaw: 179,
       },
     ],
   },
 
+  // "MAIN-RD-05": {
+  //   panorama: "panoramas/Outside/MAIN-RD-05.jpg",
+  //   pitch: 0,
+  //   yaw: 0,
+  //   floor: 1,
+  //   map: { x: 50, y: 56.15 },
+  //   hotSpots: [
+  //     {
+  //       pitch: -2,
+  //       yaw: -90.5,
+  //       type: "scene",
+  //       text: "Move",
+  //       sceneId: "B2-F1-FAC-06",
+  //       targetYaw: 0,
+  //       targetPitch: 0,
+  //       cssClass: "hotspot-pin move",
+  //     },
+  //   ],
+  // },
+
   "MAIN-RD-06": {
-    panorama: "panoramas/Outside/OUTSIDE_RIGHTPATHWAY_NAV03.jpg",
+    panorama: "panoramas/Outside/MAIN-RD-06.jpg",
     pitch: 0,
     yaw: 0,
     floor: 1,
@@ -208,7 +232,7 @@ const scenes = {
   },
 
   "MAIN-RD-07": {
-    panorama: "panoramas/Outside/OUTSIDE_RIGHTPATHWAY_NAV05.jpg",
+    panorama: "panoramas/Outside/MAIN-RD-07.jpg",
     pitch: 0,
     yaw: 0,
     floor: 1,
@@ -238,7 +262,7 @@ const scenes = {
   },
 
   "MAIN-RD-08": {
-    panorama: "panoramas/Outside/OUTSIDE_RIGHTPATHWAY_NAV04.jpg",
+    panorama: "panoramas/Outside/MAIN-RD-08.jpg",
     pitch: 0,
     yaw: 0,
     floor: 1,
@@ -268,7 +292,7 @@ const scenes = {
   },
 
   "MAIN-RD-09": {
-    panorama: "panoramas/Outside/OUTSIDE_RIGHTPATHWAY_NAV06.jpg",
+    panorama: "panoramas/Outside/MAIN-RD-09.jpg",
     pitch: 0,
     yaw: 0,
     floor: 1,
@@ -288,7 +312,7 @@ const scenes = {
   },
 
   "GT-01": {
-    panorama: "panoramas/Outside/OUTSIDE_RIGHTPATHWAY_NAV00.jpg",
+    panorama: "panoramas/Outside/GT-01.jpg",
     pitch: 0,
     yaw: 0,
     floor: 1,
@@ -300,9 +324,9 @@ const scenes = {
         cssClass: "hotspot-pin move",
         pitch: 0,
         yaw: -2.4,
-        sceneId: "MAIN-RD-03",
-        targetPitch: 4.7,
-        targetYaw: -180.5,
+        sceneId: "MAIN-RD-02",
+        targetPitch: 1.4,
+        targetYaw: -178.6,
       },
       {
         type: "scene",
@@ -318,7 +342,7 @@ const scenes = {
   },
 
   "GT-02": {
-    panorama: "panoramas/Outside/OUTSIDE_MAINPATHWAY_NAV02.jpg",
+    panorama: "panoramas/Outside/GT-02.jpg",
     pitch: 0,
     yaw: 0,
     floor: 1,
@@ -358,7 +382,7 @@ const scenes = {
   },
 
   "RD-01": {
-    panorama: "panoramas/Outside/OUTSIDE_LEFTPATHWAY_NAV01.jpg",
+    panorama: "panoramas/Outside/RD-01.jpg",
     pitch: 0,
     yaw: 0,
     floor: 1,
@@ -387,7 +411,7 @@ const scenes = {
     ],
   },
   "GT-03": {
-    panorama: "panoramas/Outside/OUTSIDE_LEFTPATHWAY_NAV02.jpg",
+    panorama: "panoramas/Outside/GT-03.jpg",
     pitch: 0,
     yaw: 0,
     floor: 1,
@@ -409,15 +433,15 @@ const scenes = {
         cssClass: "hotspot-pin move",
         pitch: -1,
         yaw: 5.3,
-        sceneId: "AAAA",
-        targetPitch: 0,
-        targetYaw: 0,
+        sceneId: "RD-02",
+        targetPitch: 0.5,
+        targetYaw: 3.17,
       },
     ],
   },
 
   "RD-02": {
-    panorama: "panoramas/Outside/4.jpg",
+    panorama: "panoramas/Outside/RD-02.jpg",
     pitch: 0,
     yaw: 0,
     floor: 1,
@@ -427,17 +451,27 @@ const scenes = {
         type: "scene",
         text: "Move",
         cssClass: "hotspot-pin move",
-        pitch: -4.5,
-        yaw: 356,
-        sceneId: "RD-04",
-        targetPitch: 1,
-        targetYaw: 177,
+        pitch: -4.6,
+        yaw: 6.4,
+        sceneId: "RD-03",
+        targetPitch: 3,
+        targetYaw: 356,
+      },
+      {
+        type: "scene",
+        text: "Move",
+        cssClass: "hotspot-pin move",
+        pitch: -7,
+        yaw: 178.7,
+        sceneId: "GT-03",
+        targetPitch: 2,
+        targetYaw: 186,
       },
     ],
   },
 
   "RD-03": {
-    panorama: "panoramas/Outside/5.jpg",
+    panorama: "panoramas/Outside/RD-03.jpg",
     pitch: 0,
     yaw: 0,
     floor: 1,
@@ -459,15 +493,15 @@ const scenes = {
         cssClass: "hotspot-pin move",
         pitch: -2,
         yaw: 177,
-        sceneId: "AAAA",
+        sceneId: "RD-02",
         targetPitch: 0,
-        targetYaw: 0,
+        targetYaw: 179,
       },
     ],
   },
 
   "RD-04": {
-    panorama: "panoramas/Outside/6.jpg",
+    panorama: "panoramas/Outside/RD-04.jpg",
     pitch: 0,
     yaw: 0,
     floor: 1,
@@ -507,7 +541,7 @@ const scenes = {
   },
 
   "OSA1-02": {
-    panorama: "panoramas/Outside/AAAA.jpg",
+    panorama: "panoramas/Outside/OSA1-02.jpg",
     pitch: 0,
     yaw: 0,
     floor: 1,
@@ -527,7 +561,7 @@ const scenes = {
   },
 
   "OSA1-01": {
-    panorama: "panoramas/Outside/AAAA.jpg",
+    panorama: "panoramas/Outside/OSA1-01.jpg",
     pitch: 0,
     yaw: 0,
     floor: 1,
@@ -547,7 +581,7 @@ const scenes = {
   },
 
   "B2-SW-01": {
-    panorama: "panoramas/Outside/9.jpg",
+    panorama: "panoramas/Outside/B2-SW-01.jpg",
     pitch: 0,
     yaw: 0,
     floor: 1,
@@ -587,7 +621,7 @@ const scenes = {
   },
   
   "B2-SW-02": {
-    panorama: "panoramas/Outside/10.jpg",
+    panorama: "panoramas/Outside/B2-SW-02.jpg",
     pitch: 0,
     yaw: 0,
     floor: 1,
@@ -617,7 +651,7 @@ const scenes = {
   },
 
   "B2-SW-03": {
-    panorama: "panoramas/Outside/11.jpg",
+    panorama: "panoramas/Outside/B2-SW-03.jpg",
     pitch: 0,
     yaw: 0,
     floor: 1,
@@ -637,7 +671,7 @@ const scenes = {
   },
 
   "RD-08": {
-    panorama: "panoramas/Outside/12.jpg",
+    panorama: "panoramas/Outside/RD-08.jpg",
     pitch: 0,
     yaw: 0,
     floor: 1,
@@ -673,11 +707,21 @@ const scenes = {
         targetPitch: 1,
         targetYaw: 190,
       },
+      {
+        type: "scene",
+        text: "Move",
+        cssClass: "hotspot-pin move",
+        pitch: -3.3,
+        yaw: 0.4,
+        sceneId: "RD-09",
+        targetPitch: 0,
+        targetYaw: 0,
+      },
     ],
   },
 
   "RD-09": {
-    panorama: "panoramas/Outside/OUTSIDE_RIGHTPATHWAY_NAV02.jpg",
+    panorama: "panoramas/Outside/RD-09.jpg",
     pitch: 0,
     yaw: 0,
     floor: 1,
@@ -687,27 +731,27 @@ const scenes = {
         type: "scene",
         text: "Move",
         cssClass: "hotspot-pin move",
-        pitch: 0,
+        pitch: -3.6,
         yaw: 0,
-        sceneId: "MAIN-RD-03",
-        targetPitch: 0,
-        targetYaw: 0,
+        sceneId: "MAIN-RD-04",
+        targetPitch: 3.5,
+        targetYaw: -268,
       },
       {
         type: "scene",
         text: "Move",
         cssClass: "hotspot-pin move",
-        pitch: 0,
-        yaw: -177,
-        sceneId: "MAIN-RD-06",
-        targetPitch: 3,
-        targetYaw: -177.5,
+        pitch: -6.8,
+        yaw: -179,
+        sceneId: "RD-08",
+        targetPitch: 2.5,
+        targetYaw: 181,
       },
     ],
   },
 
   "RD-10": {
-    panorama: "panoramas/Outside/OUTSIDE_RIGHTPATHWAY_NAV01.jpg",
+    panorama: "panoramas/Outside/RD-10.jpg",
     pitch: 0,
     yaw: 0,
     floor: 1,
@@ -717,17 +761,37 @@ const scenes = {
         type: "scene",
         text: "Move",
         cssClass: "hotspot-pin move",
-        pitch: 2.8,
-        yaw: 0,
-        sceneId: "GT-01",
-        targetPitch: 0.5,
-        targetYaw: 177,
+        pitch: -4,
+        yaw: -0.8,
+        sceneId: "MAIN-RD-03",
+        targetPitch: 5,
+        targetYaw: 90.5,
+      },
+      {
+        type: "scene",
+        text: "Move",
+        cssClass: "hotspot-pin move",
+        pitch: -5.7,
+        yaw: 172,
+        sceneId: "RD-05",
+        targetPitch: 0.0,
+        targetYaw: 0,
+      },
+      {
+        type: "scene",
+        text: "Enter SR1",
+        cssClass: "hotspot-pin enter-door",
+        pitch: -0.5,
+        yaw: -90.5,
+        sceneId: "S1C",
+        targetPitch: 1,
+        targetYaw: -87,
       },
     ],
   },
 
   "OSA2-04": {
-    panorama: "panoramas/Outside/13.jpg",
+    panorama: "panoramas/Outside/OSA2-04.jpg",
     pitch: 0,
     yaw: 0,
     floor: 1,
@@ -755,7 +819,7 @@ const scenes = {
       },
       {
         type: "scene",
-        text: "Enter SR2",
+        text: "Move",
         cssClass: "hotspot-pin move",
         pitch: -3.5,
         yaw: -123,
@@ -766,7 +830,7 @@ const scenes = {
     ],
   },
   "RD-07": {
-    panorama: "panoramas/Outside/14.jpg",
+    panorama: "panoramas/Outside/RD-07.jpg",
     pitch: 0,
     yaw: 0,
     floor: 1,
@@ -816,7 +880,7 @@ const scenes = {
   },
 
   "RD-06": {
-    panorama: "panoramas/Outside/15.jpg",
+    panorama: "panoramas/Outside/RD-06.jpg",
     pitch: 0,
     yaw: 0,
     floor: 1,
@@ -856,7 +920,7 @@ const scenes = {
   },
 
   "RD-05": {
-    panorama: "panoramas/Outside/16.jpg",
+    panorama: "panoramas/Outside/RD-05.jpg",
     pitch: 0,
     yaw: 0,
     floor: 1,
@@ -892,11 +956,21 @@ const scenes = {
         targetPitch: -2,
         targetYaw: -187,
       },
+      {
+        type: "scene",
+        text: "Move",
+        cssClass: "hotspot-pin move",
+        pitch: -5.3,
+        yaw: 166,
+        sceneId: "RD-10",
+        targetPitch: -1,
+        targetYaw: 0,
+      },
     ],
   },
 
   "OSA2-01": {
-    panorama: "panoramas/Outside/17.jpg",
+    panorama: "panoramas/Outside/OSA2-01.jpg",
     pitch: 0,
     yaw: 0,
     floor: 1,
@@ -926,7 +1000,7 @@ const scenes = {
   },
 
   "OSA2-02": {
-    panorama: "panoramas/Outside/18.jpg",
+    panorama: "panoramas/Outside/OSA2-02.jpg",
     pitch: 0,
     yaw: 0,
     floor: 1,
@@ -966,7 +1040,7 @@ const scenes = {
   },
 
   "OSA2-03": {
-    panorama: "panoramas/Outside/19.jpg",
+    panorama: "panoramas/Outside/OSA2-03.jpg",
     pitch: 0,
     yaw: 0,
     floor: 1,
