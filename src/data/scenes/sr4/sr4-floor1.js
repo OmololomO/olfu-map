@@ -2,9 +2,6 @@ import "../../pins.css";
 
 const sr4Floor1 = {
   "S41": {
-    
-    title: "SR4 Library",
-    description: "",
     panorama: "/panoramas/SR4/Floor1/B4-GF-LRC-NAV01.jpg",
     pitch: 0,
     yaw: 0,
@@ -46,9 +43,6 @@ const sr4Floor1 = {
   },
 
   "S42": {
-    
-    title: "SR4 Library",
-    description: "",
     panorama: "/panoramas/SR4/Floor1/B4-GF-LRC-NAV02.jpg",
     pitch: 0,
     yaw: 0,
@@ -90,9 +84,6 @@ const sr4Floor1 = {
   },
 
   "S43": {
-    
-    title: "S43",
-    description: "",
     panorama: "/panoramas/SR4/Floor1/B4-GF-NAV01.jpg",
     pitch: 0,
     yaw: 0,

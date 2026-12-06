@@ -18,9 +18,7 @@ const scenes = {
   //   ],
   // },
 
-  "Canteen": {
-    title: "Canteen",
-    description: "",
+  "CN-01": {
     panorama: "/panoramas/Canteen/Canteen.jpg",
     pitch: 0,
     yaw: 0,
@@ -33,7 +31,7 @@ const scenes = {
         cssClass: "hotspot-pin exit-door flip-x",
         pitch: 0,
         yaw: -18.5,
-        sceneId: "6",
+        sceneId: "RD-04",
         targetPitch: 0,
         targetYaw: 0,
       },

@@ -2,9 +2,6 @@ import "../../pins.css";
 
 const sr2Floor4 = {
   "B2-F4-NAV-01": {
-    
-    title: "B2-F4-NAV-01",
-    description: "",
     panorama: "/panoramas/SR2/Floor4/B2-F4-NAV-01.jpg",
     pitch: 0,
     yaw: 177,
@@ -32,7 +29,6 @@ const sr2Floor4 = {
         targetPitch: -3.5,
         targetYaw: 264.7,
       },
-
       // Info Pins
       {
         type: "info",
@@ -51,11 +47,7 @@ const sr2Floor4 = {
       },
     ],
   },
-  
   "B2-F4-NAV-02": {
-    
-    title: "B2-F4-NAV-02",
-    description: "",
     panorama: "/panoramas/SR2/Floor4/B2-F4-NAV-02.jpg",
     pitch: 0,
     yaw: 177,
@@ -93,7 +85,6 @@ const sr2Floor4 = {
         targetPitch: -1.5,
         targetYaw: 267.5,
       },
-
       // Info Pins
       {
         type: "info",
@@ -132,11 +123,7 @@ const sr2Floor4 = {
       },
     ],
   },
-
   "B2-F4-NAV-03": {
-    
-    title: "B2-F4-NAV-03",
-    description: "",
     panorama: "/panoramas/SR2/Floor4/B2-F4-NAV-03.jpg",
     pitch: 0,
     yaw: 177,
@@ -164,7 +151,6 @@ const sr2Floor4 = {
         targetPitch: -2,
         targetYaw: 357.5,
       },
-
       // Info Pins
       {
         type: "info",
@@ -204,11 +190,7 @@ const sr2Floor4 = {
       },
     ],
   },
-
   "B2-F4-NAV-04": {
-    
-    title: "B2-F4-NAV-04",
-    description: "",
     panorama: "/panoramas/SR2/Floor4/B2-F4-NAV-04.jpg",
     pitch: 0,
     yaw: 177,
@@ -236,7 +218,6 @@ const sr2Floor4 = {
         targetPitch: -3.5,
         targetYaw: 178,
       },
-
       // Info Pins
       {
         type: "info",
@@ -277,11 +258,7 @@ const sr2Floor4 = {
       },
     ],
   },
-
   "B2-F4-NAV-05": {
-    
-    title: "B2-F4-NAV-05",
-    description: "",
     panorama: "/panoramas/SR2/Floor4/B2-F4-NAV-05.jpg",
     pitch: 0,
     yaw: 177,
@@ -309,7 +286,6 @@ const sr2Floor4 = {
         targetPitch: -2,
         targetYaw: -1,
       },
-
       // Info Pins
       {
         type: "info",
@@ -342,11 +318,7 @@ const sr2Floor4 = {
       },
     ],
   },
-
   "B2-F4-NAV-06": {
-    
-    title: "B2-F4-NAV-06",
-    description: "",
     panorama: "/panoramas/SR2/Floor4/B2-F4-NAV-06.jpg",
     pitch: 0,
     yaw: 177,
@@ -374,7 +346,6 @@ const sr2Floor4 = {
         targetPitch: 0,
         targetYaw: -0.5,
       },
-
       // Info Pins
       {
         type: "info",
@@ -392,11 +363,7 @@ const sr2Floor4 = {
       },
     ],
   },
-  
   "B2-F4-NAV-07": {
-    
-    title: "B2-F4-NAV-07",
-    description: "",
     panorama: "/panoramas/SR2/Floor4/B2-F4-NAV-07.jpg",
     pitch: 0,
     yaw: 177,
@@ -434,7 +401,6 @@ const sr2Floor4 = {
         targetPitch: -3,
         targetYaw: -1,
       },
-
       // Info Pins
       {
         type: "info",
@@ -452,11 +418,7 @@ const sr2Floor4 = {
       },
     ],
   },
-
   "B2-F4-NAV-08": {
-    
-    title: "B2-F4-NAV-08",
-    description: "",
     panorama: "/panoramas/SR2/Floor4/B2-F4-NAV-08.jpg",
     pitch: 0,
     yaw: 177,
@@ -494,7 +456,6 @@ const sr2Floor4 = {
         targetPitch: -3,
         targetYaw: 265,
       },
-
       // Info Pins
       {
         type: "info",
@@ -505,10 +466,7 @@ const sr2Floor4 = {
       },
     ],
   },
-
   "B2-F4-NAV-09": {
-    title: "B2-F4-NAV-09",
-    description: "",
     panorama: "/panoramas/SR2/Floor4/B2-F4-NAV-09.jpg",
     pitch: 0,
     yaw: 0,

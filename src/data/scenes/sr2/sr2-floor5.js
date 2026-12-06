@@ -2,9 +2,6 @@ import "../../pins.css";
 
 const sr2Floor5 = {
   "B2-F5-NAV-01": {
-    
-    title: "B2-F5-NAV-01",
-    description: "",
     panorama: "/panoramas/SR2/Floor5/B2-F5-NAV-01.jpg",
     pitch: 0,
     yaw: 87,
@@ -32,7 +29,6 @@ const sr2Floor5 = {
         targetPitch: -2.5,
         targetYaw: 355,
       },
-      
       // Info Pins
       {
         type: "info",
@@ -44,11 +40,7 @@ const sr2Floor5 = {
       },
     ],
   },
-  
   "B2-F5-NAV-02": {
-    
-    title: "B2-F5-NAV-02",
-    description: "",
     panorama: "/panoramas/SR2/Floor5/B2-F5-NAV-02.jpg",
     pitch: 0,
     yaw: 177,
@@ -88,11 +80,7 @@ const sr2Floor5 = {
       },
     ],
   },
-
   "B2-F5-NAV-03": {
-    
-    title: "B2-F5-NAV-03",
-    description: "",
     panorama: "/panoramas/SR2/Floor5/B2-F5-NAV-03.jpg",
     pitch: 0,
     yaw: 177,
@@ -120,7 +108,6 @@ const sr2Floor5 = {
         targetPitch: -2,
         targetYaw: -2,
       },
-
       // Info Pins
       {
         type: "info",
@@ -145,11 +132,7 @@ const sr2Floor5 = {
       },
     ],
   },
-
   "B2-F5-NAV-04": {
-    
-    title: "B2-F5-NAV-04",
-    description: "",
     panorama: "/panoramas/SR2/Floor5/B2-F5-NAV-04.jpg",
     pitch: 0,
     yaw: 177,
@@ -177,7 +160,6 @@ const sr2Floor5 = {
         targetPitch: 0,
         targetYaw: 178,
       },
-
       // Info Pins
       {
         type: "info",
@@ -195,11 +177,7 @@ const sr2Floor5 = {
       },
     ],
   },
-
   "B2-F5-NAV-05": {
-    
-    title: "B2-F5-NAV-05",
-    description: "",
     panorama: "/panoramas/SR2/Floor5/B2-F5-NAV-05.jpg",
     pitch: -0.5,
     yaw: 0,
@@ -227,7 +205,6 @@ const sr2Floor5 = {
         targetPitch: 0,
         targetYaw: 178,
       },
-
       // Info Pins
       {
         type: "info",
@@ -238,11 +215,7 @@ const sr2Floor5 = {
       },
     ],
   },
-
   "B2-F5-NAV-06": {
-    
-    title: "B2-F5-NAV-06",
-    description: "",
     panorama: "/panoramas/SR2/Floor5/B2-F5-NAV-06.jpg",
     pitch: 0,
     yaw: 177,
@@ -280,7 +253,6 @@ const sr2Floor5 = {
         targetPitch: -2.5,
         targetYaw: -5,
       },
-
       // Info Pins
       {
         type: "info",
@@ -291,11 +263,7 @@ const sr2Floor5 = {
       },
     ],
   },
-
   "B2-F5-NAV-07": {
-    
-    title: "B2-F5-NAV-07",
-    description: "",
     panorama: "/panoramas/SR2/Floor5/B2-F5-NAV-07.jpg",
     pitch: 0,
     yaw: 0,
@@ -343,7 +311,6 @@ const sr2Floor5 = {
         targetPitch: 0,
         targetYaw: 0,
       },
-
       // Info Pins
       {
         type: "info",
@@ -375,7 +342,6 @@ const sr2Floor5 = {
       },
     ],
   },
-
 };
 
 export default sr2Floor5;

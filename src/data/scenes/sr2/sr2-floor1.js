@@ -2,8 +2,6 @@ import "../../pins.css";
 
 const sr2Floor1 = {
   "B2-F1-FAC-01": {
-    title: "SR2 Library",
-    description: "",
     panorama: "/panoramas/SR2/Floor1/B2-F1-FAC-01.jpg",
     pitch: 0,
     yaw: 0,
@@ -31,7 +29,6 @@ const sr2Floor1 = {
         targetPitch: 0,
         targetYaw: 0,
       },
-
       // Info Pins
       {
         type: "info",
@@ -49,10 +46,7 @@ const sr2Floor1 = {
       },
     ],
   },
-
   "B2-F1-FAC-06": {
-    title: "SR2 Library",
-    description: "",
     panorama: "/panoramas/SR2/Floor1/B2-F1-FAC-06.jpg",
     pitch: 0,
     yaw: 0,
@@ -80,7 +74,6 @@ const sr2Floor1 = {
         targetPitch: 0,
         targetYaw: 88,
       },
-
       // Info Pins
       {
         type: "info",
@@ -91,11 +84,7 @@ const sr2Floor1 = {
       },
     ],
   },
-
   "B2-F1-NAV-01": {
-    
-    title: "B2-F1-NAV-01",
-    description: "",
     panorama: "/panoramas/SR2/Floor1/B2-F1-NAV-01.jpg",
     pitch: 0,
     yaw: -94,
@@ -149,17 +138,13 @@ const sr2Floor1 = {
         cssClass: "hotspot-pin exit-door",
         pitch: 0,
         yaw: 87,
-        sceneId: "9",
+        sceneId: "B2-SW-01",
         targetPitch: 0,
         targetYaw: -176,
       },
     ],
   },
-
   "B2-F1-NAV-02": {
-    
-    title: "B2-F1-NAV-02",
-    description: "",
     panorama: "/panoramas/SR2/Floor1/B2-F1-NAV-02.jpg",
     pitch: 0,
     yaw: 0,
@@ -219,11 +204,7 @@ const sr2Floor1 = {
       },
     ],
   },
-
   "B2-F1-NAV-03": {
-    
-    title: "B2-F1-NAV-03",
-    description: "",
     panorama: "/panoramas/SR2/Floor1/B2-F1-NAV-03.jpg",
     pitch: 0,
     yaw: -180,
@@ -241,7 +222,6 @@ const sr2Floor1 = {
         targetPitch: 0,
         targetYaw: 176,
       },
-
       // Info Pins
       {
         type: "info",
@@ -253,11 +233,7 @@ const sr2Floor1 = {
       },
     ],
   },
-
   "B2-F1-NAV-04": {
-    
-    title: "B2-F1-NAV-04",
-    description: "",
     panorama: "/panoramas/SR2/Floor1/B2-F1-NAV-04.jpg",
     pitch: 0,
     yaw: 174,
@@ -291,11 +267,10 @@ const sr2Floor1 = {
         cssClass: "hotspot-pin exit-door",
         pitch: -3,
         yaw: 265,
-        sceneId: "13",
+        sceneId: "OSA2-04",
         targetPitch: 0,
         targetYaw: -92,
       },
-
       // Info Pins
       {
         type: "info",
@@ -313,11 +288,7 @@ const sr2Floor1 = {
       },
     ],
   },
-
   "B2-F1-NAV-05": {
-    
-    title: "B2-F1-NAV-05",
-    description: "",
     panorama: "/panoramas/SR2/Floor1/B2-F1-NAV-05.jpg",
     pitch: 0,
     yaw: 177,
@@ -351,13 +322,12 @@ const sr2Floor1 = {
         cssClass: "hotspot-pin exit-door",
         pitch: -0,
         yaw: 87.5,
-        sceneId: "AAAA",
+        sceneId: "B2-SW-03",
         targetPitch: 0,
         targetYaw: 178,
       },
     ],
   },
-  
-}
+};
 
 export default sr2Floor1;

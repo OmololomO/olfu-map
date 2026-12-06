@@ -3,8 +3,6 @@ import "../../pins.css";
 const sr3Floor1 = {
   "B3-GF-AUDI": {
     sceneType: "room",
-    title: "Auditorium",
-    description: "",
     panorama: "/panoramas/SR3/Floor1/B3-GF-AUDI.jpg",
     pitch: 0,
     yaw: 0,
@@ -44,11 +42,7 @@ const sr3Floor1 = {
       },
     ],
   },
-
   "S31": {
-    
-    title: "S31",
-    description: "",
     panorama: "/panoramas/SR3/Floor1/S31.jpg",
     pitch: 0,
     yaw: 0,
@@ -72,7 +66,7 @@ const sr3Floor1 = {
         cssClass: "hotspot-pin exit-door",
         pitch: 0.5,
         yaw: 352,
-        sceneId: "C",
+        sceneId: "MAIN-RD-06",
         targetPitch: 0,
         targetYaw: 0,
       },
@@ -86,7 +80,6 @@ const sr3Floor1 = {
         targetPitch: 0,
         targetYaw: -163,
       },
-
       // Info Pins
       {
         type: "info",
@@ -97,11 +90,7 @@ const sr3Floor1 = {
       },
     ],
   },
-
   "S32": {
-    
-    title: "S32",
-    description: "",
     panorama: "/panoramas/SR3/Floor1/S32.jpg",
     pitch: 0,
     yaw: 0,
@@ -129,7 +118,6 @@ const sr3Floor1 = {
         targetPitch: 0,
         targetYaw: 326.5,
       },
-
       // Info Pins
       {
         type: "info",
@@ -137,15 +125,10 @@ const sr3Floor1 = {
         cssClass: "hotspot-pin elevator",
         pitch: -1.8,
         yaw: -70.9,
-        description: "",
       },
     ],
   },
-
   "S33": {
-    
-    title: "S33",
-    description: "",
     panorama: "/panoramas/SR3/Floor1/S33.jpg",
     pitch: 0,
     yaw: 0,
@@ -183,7 +166,6 @@ const sr3Floor1 = {
         targetPitch: 0,
         targetYaw: 0,
       },
-
       // Info Pins
       {
         type: "info",
@@ -201,11 +183,7 @@ const sr3Floor1 = {
       },
     ],
   },
-
   "S34": {
-    
-    title: "S34",
-    description: "",
     panorama: "/panoramas/SR3/Floor1/S34.jpg",
     pitch: 0,
     yaw: 0,
@@ -243,7 +221,6 @@ const sr3Floor1 = {
         targetPitch: 0,
         targetYaw: 0,
       },
-
       // Info Pins
       {
         type: "info",
@@ -261,11 +238,7 @@ const sr3Floor1 = {
       },
     ],
   },
-
   "S35": {
-    
-    title: "S35",
-    description: "",
     panorama: "/panoramas/SR3/Floor1/S35.jpg",
     pitch: 0,
     yaw: 0,
@@ -303,7 +276,6 @@ const sr3Floor1 = {
         targetPitch: 0,
         targetYaw: 0,
       },
-
       // Info Pins
       {
         type: "info",
@@ -314,11 +286,7 @@ const sr3Floor1 = {
       },
     ],
   },
-
   "S36": {
-    
-    title: "S36",
-    description: "",
     panorama: "/panoramas/SR3/Floor1/S36.jpg",
     pitch: 0,
     yaw: 0,
@@ -348,11 +316,7 @@ const sr3Floor1 = {
       },
     ],
   },
-
   "S37": {
-    
-    title: "S37",
-    description: "",
     panorama: "/panoramas/SR3/Floor1/S37.jpg",
     pitch: 0,
     yaw: 0,
@@ -392,11 +356,7 @@ const sr3Floor1 = {
       },
     ],
   },
-
   "S38": {
-    
-    title: "S38",
-    description: "",
     panorama: "/panoramas/SR3/Floor1/S38.jpg",
     pitch: 0,
     yaw: 0,
@@ -416,11 +376,7 @@ const sr3Floor1 = {
       },
     ],
   },
-
   "S39": {
-    
-    title: "S39",
-    description: "",
     panorama: "/panoramas/SR3/Floor1/S39.jpg",
     pitch: 0,
     yaw: 0,
@@ -440,7 +396,6 @@ const sr3Floor1 = {
       },
     ],
   },
-  
 };
 
 export default sr3Floor1;

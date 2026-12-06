@@ -19,9 +19,9 @@ import { FLOOR_MAPS, BUILDING_MAPS } from "./data/floors";
 import { LOCATION_TYPES } from "./data/locations/locationTypes";
 
 function App() {
-  const [sceneId, setSceneId] = useState("1"); // Current Scene(Starting at Scene ID 1)
+  const [sceneId, setSceneId] = useState("GT-02"); // Current Scene(Starting at Scene ID 1)
   const [view, setView] = useState("map"); // Starting View("tour" or "map")
-  const [floor, setFloor] = useState(null); // Current Floor
+  const [floor, setFloor] = useState(1); // Current Floor
   const [mapBuilding, setMapBuilding] = useState("Outside");
   const [mapFocus, setMapFocus] = useState(null);
   const [selectedInfo, setSelectedInfo] = useState(null);

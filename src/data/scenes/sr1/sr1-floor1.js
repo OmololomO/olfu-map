@@ -2,8 +2,6 @@ import "../../pins.css";
 
 const sr1Floor1 = {
   "S1A": {
-    title: "S1A",
-    description: "",
     panorama: "panoramas/SR1/Floor1/OUTSIDE_MAINPATHWAY_NAV04.jpg",
     pitch: 0,
     yaw: 0,
@@ -31,7 +29,6 @@ const sr1Floor1 = {
         targetPitch: 4,
         targetYaw: 187,
       },
-
       // Info Pins
       {
         type: "info",
@@ -42,10 +39,7 @@ const sr1Floor1 = {
       },
     ],
   },
-
   "S1B": {
-    title: "S1B",
-    description: "",
     panorama: "panoramas/SR1/Floor1/OUTSIDE_MAINPATHWAY_NAV05.jpg",
     pitch: 0,
     yaw: 0,
@@ -83,7 +77,6 @@ const sr1Floor1 = {
         targetPitch: 1,
         targetYaw: 185,
       },
-
       // Info Pins
       {
         type: "info",
@@ -123,10 +116,7 @@ const sr1Floor1 = {
       },
     ],
   },
-
   "S1C": {
-    title: "S1C",
-    description: "",
     panorama: "panoramas/SR1/Floor1/OUTSIDE_MAINPATHWAY_NAV06.jpg",
     pitch: 0,
     yaw: 0,
@@ -164,7 +154,6 @@ const sr1Floor1 = {
         targetPitch: 2,
         targetYaw: 91,
       },
-
       // Info Pins
       {
         type: "info",
@@ -196,7 +185,6 @@ const sr1Floor1 = {
       },
     ],
   },
-
 };
 
 export default sr1Floor1;
