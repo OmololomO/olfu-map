@@ -57,11 +57,23 @@ function App() {
   }
 
   // Go To Map & Focus View on Location
-  function focusLocation(id) {
+  function focusLocationOnMap(id) {
     const location = locations[id];
     if (!location?.map) return;
     setFloor(location.floor);
     setView("map");
+    setMapFocus({ x: location.map.x, y: location.map.y, zoom: 5 });
+    setSelectedInfo({
+      title: location.title,
+      description: location.description,
+    });
+  }
+
+  function focusLocationOnTour(id) {
+    const location = locations[id];
+    if (!location?.map) return;
+    setFloor(location.floor);
+    setView("tour");
     setMapFocus({ x: location.map.x, y: location.map.y, zoom: 5 });
     setSelectedInfo({
       title: location.title,
@@ -153,38 +165,43 @@ function App() {
               onFloorChange={setFloor}
               startingSceneID={sceneId}
               onPinClick={goToScene}
+              onLocationClick={focusLocationOnTour}
               devMode={devMode}
+              focus={mapFocus}
             />
           </>
         ) : (
-          <>
-            <MapViewer
-              scenes={scenes}
-              locations={locations}
-              mainBuildings={mainBuildings}
-              floor={floor}
-              building={activeMapBuilding}
-              mapSrc={mapSrc}
-              onFloorChange={setFloor}
-              startingSceneID={sceneId}
-              onPinClick={goToScene}
-              onLocationClick={focusLocation}
-              onBuildingClick={focusBuilding}
-              devMode={devMode}
-              focus={mapFocus}
-              locationFilter={locationFilter}
-              onMapPress={() => setSelectedInfo(null)}
-              onLeave={(info) => { lastMapView.current = info; }}
-            />
-            {selectedInfo && !selectedInfo.sceneId && (
-              <InfoCard info={selectedInfo} />
-            )}
-            {selectedInfo && !selectedInfo.sceneId && <InfoCard info={selectedInfo} />}
-          </>
+          <MapViewer
+            scenes={scenes}
+            locations={locations}
+            mainBuildings={mainBuildings}
+            floor={floor}
+            building={activeMapBuilding}
+            mapSrc={mapSrc}
+            onFloorChange={setFloor}
+            startingSceneID={sceneId}
+            onPinClick={goToScene}
+            onLocationClick={focusLocationOnMap}
+            onBuildingClick={focusBuilding}
+            devMode={devMode}
+            focus={mapFocus}
+            locationFilter={locationFilter}
+            onMapPress={() => setSelectedInfo(null)}
+            onLeave={(info) => { lastMapView.current = info; }}
+          />
+        )}
+
+        {selectedInfo && !selectedInfo.sceneId && (
+          <InfoCard info={selectedInfo} />
         )}
 
         <div className="map-toolbar">
-          <SearchBar locations={locations} mainBuildings={mainBuildings} onSelect={focusLocation} onSelectBuilding={focusBuilding} />
+          <SearchBar
+            locations={locations}
+            mainBuildings={mainBuildings}
+            onSelect={focusLocationOnMap}
+            onSelectBuilding={focusBuilding}
+          />
           {view === "map" && (
             <LocationFilter
               types={LOCATION_TYPES}
@@ -194,7 +211,7 @@ function App() {
           )}
         </div>
 
-         {view === "map" && <MapLegend />}
+        {view === "map" && <MapLegend />}
       </main>
     </div>
   );

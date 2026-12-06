@@ -1,4 +1,4 @@
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import usePanZoom from "../../utils/usePanZoom";
 import MapPins from "../MapPins/MapPins";
 import "./MiniMap.css";
@@ -14,7 +14,9 @@ export default function MiniMap({
   onFloorChange,
   startingSceneID,
   onPinClick,
+  onLocationClick,
   devMode,
+  focus,
   mapSrc = FLOOR_MAPS[floor],
 }) {
   const [isExpanded, setIsExpanded] = useState(false);
@@ -56,6 +58,10 @@ export default function MiniMap({
       centerKey,
     });
 
+  useEffect(() => {
+    if (focus) focusOn({ x: focus.x, y: focus.y }, focus.zoom, focus.isInstant);
+  }, [focus]);
+
   return (
     <div className={`minimap ${isExpanded ? "expanded" : ""}`}>
       <div className="minimap-inner">
@@ -94,6 +100,7 @@ export default function MiniMap({
               locationPinLabelMinZoom={2.5}
               dragged={dragged}
               onPinClick={onPinClick}
+              onLocationClick={onLocationClick}
               devMode={devMode}
             />
           </div>
