@@ -7,6 +7,7 @@ const sr2Floor3 = {
     description: descriptions["restroom-men"].description,
     floor: 3,
     map: { x: 93.9, y: 61.8 },
+    buildingMap: { x: 97.6, y: 86.5 },
   },
 
   "B2-F3-RESTROOM-WOMEN": {
@@ -15,6 +16,7 @@ const sr2Floor3 = {
     description: descriptions["restroom-women"].description,
     floor: 3,
     map: { x: 91.9, y: 61.8 },
+    buildingMap: { x: 92.5, y: 86.5 },
   },
 
   "B2-F3-ROOM-301": {
@@ -23,6 +25,7 @@ const sr2Floor3 = {
     description: descriptions["anatomy-physiology-laboratory"].description,
     floor: 3,
     map: { x: 66.1, y: 52.8 },
+    buildingMap: { x: 23.6, y: 13.0 },
   },
 
   "B2-F3-ROOM-303": {
@@ -31,6 +34,7 @@ const sr2Floor3 = {
     description: descriptions["pharmacy-laboratory"].description,
     floor: 3,
     map: { x: 88.9, y: 52.8 },
+    buildingMap: { x: 84.3, y: 13.0 },
   },
 
   "B2-F3-ROOM-304": {
@@ -39,14 +43,16 @@ const sr2Floor3 = {
     description: descriptions["chemical-laboratory"].description,
     floor: 3,
     map: { x: 86.4, y: 59.2 },
+    buildingMap: { x: 77.7, y: 65.0 },
   },
-  
+
   "B2-F3-ROOM-305": {
     locationType: "laboratory",
     title: "Room 305 (Chemical Laboratory 2)",
     description: descriptions["chemical-laboratory"].description,
     floor: 3,
     map: { x: 81.8, y: 59.2 },
+    buildingMap: { x: 65.4, y: 65.0 },
   },
 
   "B2-F3-MEETING-ROOM": {
@@ -55,6 +61,7 @@ const sr2Floor3 = {
     description: descriptions["meeting-room"].description,
     floor: 3,
     map: { x: 81.4, y: 52.8 },
+    buildingMap: { x: 64.3, y: 13.0 },
   },
 
   "B2-F3-FACULTY-ROOM": {
@@ -63,6 +70,7 @@ const sr2Floor3 = {
     description: descriptions["faculty"].description,
     floor: 3,
     map: { x: 77.5, y: 52.8 },
+    buildingMap: { x: 54.0, y: 13.0 },
   },
 
   "B2-F3-CSR": {
@@ -71,8 +79,8 @@ const sr2Floor3 = {
     description: descriptions["chemical-storage-room"].description,
     floor: 3,
     map: { x: 73.9, y: 52.8 },
+    buildingMap: { x: 44.4, y: 13.0 },
   },
-  
-}
+};
 
 export default sr2Floor3;

@@ -5,6 +5,14 @@ export const FLOORS = [1, 2, 3, 4, 5];
 
 export const MAP = "/maps/olfu-map.svg";
 
+export const ROOF_MAPS = {
+  1: "/maps/olfu-map-roof-1.svg",
+  2: "/maps/olfu-map-roof-2.svg",
+  3: "/maps/olfu-map-roof-3.svg",
+  4: "/maps/olfu-map-roof-4.svg",
+  5: "/maps/olfu-map-roof-5.svg",
+};
+
 export const FLOOR_MAPS = {
   1: "/maps/olfu-map-floor-1.svg",
   2: "/maps/olfu-map-floor-2.svg",

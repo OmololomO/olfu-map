@@ -7,6 +7,7 @@ const sr2Floor1 = {
     description: descriptions["library"].description,
     floor: 1,
     map: { x: 77.1, y: 53.4 },
+    buildingMap: { x: 52.9, y: 17.8 },
   },
 
   "B2-F1-DISCUSSION-ROOM-1": {
@@ -15,6 +16,7 @@ const sr2Floor1 = {
     description: descriptions["discussion-room"].description,
     floor: 1,
     map: { x: 92.8, y: 52.1 },
+    buildingMap: { x: 94.7, y: 7.3 },
   },
 
   "B2-F1-DISCUSSION-ROOM-2": {
@@ -23,6 +25,7 @@ const sr2Floor1 = {
     description: descriptions["discussion-room"].description,
     floor: 1,
     map: { x: 92.8, y: 53.5 },
+    buildingMap: { x: 94.7, y: 18.6 },
   },
 
   "B2-F1-STACK-ROOM": {
@@ -31,6 +34,7 @@ const sr2Floor1 = {
     description: descriptions["stack-room"].description,
     floor: 1,
     map: { x: 61.9, y: 52.9 },
+    buildingMap: { x: 12.4, y: 13.8 },
   },
 
   "B2-F1-RESTROOM-MEN": {
@@ -39,6 +43,7 @@ const sr2Floor1 = {
     description: descriptions["restroom-men"].description,
     floor: 1,
     map: { x: 93.9, y: 61.8 },
+    buildingMap: { x: 97.6, y: 86.5 },
   },
 
   "B2-F1-RESTROOM-WOMEN": {
@@ -47,6 +52,7 @@ const sr2Floor1 = {
     description: descriptions["restroom-women"].description,
     floor: 1,
     map: { x: 91.9, y: 61.8 },
+    buildingMap: { x: 92.5, y: 86.5 },
   },
 };
 

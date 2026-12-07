@@ -7,6 +7,7 @@ const sr2Floor2 = {
     description: descriptions["restroom-men"].description,
     floor: 2,
     map: { x: 93.9, y: 61.8 },
+    buildingMap: { x: 97.6, y: 86.5 },
   },
 
   "B2-F2-RESTROOM-WOMEN": {
@@ -15,6 +16,7 @@ const sr2Floor2 = {
     description: descriptions["restroom-women"].description,
     floor: 2,
     map: { x: 91.9, y: 61.8 },
+    buildingMap: { x: 92.5, y: 86.5 },
   },
 
   "B2-F2-ROOM-201": {
@@ -23,6 +25,7 @@ const sr2Floor2 = {
     description: descriptions["classroom"].description,
     floor: 2,
     map: { x: 66.0, y: 52.8 },
+    buildingMap: { x: 23.3, y: 13.0 },
   },
 
   "B2-F2-ROOM-202": {
@@ -31,25 +34,26 @@ const sr2Floor2 = {
     description: descriptions["virtual-laboratory"].description,
     floor: 2,
     map: { x: 77.6, y: 52.8 },
+    buildingMap: { x: 54.2, y: 13.0 },
   },
-  
+
   "B2-F2-ROOM-203": {
     locationType: "classroom",
     title: "Room 203 (Lecture & Demonstration Room B)",
     description: descriptions["classroom"].description,
     floor: 2,
     map: { x: 88.9, y: 52.8 },
-   },
+    buildingMap: { x: 84.3, y: 13.0 },
+  },
 
-   "B2-F2-FACULTY": {
+  "B2-F2-FACULTY": {
     locationType: "faculty",
     title: "Faculty Room",
     description: descriptions["faculty"].description,
     floor: 2,
     map: { x: 81.0, y: 56.3 },
-   },
-
-
+    buildingMap: { x: 63.3, y: 41.4 },
+  },
 };
 
 export default sr2Floor2;

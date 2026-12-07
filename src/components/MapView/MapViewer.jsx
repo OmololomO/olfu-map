@@ -3,7 +3,7 @@ import usePanZoom from "../../utils/usePanZoom";
 import MapPins from "../MapPins/MapPins";
 import "./MapViewer.css";
 import FloorControls from "../FloorControls/FloorControls";
-import { FLOORS, MAP, FLOOR_MAPS, BUILDING_MAPS } from "../../data/floors";
+import { FLOORS, ROOF_MAPS, FLOOR_MAPS, BUILDING_MAPS } from "../../data/floors";
 
 export default function MapViewer({
   scenes,
@@ -59,7 +59,7 @@ export default function MapViewer({
       >
         <div ref={contentRef} className="map-content" style={contentStyle}>
           <img
-            src={view.zoom < 2 && !devMode ? MAP : mapSrc}
+            src={view.zoom < 2 && !devMode ? ROOF_MAPS[floor] : mapSrc}
             alt={view.zoom < 2 ? "Zoomed campus map" : `Campus map, floor ${floor}`}
             draggable={false}
             onClick={(e) => {

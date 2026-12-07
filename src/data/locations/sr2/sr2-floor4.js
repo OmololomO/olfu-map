@@ -7,6 +7,7 @@ const sr2Floor4 = {
     description: descriptions["restroom-men"].description,
     floor: 4,
     map: { x: 93.9, y: 61.8 },
+    buildingMap: { x: 97.6, y: 86.5 },
   },
 
   "B2-F4-RESTROOM-WOMEN": {
@@ -15,6 +16,7 @@ const sr2Floor4 = {
     description: descriptions["restroom-women"].description,
     floor: 4,
     map: { x: 91.9, y: 61.8 },
+    buildingMap: { x: 92.5, y: 86.5 },
   },
 
   "B2-F4-ROOM-403": {
@@ -23,6 +25,7 @@ const sr2Floor4 = {
     description: descriptions["pharmacy-laboratory"].description,
     floor: 4,
     map: { x: 88.9, y: 52.8 },
+    buildingMap: { x: 84.3, y: 13.0 },
   },
 
   "B2-F4-ROOM-404": {
@@ -31,16 +34,17 @@ const sr2Floor4 = {
     description: descriptions["pharmacy-laboratory"].description,
     floor: 4,
     map: { x: 86.4, y: 59.2 },
+    buildingMap: { x: 77.7, y: 65.0 },
   },
-  
+
   "B2-F4-ROOM-405": {
     locationType: "laboratory",
     title: "Room 405 (Physical Science Laboratory)",
     description: descriptions["physical-science-laboratory"].description,
     floor: 4,
     map: { x: 81.8, y: 59.2 },
+    buildingMap: { x: 65.4, y: 65.0 },
   },
-
 
   "B2-F4-SRFCHAG": {
     locationType: "facility",
@@ -48,6 +52,7 @@ const sr2Floor4 = {
     description: descriptions["none"].description,
     floor: 4,
     map: { x: 81.5, y: 52.8 },
+    buildingMap: { x: 64.6, y: 13.0 },
   },
 
   "B2-F4-STOCK-SSALFR": {
@@ -56,6 +61,7 @@ const sr2Floor4 = {
     description: descriptions["semi-solid-liquid-filling-room"].description,
     floor: 4,
     map: { x: 77.6, y: 52.8 },
+    buildingMap: { x: 54.2, y: 13.0 },
   },
 
   "B2-F4-STOCK-TRCR": {
@@ -64,6 +70,7 @@ const sr2Floor4 = {
     description: descriptions["tabletting-capsulling-room"].description,
     floor: 4,
     map: { x: 73.9, y: 52.8 },
+    buildingMap: { x: 44.4, y: 13.0 },
   },
 
   "B2-F4-AAIR": {
@@ -72,6 +79,7 @@ const sr2Floor4 = {
     description: descriptions["analytical-instrumentation-room"].description,
     floor: 4,
     map: { x: 68.1, y: 52.8 },
+    buildingMap: { x: 28.9, y: 13.0 },
   },
 
   "B2-F4-COMMUNITY-PHARMACY": {
@@ -80,7 +88,8 @@ const sr2Floor4 = {
     description: descriptions["community-pharmacy"].description,
     floor: 4,
     map: { x: 62.5, y: 52.8 },
+    buildingMap: { x: 14.0, y: 13.0 },
   },
-}
+};
 
 export default sr2Floor4;

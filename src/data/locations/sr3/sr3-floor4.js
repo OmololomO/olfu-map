@@ -7,6 +7,7 @@ const sr3Floor4 = {
     description: descriptions["restroom-men"].description,
     floor: 4,
     map: { x: 66.5, y: 47.3 },
+    buildingMap: { x: 21.4, y: 86.6 },
   },
 
   "B3-F4-RESTROOM-WOMEN": {
@@ -15,6 +16,7 @@ const sr3Floor4 = {
     description: descriptions["restroom-women"].description,
     floor: 4,
     map: { x: 90.1, y: 47.1 },
+    buildingMap: { x: 85.6, y: 85.9 },
   },
 
   "B3-F4-ROOM-401": {
@@ -23,6 +25,7 @@ const sr3Floor4 = {
     description: descriptions["classroom"].description,
     floor: 4,
     map: { x: 70.3, y: 45.9 },
+    buildingMap: { x: 31.7, y: 75.0 },
   },
 
   "B3-F4-ROOM-402": {
@@ -31,6 +34,7 @@ const sr3Floor4 = {
     description: descriptions["classroom"].description,
     floor: 4,
     map: { x: 74.9, y: 45.9 },
+    buildingMap: { x: 44.2, y: 75.0 },
   },
 
   "B3-F4-ROOM-403": {
@@ -39,6 +43,7 @@ const sr3Floor4 = {
     description: descriptions["classroom"].description,
     floor: 4,
     map: { x: 79.4, y: 45.9 },
+    buildingMap: { x: 56.5, y: 75.0 },
   },
 
   "B3-F4-ROOM-404": {
@@ -47,6 +52,7 @@ const sr3Floor4 = {
     description: descriptions["classroom"].description,
     floor: 4,
     map: { x: 83.9, y: 45.9 },
+    buildingMap: { x: 68.7, y: 75.0 },
   },
 
   "B3-F4-ROOM-405": {
@@ -55,6 +61,7 @@ const sr3Floor4 = {
     description: descriptions["classroom"].description,
     floor: 4,
     map: { x: 65.7, y: 39.7 },
+    buildingMap: { x: 19.2, y: 23.8 },
   },
 
   "B3-F4-ROOM-406": {
@@ -63,6 +70,7 @@ const sr3Floor4 = {
     description: descriptions["classroom"].description,
     floor: 4,
     map: { x: 70.3, y: 39.7 },
+    buildingMap: { x: 31.7, y: 23.8 },
   },
 
   "B3-F4-ROOM-407": {
@@ -71,6 +79,7 @@ const sr3Floor4 = {
     description: descriptions["classroom"].description,
     floor: 4,
     map: { x: 74.9, y: 39.7 },
+    buildingMap: { x: 44.2, y: 23.8 },
   },
 
   "B3-F4-ROOM-408": {
@@ -79,6 +88,7 @@ const sr3Floor4 = {
     description: descriptions["classroom"].description,
     floor: 4,
     map: { x: 79.4, y: 39.7 },
+    buildingMap: { x: 56.5, y: 23.8 },
   },
 
   "B3-F4-ROOM-409": {
@@ -87,6 +97,7 @@ const sr3Floor4 = {
     description: descriptions["classroom"].description,
     floor: 4,
     map: { x: 83.9, y: 39.7 },
+    buildingMap: { x: 68.7, y: 23.8 },
   },
 
   "B3-F4-ROOM-410": {
@@ -95,8 +106,8 @@ const sr3Floor4 = {
     description: descriptions["classroom"].description,
     floor: 4,
     map: { x: 88.5, y: 39.7 },
+    buildingMap: { x: 81.2, y: 23.8 },
   },
-
 };
 
 export default sr3Floor4;

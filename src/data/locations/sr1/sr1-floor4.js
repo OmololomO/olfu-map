@@ -18,23 +18,23 @@ const sr1Floor4 = {
     map: { x: 57.8, y: 76.9 },
     buildingMap: { x: 15.9, y: 7.6 },
   },
-  
+
   "B1-F4-ROOM-400": {
     locationType: "laboratory",
     title: "Room 400 (Criminology Laboratory)",
     description: descriptions["criminology-laboratory"].description,
     floor: 4,
     map: { x: 57.4, y: 88.3 },
-    buildingMap: { x: 15.9, y: 7.6 },
+    buildingMap: { x: 14.3, y: 76.6 },
   },
-  
+
   "B1-F4-ROOM-401": {
     locationType: "classroom",
     title: "Room 401",
     description: descriptions["classroom"].description,
     floor: 4,
     map: { x: 64.4, y: 82.1 },
-    buildingMap: { x: 15.9, y: 7.6 },
+    buildingMap: { x: 42.3, y: 39.0 },
   },
 
   "B1-F4-ROOM-402": {
@@ -43,7 +43,7 @@ const sr1Floor4 = {
     description: descriptions["classroom"].description,
     floor: 4,
     map: { x: 64.4, y: 77.7 },
-    buildingMap: { x: 15.9, y: 7.6 },
+    buildingMap: { x: 42.3, y: 12.4 },
   },
 
   "B1-F4-ROOM-403": {
@@ -52,7 +52,7 @@ const sr1Floor4 = {
     description: descriptions["experimental-laboratory"].description,
     floor: 4,
     map: { x: 72.1, y: 82.1 },
-    buildingMap: { x: 15.9, y: 7.6 },
+    buildingMap: { x: 73.1, y: 39.0 },
   },
 
 // This is Criminology Stock Room, might be not a good idea to put in public map, but for now, we will put it here.
@@ -62,7 +62,7 @@ const sr1Floor4 = {
 //     description: descriptions["classroom"].description,
 //     floor: 4,
 //     map: { x: 72.1, y: 77.7 },
-//     buildingMap: { x: 15.9, y: 7.6 },
+//     buildingMap: { x: 73.1, y: 12.4 },
 //   },
 
   "B1-F4-FACULTY-ROOM": {
@@ -71,9 +71,8 @@ const sr1Floor4 = {
     description: descriptions["dark-room"].description,
     floor: 4,
     map: { x: 56.3, y: 84.7 },
-    buildingMap: { x: 15.9, y: 7.6 },
+    buildingMap: { x: 9.9, y: 54.8 },
   },
-
 };
 
 export default sr1Floor4;

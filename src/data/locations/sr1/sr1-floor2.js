@@ -18,23 +18,23 @@ const sr1Floor2 = {
     map: { x: 57.8, y: 76.9 },
     buildingMap: { x: 15.9, y: 7.6 },
   },
-  
+
   "B1-F2-ROOM-200": {
     locationType: "facility",
     title: "Room 200 (Audio-Visual Room)",
     description: descriptions["audio-visual-room"].description,
     floor: 2,
     map: { x: 59.2, y: 89.1 },
-    buildingMap: { x: 15.9, y: 7.6 },
+    buildingMap: { x: 21.5, y: 81.4 },
   },
-  
+
   "B1-F2-ROOM-201": {
     locationType: "classroom",
     title: "Room 201",
     description: descriptions["classroom"].description,
     floor: 2,
     map: { x: 64.4, y: 82.1 },
-    buildingMap: { x: 15.9, y: 7.6 },
+    buildingMap: { x: 42.3, y: 39.0 },
   },
 
   "B1-F2-ROOM-202": {
@@ -43,7 +43,7 @@ const sr1Floor2 = {
     description: descriptions["classroom"].description,
     floor: 2,
     map: { x: 64.4, y: 77.7 },
-    buildingMap: { x: 15.9, y: 7.6 },
+    buildingMap: { x: 42.3, y: 12.4 },
   },
 
   "B1-F2-ROOM-203": {
@@ -52,7 +52,7 @@ const sr1Floor2 = {
     description: descriptions["classroom"].description,
     floor: 2,
     map: { x: 72.1, y: 82.1 },
-    buildingMap: { x: 15.9, y: 7.6 },
+    buildingMap: { x: 73.1, y: 39.0 },
   },
 
   "B1-F2-ROOM-204": {
@@ -61,7 +61,7 @@ const sr1Floor2 = {
     description: descriptions["classroom"].description,
     floor: 2,
     map: { x: 72.1, y: 77.7 },
-    buildingMap: { x: 15.9, y: 7.6 },
+    buildingMap: { x: 73.1, y: 12.4 },
   },
 
   "B1-F2-FACULTY-ROOM": {
@@ -70,7 +70,7 @@ const sr1Floor2 = {
     description: descriptions["faculty"].description,
     floor: 2,
     map: { x: 56.3, y: 84.7 },
-    buildingMap: { x: 15.9, y: 7.6 },
+    buildingMap: { x: 9.9, y: 54.8 },
   },
 };
 

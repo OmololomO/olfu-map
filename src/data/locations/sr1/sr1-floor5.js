@@ -18,23 +18,23 @@ const sr1Floor5 = {
     map: { x: 57.8, y: 76.9 },
     buildingMap: { x: 15.9, y: 7.6 },
   },
-  
+
   "B1-F5-ROOM-500": {
     locationType: "laboratory",
     title: "Room 500",
     description: descriptions["none"].description,
     floor: 5,
     map: { x: 57.4, y: 88.3 },
-    buildingMap: { x: 15.9, y: 7.6 },
+    buildingMap: { x: 14.3, y: 76.6 },
   },
-  
+
   "B1-F5-ROOM-501": {
     locationType: "classroom",
     title: "Room 501",
     description: descriptions["classroom"].description,
     floor: 5,
     map: { x: 64.4, y: 82.1 },
-    buildingMap: { x: 15.9, y: 7.6 },
+    buildingMap: { x: 42.3, y: 39.0 },
   },
 
   "B1-F5-ROOM-502": {
@@ -43,7 +43,7 @@ const sr1Floor5 = {
     description: descriptions["hotel-room"].description,
     floor: 5,
     map: { x: 64.4, y: 77.7 },
-    buildingMap: { x: 15.9, y: 7.6 },
+    buildingMap: { x: 42.3, y: 12.4 },
   },
 
   "B1-F5-ROOM-503": {
@@ -52,7 +52,7 @@ const sr1Floor5 = {
     description: descriptions["classroom"].description,
     floor: 5,
     map: { x: 72.1, y: 82.1 },
-    buildingMap: { x: 15.9, y: 7.6 },
+    buildingMap: { x: 73.1, y: 39.0 },
   },
 
   "B1-F5-ROOM-504": {
@@ -61,7 +61,7 @@ const sr1Floor5 = {
     description: descriptions["kitchen-laboratory"].description,
     floor: 5,
     map: { x: 72.1, y: 77.7 },
-    buildingMap: { x: 15.9, y: 7.6 },
+    buildingMap: { x: 73.1, y: 12.4 },
   },
 
   "B1-F5-MOCK-TRAVEL-ROOM": {
@@ -70,9 +70,8 @@ const sr1Floor5 = {
     description: descriptions["mock-travel-room"].description,
     floor: 5,
     map: { x: 56.3, y: 84.7 },
-    buildingMap: { x: 15.9, y: 7.6 },
+    buildingMap: { x: 9.9, y: 54.8 },
   },
-
 };
 
 export default sr1Floor5;
