@@ -140,9 +140,9 @@ const sr1Floor1 = {
         cssClass: "hotspot-pin exit-door",
         pitch: 1,
         yaw: -87,
-        sceneId: "AAAA",
-        targetPitch: 2,
-        targetYaw: 91,
+        sceneId: "OSA1-02",
+        targetPitch: 0,
+        targetYaw: 91.5,
       },
       {
         type: "scene",

@@ -97,7 +97,7 @@ export default function MiniMap({
               floor={floor}
               building={building}
               zoom={view.zoom}
-              locationPinLabelMinZoom={2.5}
+              locationPinLabelMinZoom={isExpanded ? 2.5 : 100}
               dragged={dragged}
               onPinClick={onPinClick}
               onLocationClick={onLocationClick}
