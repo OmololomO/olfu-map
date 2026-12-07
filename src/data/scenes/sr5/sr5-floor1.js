@@ -1,8 +1,8 @@
 import "../../pins.css";
 
 const sr5Floor1 = {
-  "S51": {
-    panorama: "/panoramas/SR5/Floor1/B5-GF-NAV01.jpg",
+  "B5-F1-NAV-01": {
+    panorama: "/panoramas/SR5/Floor1/B5-F1-NAV-01.jpg",
     pitch: 0,
     yaw: 0,
     floor: 1,

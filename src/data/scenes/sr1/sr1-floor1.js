@@ -1,8 +1,8 @@
 import "../../pins.css";
 
 const sr1Floor1 = {
-  "S1A": {
-    panorama: "panoramas/SR1/Floor1/OUTSIDE_MAINPATHWAY_NAV04.jpg",
+  "B1-F1-NAV-01": {
+    panorama: "panoramas/SR1/Floor1/B1-F1-NAV-01.jpg",
     pitch: 0,
     yaw: 0,
     floor: 1,
@@ -15,7 +15,7 @@ const sr1Floor1 = {
         cssClass: "hotspot-pin exit-door",
         pitch: 0,
         yaw: 356,
-        sceneId: "S1D",
+        sceneId: "B1-ENTRANCE-01",
         targetPitch: 3,
         targetYaw: 180,
       },
@@ -25,7 +25,7 @@ const sr1Floor1 = {
         cssClass: "hotspot-pin move",
         pitch: -5,
         yaw: 179,
-        sceneId: "S1B",
+        sceneId: "B1-F1-NAV-02",
         targetPitch: 4,
         targetYaw: 187,
       },
@@ -39,8 +39,8 @@ const sr1Floor1 = {
       },
     ],
   },
-  "S1B": {
-    panorama: "panoramas/SR1/Floor1/OUTSIDE_MAINPATHWAY_NAV05.jpg",
+  "B1-F1-NAV-02": {
+    panorama: "panoramas/SR1/Floor1/B1-F1-NAV-02.jpg",
     pitch: 0,
     yaw: 0,
     floor: 1,
@@ -53,7 +53,7 @@ const sr1Floor1 = {
         cssClass: "hotspot-pin move",
         pitch: -0.5,
         yaw: 1.5,
-        sceneId: "S1A",
+        sceneId: "B1-F1-NAV-01",
         targetPitch: 0,
         targetYaw: 0,
       },
@@ -63,7 +63,7 @@ const sr1Floor1 = {
         cssClass: "hotspot-pin move",
         pitch: -3,
         yaw: -84,
-        sceneId: "S1C",
+        sceneId: "B1-F1-NAV-03",
         targetPitch: 1,
         targetYaw: 185,
       },
@@ -116,8 +116,8 @@ const sr1Floor1 = {
       },
     ],
   },
-  "S1C": {
-    panorama: "panoramas/SR1/Floor1/OUTSIDE_MAINPATHWAY_NAV06.jpg",
+  "B1-F1-NAV-03": {
+    panorama: "panoramas/SR1/Floor1/B1-F1-NAV-03.jpg",
     pitch: 0,
     yaw: 0,
     floor: 1,
@@ -130,7 +130,7 @@ const sr1Floor1 = {
         cssClass: "hotspot-pin move",
         pitch: -4,
         yaw: 0,
-        sceneId: "S1B",
+        sceneId: "B1-F1-NAV-02",
         targetPitch: 2,
         targetYaw: 91,
       },

@@ -1,8 +1,8 @@
 import "../../pins.css";
 
 const sr4Floor1 = {
-  "S41": {
-    panorama: "/panoramas/SR4/Floor1/B4-GF-LRC-NAV01.jpg",
+  "B4-F1-FAC-01": {
+    panorama: "/panoramas/SR4/Floor1/B4-F1-FAC-01.jpg",
     pitch: 0,
     yaw: 0,
     floor: 1,
@@ -15,7 +15,7 @@ const sr4Floor1 = {
         cssClass: "hotspot-pin move",
         pitch: -8,
         yaw: -145.5,
-        sceneId: "S42",
+        sceneId: "B4-F1-FAC-02",
         targetPitch: -1,
         targetYaw: -145,
       },
@@ -25,7 +25,7 @@ const sr4Floor1 = {
         cssClass: "hotspot-pin exit-enter-door",
         pitch: -3.5,
         yaw: 63.6,
-        sceneId: "S43",
+        sceneId: "B4-F1-NAV-01",
         targetPitch: 1.5,
         targetYaw: -266,
       },
@@ -35,15 +35,15 @@ const sr4Floor1 = {
         cssClass: "hotspot-pin exit-door",
         pitch: -2,
         yaw: -94.5,
-        sceneId: "S42",
+        sceneId: "B4-F1-FAC-02",
         targetPitch: -1,
         targetYaw: -145,
       },
     ],
   },
 
-  "S42": {
-    panorama: "/panoramas/SR4/Floor1/B4-GF-LRC-NAV02.jpg",
+  "B4-F1-FAC-02": {
+    panorama: "/panoramas/SR4/Floor1/B4-F1-FAC-02.jpg",
     pitch: 0,
     yaw: 0,
     floor: 1,
@@ -56,7 +56,7 @@ const sr4Floor1 = {
         cssClass: "hotspot-pin move",
         pitch: -12,
         yaw: 31.7,
-        sceneId: "S41",
+        sceneId: "B4-F1-FAC-01",
         targetPitch: 0,
         targetYaw: 0,
       },
@@ -66,7 +66,7 @@ const sr4Floor1 = {
         cssClass: "hotspot-pin exit-door",
         pitch: -2,
         yaw: 43,
-        sceneId: "S43",
+        sceneId: "B4-F1-NAV-01",
         targetPitch: 1.5,
         targetYaw: -266,
       },
@@ -76,15 +76,15 @@ const sr4Floor1 = {
         cssClass: "hotspot-pin exit-door",
         pitch: -1,
         yaw: -49,
-        sceneId: "S41",
+        sceneId: "B4-F1-FAC-01",
         targetPitch: 0,
         targetYaw: 0,
       },
     ],
   },
 
-  "S43": {
-    panorama: "/panoramas/SR4/Floor1/B4-GF-NAV01.jpg",
+  "B4-F1-NAV-01": {
+    panorama: "/panoramas/SR4/Floor1/B4-F1-NAV-01.jpg",
     pitch: 0,
     yaw: 0,
     floor: 1,
@@ -97,7 +97,7 @@ const sr4Floor1 = {
         cssClass: "hotspot-pin enter-door",
         pitch: -2,
         yaw: -88.7,
-        sceneId: "S41",
+        sceneId: "B4-F1-FAC-01",
         targetPitch: -2,
         targetYaw: -86.5,
       },
