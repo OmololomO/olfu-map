@@ -5,7 +5,6 @@ const sr4Floor1 = {
     locationType: "facility",
     title: "Library",
     description: descriptions["library"].description,
-    floor: 1,
     map: { x: 90.4, y: 28.1 },
   },
 };

@@ -32,11 +32,10 @@ const sr2Floor5 = {
       // Info Pins
       {
         type: "info",
-        text: "Elevator",
+        locationId: "B2-F5-ELEVATOR",
         cssClass: "hotspot-pin elevator",
         pitch: -7,
         yaw: -3.8,
-        description: "",
       },
     ],
   },

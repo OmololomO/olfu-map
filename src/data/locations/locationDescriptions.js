@@ -165,7 +165,11 @@ const descriptions = {
   "none": {
     description: "",
   },
-  
+
+  "elevator": {
+    description: "Vertical transport lift providing accessible travel between building floors.",
+  },
+
   "restroom-men": {
     description: "Public restroom facility designated for men.",
   },

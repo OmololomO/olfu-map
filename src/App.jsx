@@ -26,14 +26,12 @@ function App() {
   const [mapFocus, setMapFocus] = useState(null);
   const [selectedInfo, setSelectedInfo] = useState(null);
   const [devMode, setDevMode] = useState(false);
+  const [locationFilter, setLocationFilter] = useState("all");
+
   const info = selectedInfo?.sceneId === sceneId ? selectedInfo : null;
-  // Identify the active scene's building
   const currentBuilding = scenes[sceneId]?.building;
   const activeMapBuilding = view === "map" ? mapBuilding : currentBuilding;
-  const [locationFilter, setLocationFilter] = useState("all");
-  const lastMapView = useRef(null);   // import useRef from "react"
-
-  // Select the appropriate floor map
+  const lastMapView = useRef(null);
   const mapSrc = BUILDING_MAPS[activeMapBuilding]?.[floor] || FLOOR_MAPS[floor];
 
   // Load Floor Maps on component startup

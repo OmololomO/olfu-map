@@ -9,6 +9,7 @@ export const LOCATION_TYPES = [
   { value: "faculty", label: "Faculty" },
   { value: "facility", label: "Facilities" },
   { value: "restroom", label: "Restrooms" },
+  { value: "elevator", label: "Elevators" },
   { value: "classroom", label: "Classrooms" },
   { value: "laboratory", label: "Laboratories" },
   { value: "food", label: "Food" },

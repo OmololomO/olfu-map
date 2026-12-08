@@ -70,7 +70,7 @@ const sr3Floor4 = {
       // Info Pins
       {
         type: "info",
-        locationId: "none",
+        locationId: "B3-F1-ELEVATOR",
         cssClass: "hotspot-pin info",
         pitch: -5.3,
         yaw: 68,

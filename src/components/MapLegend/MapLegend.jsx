@@ -45,6 +45,7 @@ export default function MapLegend() {
     { label: "Faculty", className: "legend-faculty", type: "room" },
     { label: "Facilities", className: "legend-facility", type: "facility" },
     { label: "Restrooms", className: "legend-restroom", type: "room" },
+    { label: "Elevators", className: "legend-elevator", type: "room" },
     { label: "Classrooms", className: "legend-classroom", type: "room" },
     { label: "Laboratories", className: "legend-laboratory", type: "room" },
     { label: "Food", className: "legend-food", type: "room" },
