@@ -10,7 +10,7 @@ export default function MapPins({
   zoom,
   scenePinMinZoom = 0, // scene pins only show at this zoom or higher (0 = always)
   locationPinMinZoom = 0,
-  locationPinLabelMinZoom = 0,
+  locationPinLabelMinZoom = locationPinMinZoom,
   locationFilter = "all", // "all" or a locationType value from locationTypes.js
   dragged,
   onPinClick,
@@ -131,12 +131,10 @@ export default function MapPins({
             </svg>
           )}
         </span>
-        
-        {zoom >= locationPinLabelMinZoom && (
-          <span className="location-label">
-            <span className="location-name">{cleanTitle || id}</span>
-          </span>
-        )}
+
+        <span className={`location-label ${zoom >= locationPinLabelMinZoom ? "show" : ""}`}>
+          <span className="location-name">{cleanTitle || id}</span>
+        </span>
 
       </button>
     );

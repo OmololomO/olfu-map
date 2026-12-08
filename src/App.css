@@ -12,7 +12,11 @@ html, body, #root { height: 100%; margin: 0; }
   height: 56px;
   flex: 0 0 auto;
 }
-.app-nav .brand { font-weight: 700; letter-spacing: 0.02em; }
+.app-nav .brand { 
+  font-weight: 700; 
+  letter-spacing: 0.02em; 
+  font-family: Arial, Helvetica, sans-serif;
+}
 
 .stage {
   position: relative;

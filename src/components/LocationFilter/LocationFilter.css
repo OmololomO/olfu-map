@@ -1,3 +1,4 @@
+@import url('https://googleapis.com');
 
 /* Filter container */
 .location-filter {
@@ -17,6 +18,7 @@
   display: inline-flex;
   flex: 0 0 auto;
   cursor: pointer;
+  font-family: "Roboto", Arial, Helvetica, sans-serif;
 }
 
 /* Hide the real radio button */

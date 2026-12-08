@@ -93,13 +93,13 @@ function App() {
       {/* Navigation Bar */}
       <header className="app-nav d-flex align-items-center justify-content-between px-3">
         {/* Website Logo & Name */}
-        <div className="d-flex align-items-center gap-2">
-          <img src="/fatimap-logo.png" alt="" height="32" />
+        <div className="d-flex align-items-center">
+          <img src="/fatimap-logo.png" alt="" height="52" />
           <span className="brand fs-5">FATIMAP</span>
         </div>
 
         {/* Tour/Map Buttons */}
-        <ButtonGroup size="sm">
+        <ButtonGroup size="sm" className="brand">
           {import.meta.env.DEV && (
             <Button
               variant={devMode ? "warning" : "outline-light"}
