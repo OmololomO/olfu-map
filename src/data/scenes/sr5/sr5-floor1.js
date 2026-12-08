@@ -5,7 +5,6 @@ const sr5Floor1 = {
     panorama: "/panoramas/SR5/Floor1/B5-F1-NAV-01.jpg",
     pitch: 0,
     yaw: 0,
-    floor: 1,
     map: { x: 65, y: 8.9 },
     buildingMap: { x: 16.4, y: 79.7 },
     hotSpots: [

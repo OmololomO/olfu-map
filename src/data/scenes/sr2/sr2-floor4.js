@@ -5,7 +5,6 @@ const sr2Floor4 = {
     panorama: "/panoramas/SR2/Floor4/B2-F4-NAV-01.jpg",
     pitch: 0,
     yaw: 177,
-    floor: 4,
     map: { x: 93.5, y: 54.9 },
     buildingMap: { x: 95.9, y: 30.8 },
     hotSpots: [
@@ -50,7 +49,6 @@ const sr2Floor4 = {
     panorama: "/panoramas/SR2/Floor4/B2-F4-NAV-02.jpg",
     pitch: 0,
     yaw: 177,
-    floor: 4,
     map: { x: 86.4, y: 54.9 },
     buildingMap: { x: 76.9, y: 30.8 },
     hotSpots: [
@@ -126,7 +124,6 @@ const sr2Floor4 = {
     panorama: "/panoramas/SR2/Floor4/B2-F4-NAV-03.jpg",
     pitch: 0,
     yaw: 177,
-    floor: 4,
     map: { x: 81.5, y: 55.0 },
     buildingMap: { x: 64.3, y: 30.8 },
     hotSpots: [
@@ -193,7 +190,6 @@ const sr2Floor4 = {
     panorama: "/panoramas/SR2/Floor4/B2-F4-NAV-04.jpg",
     pitch: 0,
     yaw: 177,
-    floor: 4,
     map: { x: 77.6, y: 55.0 },
     buildingMap: { x: 53.3, y: 30.8 },
     hotSpots: [
@@ -261,7 +257,6 @@ const sr2Floor4 = {
     panorama: "/panoramas/SR2/Floor4/B2-F4-NAV-05.jpg",
     pitch: 0,
     yaw: 177,
-    floor: 4,
     map: { x: 73.9, y: 55.0 },
     buildingMap: { x: 43.7, y: 30.8 },
     hotSpots: [
@@ -321,7 +316,6 @@ const sr2Floor4 = {
     panorama: "/panoramas/SR2/Floor4/B2-F4-NAV-06.jpg",
     pitch: 0,
     yaw: 177,
-    floor: 4,
     map: { x: 68.1, y: 55.0 },
     buildingMap: { x: 28.1, y: 30.8 },
     hotSpots: [
@@ -366,7 +360,6 @@ const sr2Floor4 = {
     panorama: "/panoramas/SR2/Floor4/B2-F4-NAV-07.jpg",
     pitch: 0,
     yaw: 177,
-    floor: 4,
     map: { x: 59.3, y: 55.0 },
     buildingMap: { x: 3.8, y: 30.8 },
     hotSpots: [
@@ -421,7 +414,6 @@ const sr2Floor4 = {
     panorama: "/panoramas/SR2/Floor4/B2-F4-NAV-08.jpg",
     pitch: 0,
     yaw: 177,
-    floor: 4,
     map: { x: 89.9, y: 56.0 },
     buildingMap: { x: 86.5, y: 39.4 },
     hotSpots: [
@@ -469,7 +461,6 @@ const sr2Floor4 = {
     panorama: "/panoramas/SR2/Floor4/B2-F4-NAV-09.jpg",
     pitch: 0,
     yaw: 0,
-    floor: 4,
     map: { x: 89.9, y: 59.7 },
     buildingMap: { x: 86.5, y: 71.4 },
     hotSpots: [
@@ -491,7 +482,7 @@ const sr2Floor4 = {
         yaw: -9.5,
         sceneId: "B2-F4-NAV-02",
         targetPitch: -4,
-        targetYaw: -95
+        targetYaw: -95,
       },
       {
         type: "scene",

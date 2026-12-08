@@ -5,7 +5,6 @@ const sr4Floor1 = {
     panorama: "/panoramas/SR4/Floor1/B4-F1-FAC-01.jpg",
     pitch: 0,
     yaw: 0,
-    floor: 1,
     map: { x: 87.6, y: 26.3 },
     buildingMap: { x: 65.8, y: 61.8 },
     hotSpots: [
@@ -46,7 +45,6 @@ const sr4Floor1 = {
     panorama: "/panoramas/SR4/Floor1/B4-F1-FAC-02.jpg",
     pitch: 0,
     yaw: 0,
-    floor: 1,
     map: { x: 92.8, y: 27.9 },
     buildingMap: { x: 74.9, y: 24.9 },
     hotSpots: [
@@ -87,7 +85,6 @@ const sr4Floor1 = {
     panorama: "/panoramas/SR4/Floor1/B4-F1-NAV-01.jpg",
     pitch: 0,
     yaw: 0,
-    floor: 1,
     map: { x: 86.7, y: 22.3 },
     buildingMap: { x: 44.9, y: 69.2 },
     hotSpots: [

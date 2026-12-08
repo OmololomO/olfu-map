@@ -6,7 +6,6 @@ const sr3Floor1 = {
     panorama: "/panoramas/SR3/Floor1/B3-F1-FAC-01.jpg",
     pitch: 0,
     yaw: 0,
-    floor: 1,
     map: { x: 72.8, y: 39.6 },
     buildingMap: { x: 36.4, y: 23.0 },
     hotSpots: [
@@ -46,7 +45,6 @@ const sr3Floor1 = {
     panorama: "/panoramas/SR3/Floor1/B3-F1-NAV-01.jpg",
     pitch: 0,
     yaw: 0,
-    floor: 1,
     map: { x: 62.8, y: 44.2 },
     buildingMap: { x: 9.7, y: 63.4 },
     hotSpots: [
@@ -104,7 +102,6 @@ const sr3Floor1 = {
     panorama: "/panoramas/SR3/Floor1/B3-F1-NAV-02.jpg",
     pitch: 0,
     yaw: 0,
-    floor: 1,
     map: { x: 66.8, y: 42.75 },
     buildingMap: { x: 21.6, y: 49.8 },
     hotSpots: [
@@ -142,7 +139,6 @@ const sr3Floor1 = {
     panorama: "/panoramas/SR3/Floor1/B3-F1-NAV-03.jpg",
     pitch: 0,
     yaw: 0,
-    floor: 1,
     map: { x: 71, y: 42.75 },
     buildingMap: { x: 33.3, y: 49.8 },
     hotSpots: [
@@ -197,7 +193,6 @@ const sr3Floor1 = {
     panorama: "/panoramas/SR3/Floor1/B3-F1-NAV-04.jpg",
     pitch: 0,
     yaw: 0,
-    floor: 1,
     map: { x: 75.7, y: 42.75 },
     buildingMap: { x: 46, y: 49.8 },
     hotSpots: [
@@ -252,7 +247,6 @@ const sr3Floor1 = {
     panorama: "/panoramas/SR3/Floor1/B3-F1-NAV-05.jpg",
     pitch: 0,
     yaw: 0,
-    floor: 1,
     map: { x: 79, y: 42.75 },
     buildingMap: { x: 54.7, y: 49.8 },
     hotSpots: [
@@ -300,7 +294,6 @@ const sr3Floor1 = {
     panorama: "/panoramas/SR3/Floor1/B3-F1-NAV-06.jpg",
     pitch: 0,
     yaw: 0,
-    floor: 1,
     map: { x: 84.4, y: 42.75 },
     buildingMap: { x: 69.5, y: 49.8 },
     hotSpots: [
@@ -330,7 +323,6 @@ const sr3Floor1 = {
     panorama: "/panoramas/SR3/Floor1/B3-F1-NAV-07.jpg",
     pitch: 0,
     yaw: 0,
-    floor: 1,
     map: { x: 87.5, y: 42.75 },
     buildingMap: { x: 78, y: 49.8 },
     hotSpots: [
@@ -370,7 +362,6 @@ const sr3Floor1 = {
     panorama: "/panoramas/SR3/Floor1/B3-F1-NAV-08.jpg",
     pitch: 0,
     yaw: 0,
-    floor: 1,
     map: { x: 92.9, y: 42.75 },
     buildingMap: { x: 93.3, y: 49.8 },
     hotSpots: [
@@ -390,7 +381,6 @@ const sr3Floor1 = {
     panorama: "/panoramas/SR3/Floor1/B3-F1-NAV-09.jpg",
     pitch: 0,
     yaw: 0,
-    floor: 1,
     map: { x: 87.5, y: 45.2 },
     buildingMap: { x: 78, y: 70.4 },
     hotSpots: [

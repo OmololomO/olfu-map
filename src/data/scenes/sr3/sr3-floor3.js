@@ -5,7 +5,6 @@ const sr3Floor3 = {
     panorama: "/panoramas/SR3/Floor3/B3-F3-NAV-01.jpg",
     pitch: 0,
     yaw: 0,
-    floor: 3,
     map: { x: 64.2, y: 45.0 },
     buildingMap: { x: 14.6, y: 69.5 },
     hotSpots: [
@@ -53,7 +52,6 @@ const sr3Floor3 = {
     panorama: "/panoramas/SR3/Floor3/B3-F3-NAV-02.jpg",
     pitch: 0,
     yaw: 0,
-    floor: 3,
     map: { x: 65.7, y: 42.75 },
     buildingMap: { x: 18.9, y: 49.8 },
     hotSpots: [
@@ -105,7 +103,6 @@ const sr3Floor3 = {
     panorama: "/panoramas/SR3/Floor3/B3-F3-NAV-03.jpg",
     pitch: 0,
     yaw: 0,
-    floor: 3,
     map: { x: 70.3, y: 42.75 },
     buildingMap: { x: 31.4, y: 49.8 },
     hotSpots: [
@@ -164,7 +161,6 @@ const sr3Floor3 = {
     panorama: "/panoramas/SR3/Floor3/B3-F3-NAV-04.jpg",
     pitch: 0,
     yaw: 0,
-    floor: 3,
     map: { x: 74.9, y: 42.75 },
     buildingMap: { x: 43.7, y: 49.8 },
     hotSpots: [
@@ -223,7 +219,6 @@ const sr3Floor3 = {
     panorama: "/panoramas/SR3/Floor3/B3-F3-NAV-05.jpg",
     pitch: 0,
     yaw: 0,
-    floor: 3,
     map: { x: 79.4, y: 42.75 },
     buildingMap: { x: 56.2, y: 49.8 },
     hotSpots: [
@@ -282,7 +277,6 @@ const sr3Floor3 = {
     panorama: "/panoramas/SR3/Floor3/B3-F3-NAV-06.jpg",
     pitch: 0,
     yaw: 0,
-    floor: 3,
     map: { x: 83.9, y: 42.75 },
     buildingMap: { x: 68.6, y: 49.8 },
     hotSpots: [
@@ -341,7 +335,6 @@ const sr3Floor3 = {
     panorama: "/panoramas/SR3/Floor3/B3-F3-NAV-07.jpg",
     pitch: 0,
     yaw: 0,
-    floor: 3,
     map: { x: 87.5, y: 42.75 },
     buildingMap: { x: 78, y: 49.8 },
     hotSpots: [
@@ -386,7 +379,6 @@ const sr3Floor3 = {
     panorama: "/panoramas/SR3/Floor3/B3-F3-NAV-08.jpg",
     pitch: 0,
     yaw: 0,
-    floor: 3,
     map: { x: 87.5, y: 45.2 },
     buildingMap: { x: 78, y: 70.4 },
     hotSpots: [
