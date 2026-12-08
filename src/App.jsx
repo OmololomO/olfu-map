@@ -51,6 +51,7 @@ function App() {
   function goToScene(id) {
     setSceneId(id);
     setSelectedInfo(null);
+    setMapFocus(null);
     setView("tour");
   }
 
@@ -69,10 +70,15 @@ function App() {
 
   function focusLocationOnTour(id) {
     const location = locations[id];
-    if (!location?.map) return;
+    if (!location) return;
+
+    const isInside = activeMapBuilding !== "Outside" && activeMapBuilding !== "Canteen";
+    const coords = isInside && location.buildingMap ? location.buildingMap : location.map;
+    if (!coords) return;
+
     setFloor(location.floor);
     setView("tour");
-    setMapFocus({ x: location.map.x, y: location.map.y, zoom: 5 });
+    setMapFocus({ x: coords.x, y: coords.y, zoom: 5});
     setSelectedInfo({
       title: location.title,
       description: location.description,

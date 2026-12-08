@@ -72,6 +72,7 @@ export default function MapPins({
     
     if (
       building !== "Outside" &&
+      building !== "Canteen" &&
       loc.building !== building
     ) {
       return null;
