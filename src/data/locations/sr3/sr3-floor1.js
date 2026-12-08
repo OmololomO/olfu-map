@@ -66,7 +66,7 @@ const sr3Floor1 = {
   },
 
   "B3-F1-PROGRAM-HEAD-OFFICE": {
-    locationType: "facility",
+    locationType: "faculty",
     title: "Program Head Office",
     description: descriptions["program-head-office"].description,
     map: { x: 80.8, y: 47.2 },
