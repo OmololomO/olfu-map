@@ -123,15 +123,15 @@
 <path d="M4.5 148.5H32.5002V252.5H0L4.5 148.5Z"/>
 </mask>
 <path d="M4.5 148.5H32.5002V252.5H0L4.5 148.5Z" stroke-width="2" stroke="black" mask="url(#stroke20_17_2)"/>
-<path d="M356.75 636.25H497.25V720.75H356.75V636.25Z" fill="#D6D3CD" stroke-width="0.5" stroke="black"/>
-<path d="M427.025 645.5H488.119V664.327V692.5V711.419L427.025 711.5H366V692.568V664.312V645.5H427.025Z" fill="#D6D3CD"/>
+<path d="M356.75 636.25H497.25V720.75H356.75V636.25Z" fill="#DCE2E8" stroke-width="0.5" stroke="black"/>
+<path d="M427.025 645.5H488.119V664.327V692.5V711.419L427.025 711.5H366V692.568V664.312V645.5H427.025Z" fill="#DCE2E8"/>
 <path d="M366 664.312V645.5H427.025H488.119V664.327M366 664.312L393.213 669.981V686.87L366 692.568M366 664.312V692.568M366 692.568V711.5H427.025L488.119 711.419V692.5M488.119 664.327L460.862 669.987V686.867L488.119 692.5M488.119 664.327V692.5" stroke-width="0.5" stroke-linecap="round" stroke="black"/>
-<circle cx="393.112" cy="678.457" r="8.45804" stroke-width="0.5" stroke="black"/>
-<circle cx="426.981" cy="678.457" r="8.45804" stroke-width="0.5" stroke="black"/>
-<circle cx="460.815" cy="678.457" r="8.45804" stroke-width="0.5" stroke="black"/>
-<circle cx="372.736" cy="678.423" r="1.14903" stroke-width="0.5" stroke="black"/>
+<circle cx="393.112" cy="678.457" r="8.45804" fill="#DCE2E8" stroke-width="0.5" stroke="black"/>
+<circle cx="426.981" cy="678.457" r="8.45804" fill="#DCE2E8" stroke-width="0.5" stroke="black"/>
+<circle cx="460.815" cy="678.457" r="8.45804" fill="#DCE2E8" stroke-width="0.5" stroke="black"/>
+<circle cx="372.736" cy="678.423" r="1.14903" fill="#DCE2E8" stroke-width="0.5" stroke="black"/>
 <path d="M371.613 674.453V682.553" stroke-width="0.799999" stroke-linecap="round" stroke="black"/>
-<circle cx="481.396" cy="678.583" r="1.14903" stroke-width="0.5" stroke="black"/>
+<circle cx="481.396" cy="678.583" r="1.14903" fill="#DCE2E8" stroke-width="0.5" stroke="black"/>
 <path d="M482.519 682.553V674.453" stroke-width="0.799999" stroke-linecap="round" stroke="black"/>
 <path d="M427 645.5V711.5" stroke-width="0.5" stroke="black"/>
 <path d="M541 964.5V953H576V964.5H541Z" fill="#D6D3CD" stroke="black"/>
