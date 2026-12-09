@@ -72,13 +72,15 @@ function App() {
     const location = locations[id];
     if (!location) return;
 
-    const isInside = activeMapBuilding !== "Outside" && activeMapBuilding !== "Canteen";
-    const coords = isInside && location.buildingMap ? location.buildingMap : location.map;
+    const isInside =
+      activeMapBuilding !== "Outside" && activeMapBuilding !== "Canteen";
+    const coords =
+      isInside && location.buildingMap ? location.buildingMap : location.map;
     if (!coords) return;
 
     setFloor(location.floor);
     setView("tour");
-    setMapFocus({ x: coords.x, y: coords.y, zoom: 5});
+    setMapFocus({ x: coords.x, y: coords.y, zoom: 5 });
     setSelectedInfo({
       title: location.title,
       description: location.description,
@@ -119,9 +121,13 @@ function App() {
               setMapBuilding("Outside");
 
               // reopen where you left off, if that was the same map
-              if (saved && saved.building === "Outside" && saved.floor === floor) {
+              if (
+                saved &&
+                saved.building === "Outside" &&
+                saved.floor === floor
+              ) {
                 setMapFocus({
-                  x: saved.view.centerX * 100,   // the hook stores the center as 0 to 1, focus wants percent
+                  x: saved.view.centerX * 100, // the hook stores the center as 0 to 1, focus wants percent
                   y: saved.view.centerY * 100,
                   zoom: saved.view.zoom,
                   isInstant: true,
@@ -191,7 +197,9 @@ function App() {
             focus={mapFocus}
             locationFilter={locationFilter}
             onMapPress={() => setSelectedInfo(null)}
-            onLeave={(info) => { lastMapView.current = info; }}
+            onLeave={(info) => {
+              lastMapView.current = info;
+            }}
           />
         )}
 
