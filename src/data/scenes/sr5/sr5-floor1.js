@@ -8,16 +8,16 @@ const sr5Floor1 = {
     map: { x: 65, y: 8.9 },
     buildingMap: { x: 16.4, y: 79.7 },
     hotSpots: [
-      {
-        type: "scene",
-        text: "Exit SR5",
-        cssClass: "hotspot-pin exit-door",
-        pitch: -2,
-        yaw: -4.5,
-        sceneId: "AAAA",
-        targetPitch: 0,
-        targetYaw: 0,
-      },
+      // {
+      //   type: "scene",
+      //   text: "Exit SR5",
+      //   cssClass: "hotspot-pin exit-door",
+      //   pitch: -2,
+      //   yaw: -4.5,
+      //   sceneId: "AAAA",
+      //   targetPitch: 0,
+      //   targetYaw: 0,
+      // },
     ],
   },
  

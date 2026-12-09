@@ -1,0 +1,20 @@
+:root {
+  --color-navigation: #1565c0;
+  --color-faculty: #7b1fa2;
+  --color-facility: #963d32;
+  --color-restroom: #3103ff;
+  --color-elevator: #455a64;
+  --color-classroom: #397a56;
+  --color-laboratory: #0277bd;
+  --color-food: #ef6c00;
+
+  --icon-faculty: url("/location-icons/Faculty.svg");
+  --icon-facility: url("/location-icons/Facility.svg");
+  --icon-restroom: url("/location-icons/Restroom.svg");
+  --icon-restroom-men: url("/location-icons/Men-Restroom.svg");
+  --icon-restroom-women: url("/location-icons/Women-Restroom.svg");
+  --icon-elevator: url("/location-icons/Elevator.svg");
+  --icon-classroom: url("/location-icons/Classroom.svg");
+  --icon-laboratory: url("/location-icons/Laboratory.svg");
+  --icon-food: url("/location-icons/Food.svg");
+}

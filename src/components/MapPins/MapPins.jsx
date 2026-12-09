@@ -79,7 +79,6 @@ export default function MapPins({
     }
 
     const cleanTitle = loc.title?.trim();
-    const isFacility = loc.locationType === "facility";
     // Use the correct position for the current map
     const pinPosition =
       building === "Outside" || building === "Canteen" ? loc.map : loc.buildingMap;
@@ -101,37 +100,7 @@ export default function MapPins({
           if (!dragged.current) onLocationClick?.(id, loc);
         }}
       >
-        <span className="location-icon">
-          {isFacility ? (
-            <svg
-              viewBox="0 0 24 24"
-              width="23"
-              height="23"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            >
-              <path d="M3 21h18M5 21V7l7-4 7 4v14" />
-              <path d="M9 21v-7h6v7M9 9h.01M15 9h.01" />
-            </svg>
-          ) : (
-            <svg
-              viewBox="0 0 24 24"
-              width="23"
-              height="23"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            >
-              <path d="M5 21h14M7 21V3h10v18" />
-              <path d="M14 12h.01" />
-            </svg>
-          )}
-        </span>
+        <span className={`location-icon ${loc.locationType}`}></span>
 
         <span className={`location-label ${zoom >= locationPinLabelMinZoom ? "show" : ""}`}>
           <span className="location-name">{cleanTitle || id}</span>

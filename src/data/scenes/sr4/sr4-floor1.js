@@ -98,52 +98,48 @@ const sr4Floor1 = {
         targetPitch: -2,
         targetYaw: -86.5,
       },
-      {
-        type: "scene",
-        text: "Exit SR4",
-        cssClass: "hotspot-pin exit-door",
-        pitch: -2.5,
-        yaw: 36,
-        sceneId: "AAAA",
-        targetPitch: 0,
-        targetYaw: 0,
-      },
-      {
-        type: "scene",
-        text: "Exit SR4",
-        cssClass: "hotspot-pin exit-door",
-        pitch: -5,
-        yaw: -39,
-        sceneId: "AAAA",
-        targetPitch: 0,
-        targetYaw: 0,
-      },
+      // {
+      //   type: "scene",
+      //   text: "Exit SR4",
+      //   cssClass: "hotspot-pin exit-door",
+      //   pitch: -2.5,
+      //   yaw: 36,
+      //   sceneId: "AAAA",
+      //   targetPitch: 0,
+      //   targetYaw: 0,
+      // },
+      // {
+      //   type: "scene",
+      //   text: "Exit SR4",
+      //   cssClass: "hotspot-pin exit-door",
+      //   pitch: -5,
+      //   yaw: -39,
+      //   sceneId: "AAAA",
+      //   targetPitch: 0,
+      //   targetYaw: 0,
+      // },
 
-      // Info Pins
-      {
-        type: "info",
-        locationId: "classroom",
-        cssClass: "hotspot-pin info",
-        pitch: -3.5,
-        yaw: 222.7,
-      },
-      {
-        type: "info",
-        locationId: "classroom",
-        cssClass: "hotspot-pin info",
-        pitch: -5.8,
-        yaw: 151.3,
-      },
-      {
-        type: "info",
-        locationId: "classroom",
-        cssClass: "hotspot-pin info",
-        pitch: -3,
-        yaw: 117.9,
-      },
+      // // Info Pins
+      // {
+      //   type: "info",
+      //   locationId: "classroom",
+      //   pitch: -3.5,
+      //   yaw: 222.7,
+      // },
+      // {
+      //   type: "info",
+      //   locationId: "classroom",
+      //   pitch: -5.8,
+      //   yaw: 151.3,
+      // },
+      // {
+      //   type: "info",
+      //   locationId: "classroom",
+      //   pitch: -3,
+      //   yaw: 117.9,
+      // },
     ],
   },
- 
 };
 
 export default sr4Floor1;

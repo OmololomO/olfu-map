@@ -92,7 +92,6 @@ const sr3Floor1 = {
       {
         type: "info",
         locationId: "B3-F1-RESTROOM-MEN",
-        cssClass: "hotspot-pin men-restroom",
         pitch: 0,
         yaw: -143.2,
       },
@@ -129,7 +128,6 @@ const sr3Floor1 = {
       {
         type: "info",
         locationId: "B3-F1-ELEVATOR",
-        cssClass: "hotspot-pin elevator",
         pitch: -1.8,
         yaw: -70.9,
       },
@@ -176,14 +174,12 @@ const sr3Floor1 = {
       {
         type: "info",
         locationId: "B3-F1-HEALTH-WELLNESS-CENTER",
-        cssClass: "hotspot-pin info",
         pitch: 1.8,
         yaw: -310.9,
       },
       {
         type: "info",
         locationId: "B3-F1-DISCIPLINE-OFFICE",
-        cssClass: "hotspot-pin info",
         pitch: 0.6,
         yaw: -135.3,
       },
@@ -230,14 +226,12 @@ const sr3Floor1 = {
       {
         type: "info",
         locationId: "B3-F1-ACCREDITATION-ROOM",
-        cssClass: "hotspot-pin info",
         pitch: -1.8,
         yaw: 236.6,
       },
       {
         type: "info",
         locationId: "B3-F1-CENTER-FOR-GUIADANCE-SERVICES",
-        cssClass: "hotspot-pin info",
         pitch: -0.4,
         yaw: 318.9,
       },
@@ -284,7 +278,6 @@ const sr3Floor1 = {
       {
         type: "info",
         locationId: "B3-F1-PROGRAM-HEAD-OFFICE",
-        cssClass: "hotspot-pin info",
         pitch: -2.4,
         yaw: -82.8,
       },
@@ -408,7 +401,6 @@ const sr3Floor1 = {
       {
         type: "info",
         locationId: "B3-F1-RESTROOM-WOMEN",
-        cssClass: "hotspot-pin info",
         pitch: -4.7,
         yaw: -241,
       },

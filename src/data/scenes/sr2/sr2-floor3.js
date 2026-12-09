@@ -32,21 +32,18 @@ const sr2Floor3 = {
       {
         type: "info",
         locationId: "B2-F3-ELEVATOR",
-        cssClass: "hotspot-pin elevator",
         pitch: -6,
         yaw: 262,
       },
       {
         type: "info",
         locationId: "B2-F3-ROOM-303",
-        cssClass: "hotspot-pin info",
         pitch: -6,
         yaw: 108,
       },
       {
         type: "info",
         text: "Nursing Skills Lab 4",
-        cssClass: "hotspot-pin info",
         pitch: -4.6,
         yaw: 14.3,
         description: "",
@@ -94,21 +91,18 @@ const sr2Floor3 = {
       {
         type: "info",
         locationId: "B2-F3-ROOM-304",
-        cssClass: "hotspot-pin info",
         pitch: -4.8,
         yaw: 108,
       },
       {
         type: "info",
         locationId: "B2-F3-ROOM-304",
-        cssClass: "hotspot-pin info",
         pitch: -5.8,
         yaw: 223.8,
       },
       {
         type: "info",
         locationId: "B2-F3-ROOM-305",
-        cssClass: "hotspot-pin info",
         pitch: -5,
         yaw: -118.4,
       },
@@ -145,28 +139,24 @@ const sr2Floor3 = {
       {
         type: "info",
         locationId: "B2-F3-ROOM-305",
-        cssClass: "hotspot-pin info",
         pitch: -1.8,
         yaw: 100.4,
       },
       {
         type: "info",
         locationId: "B2-F3-ROOM-305",
-        cssClass: "hotspot-pin info",
         pitch: -5.8,
         yaw: 185.9,
       },
       {
         type: "info",
         locationId: "B2-F3-MEETING-ROOM",
-        cssClass: "hotspot-pin info",
         pitch: -1.5,
         yaw: 57.9,
       },
       {
         type: "info",
         locationId: "B2-F3-FACULTY-ROOM",
-        cssClass: "hotspot-pin info",
         pitch: -2,
         yaw: -69,
       },
@@ -203,14 +193,12 @@ const sr2Floor3 = {
       {
         type: "info",
         locationId: "B2-F3-ROOM-301",
-        cssClass: "hotspot-pin info",
         pitch: -4.8,
         yaw: 47,
       },
       {
         type: "info",
         locationId: "B2-F3-CSR",
-        cssClass: "hotspot-pin info",
         pitch: -4.3,
         yaw: 125.9,
       },
@@ -247,7 +235,6 @@ const sr2Floor3 = {
       {
         type: "info",
         text: "Nursing Skills Lab 3",
-        cssClass: "hotspot-pin info",
         pitch: -13.4,
         yaw: 92.9,
         description: "",
@@ -334,7 +321,6 @@ const sr2Floor3 = {
       {
         type: "info",
         text: "Nursing Skills Lab 4",
-        cssClass: "hotspot-pin info",
         pitch: -4.8,
         yaw: 86.4,
         description: "",
@@ -403,14 +389,12 @@ const sr2Floor3 = {
       {
         type: "info",
         locationId: "B2-F3-RESTROOM-MEN",
-        cssClass: "hotspot-pin men-restroom",
         pitch: -1,
         yaw: 106.9,
       },
       {
         type: "info",
         locationId: "B2-F3-RESTROOM-WOMEN",
-        cssClass: "hotspot-pin women-restroom",
         pitch: -1.5,
         yaw: 113.8,
       },

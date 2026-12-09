@@ -1,6 +1,9 @@
+@import "./locations.css";
+
 .hotspot-pin {
   width: 35px;
   height: 35px;
+  box-sizing: border-box;
   border-radius: 50%;
   background-color: rgba(255, 255, 255, 0.8);
   border: 2px solid #000000;
@@ -8,12 +11,12 @@
   cursor: pointer;
 }
 
-/* Inner Icon Layer */
+/* Inner Icon Layer - Shrinks any SVG/PNG to fit cleanly inside */
 .hotspot-pin::before {
   content: "";
   position: absolute;
-  inset: 0;
-  background-size: 60%;
+  inset: 6px; /* Controls inner padding around the icon */
+  background-size: contain;
   background-repeat: no-repeat;
   background-position: center;
 }
@@ -23,55 +26,54 @@
   transform: scaleX(-1);
 }
 
-/* Individual Pin Icons */
-.enter-door::before {
-  background-image: url('/public/pin_icons/enter-door.png');
+/* Navigation / Scene Pin Icons */
+.enter-door::before  { background-image: url('/pin_icons/enter-door.png'); }
+.exit-door::before   { background-image: url('/pin_icons/exit-door.png'); }
+.move::before        { background-image: url('/pin_icons/move.png'); }
+.stairs-up::before   { background-image: url('/pin_icons/stairs-up.png'); }
+.stairs-down::before { background-image: url('/pin_icons/stairs-down.png'); }
+.corner-move::before { background-image: url('/pin_icons/corner-move.png'); }
+
+/* Default Info Pin (Fallback if no locationType is matched) */
+.hotspot-pin.info {
+  background-color: #000000;
+  border-color: #ffffff;
 }
 
-.exit-door::before {
-  background-image: url('/public/pin_icons/exit-door.png');
-}
+/* Category Info Pins (Automatically assigned by withInfoHandlers.js) */
+.hotspot-pin.info.facility       { background-color: var(--color-facility); }
+.hotspot-pin.info.facility::before       { background-image: var(--icon-facility); }
 
-.move::before {
-  background-image: url('/public/pin_icons/move.png');
-}
+.hotspot-pin.info.faculty        { background-color: var(--color-faculty); }
+.hotspot-pin.info.faculty::before        { background-image: var(--icon-faculty); }
 
-.info {
-  background-color: #2272fe;
-}
-.info::before {
-  background-image: url('/public/pin_icons/info.png');
-}
+.hotspot-pin.info.restroom-men   { background-color: var(--color-restroom); }
+.hotspot-pin.info.restroom-men::before   { background-image: var(--icon-restroom-men); }
 
-.elevator {
-  background-color: #2272fe;
-}
-.elevator::before {
-  background-image: url('/public/pin_icons/elevator.png');
-}
+.hotspot-pin.info.restroom-women { background-color: var(--color-restroom); }
+.hotspot-pin.info.restroom-women::before { background-image: var(--icon-restroom-women); }
 
-.stairs-up::before {
-  background-image: url('/public/pin_icons/stairs-up.png');
-}
+.hotspot-pin.info.elevator       { background-color: var(--color-elevator); }
+.hotspot-pin.info.elevator::before       { background-image: var(--icon-elevator); }
 
-.stairs-down::before {
-  background-image: url('/public/pin_icons/stairs-down.png');
-}
+.hotspot-pin.info.classroom      { background-color: var(--color-classroom); }
+.hotspot-pin.info.classroom::before      { background-image: var(--icon-classroom); }
 
-.men-restroom {
-  background-color: #2272fe;
-}
-.men-restroom::before {
-  background-image: url('/public/pin_icons/men-restroom.png');
-}
+.hotspot-pin.info.laboratory     { background-color: var(--color-laboratory); }
+.hotspot-pin.info.laboratory::before     { background-image: var(--icon-laboratory); }
 
-.women-restroom {
-  background-color: #2272fe;
-}
-.women-restroom::before {
-  background-image: url('/public/pin_icons/women-restroom.png');
-}
+.hotspot-pin.info.food           { background-color: var(--color-food); }
+.hotspot-pin.info.food::before           { background-image: var(--icon-food); }
 
-.corner-move::before {
-  background-image: url('/public/pin_icons/corner-move.png');
+/* Shrink pins automatically on mobile / tablet screens */
+@media (max-width: 768px) {
+  .hotspot-pin {
+    width: 26px;
+    height: 26px;
+    border-width: 1.5px;
+  }
+
+  .hotspot-pin::before {
+    inset: 4px;
+  }
 }

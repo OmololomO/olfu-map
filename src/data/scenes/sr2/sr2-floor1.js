@@ -32,14 +32,12 @@ const sr2Floor1 = {
       {
         type: "info",
         locationId: "B2-F1-DISCUSSION-ROOM-1",
-        cssClass: "hotspot-pin info",
         pitch: -3,
         yaw: 73.2,
       },
       {
         type: "info",
         locationId: "B2-F1-DISCUSSION-ROOM-2",
-        cssClass: "hotspot-pin info",
         pitch: -3,
         yaw: 98.3,
       },
@@ -76,7 +74,6 @@ const sr2Floor1 = {
       {
         type: "info",
         locationId: "B2-F1-STACK-ROOM",
-        cssClass: "hotspot-pin info",
         pitch: -1,
         yaw: 0.6,
       },
@@ -221,7 +218,6 @@ const sr2Floor1 = {
       {
         type: "info",
         locationId: "B2-F1-ELEVATOR",
-        cssClass: "hotspot-pin elevator",
         pitch: 0,
         yaw: 166.5,
       },
@@ -268,14 +264,12 @@ const sr2Floor1 = {
       {
         type: "info",
         locationId: "B2-F1-RESTROOM-MEN",
-        cssClass: "hotspot-pin men-restroom",
         pitch: -2.9,
         yaw: 194.5,
       },
       {
         type: "info",
         locationId: "B2-F1-RESTROOM-WOMEN",
-        cssClass: "hotspot-pin women-restroom",
         pitch: -2.9,
         yaw: 200.8,
       },

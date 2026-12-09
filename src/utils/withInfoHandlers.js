@@ -1,9 +1,10 @@
-// Gives info hotspots a click handler, and fills in their text from locations.js.
+// Gives info hotspots a click handler, fills in their text from locations.js,
+// and automatically assigns their category cssClass.
 //
 // An info hotspot can point to a location by its id:
-//   { type: "info", locationId: "admission-office", cssClass: "hotspot-pin info", pitch: 0, yaw: 126 }
-// Its title and description then come from that location, so they are only written once.
-// A text or description written on the hotspot itself still wins.
+//   { type: "info", locationId: "admission-office", pitch: 0, yaw: 126 }
+// Its title, description, and cssClass then come from that location.
+// A text, description, or cssClass written on the hotspot itself still wins.
 //
 // onInfoClick receives { sceneId, title, description } when an info hotspot is clicked.
 export default function withInfoHandlers(scenes, locations = {}, onInfoClick) {
@@ -26,9 +27,24 @@ export default function withInfoHandlers(scenes, locations = {}, onInfoClick) {
         const title = hotspot.text || location?.title;
         const description = hotspot.description || location?.description;
 
+        // Check locationId for restroom-women or restroom-men first, otherwise use locationType
+        const idLower = hotspot.locationId?.toLowerCase() || "";
+        let typeClass = location?.locationType || "";
+
+        if (idLower.includes("restroom-women")) {
+          typeClass = "restroom-women";
+        } else if (idLower.includes("restroom-men")) {
+          typeClass = "restroom-men";
+        }
+
+        const cssClass =
+          hotspot.cssClass ||
+          (typeClass ? `hotspot-pin info ${typeClass}` : "hotspot-pin info");
+
         return {
           ...hotspot,
-          text: title, // Pannellum shows this as the hover tooltip
+          text: title,
+          cssClass,
           clickHandlerFunc: () => onInfoClick({ sceneId, title, description }),
         };
       }),

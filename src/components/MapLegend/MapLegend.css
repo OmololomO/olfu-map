@@ -1,3 +1,4 @@
+@import "../../data/locations.css";
 
 .map-legend {
   position: absolute;
@@ -53,12 +54,12 @@
   color: #333;
 }
 
-/* Legend Marker Colors */
+/* Legend Marker Base */
 .legend-marker {
   width: 24px;
   height: 24px;
   flex-shrink: 0;
-  display: flex;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
   border-radius: 50%;
@@ -67,9 +68,13 @@
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
 }
 
-.legend-marker svg {
-  width: 15px;
-  height: 15px;
+.legend-marker::before {
+  content: "";
+  width: 14px;
+  height: 14px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
 }
 
 /* Navigation Point */
@@ -77,37 +82,30 @@
   width: 14px;
   height: 14px;
   margin: 5px;
-  background: #1565c0;
+  background-color: var(--color-navigation);
 }
 
-/* Location Categories */
-.legend-faculty {
-  background: #7b1fa2;
+.legend-navigation::before {
+  content: none;
 }
 
-.legend-facility {
-  background: #963d32;
-}
+/* Location Categories (Colors) */
+.legend-faculty    { background-color: var(--color-faculty); }
+.legend-facility   { background-color: var(--color-facility); }
+.legend-restroom   { background-color: var(--color-restroom); }
+.legend-elevator   { background-color: var(--color-elevator); }
+.legend-classroom  { background-color: var(--color-classroom); }
+.legend-laboratory { background-color: var(--color-laboratory); }
+.legend-food       { background-color: var(--color-food); }
 
-.legend-restroom {
-  background: #3103ff;
-}
-
-.legend-elevator {
-  background: #455a64; ;
-}
-
-.legend-classroom {
-  background: #397a56;
-}
-
-.legend-laboratory {
-  background: #0277bd;
-}
-
-.legend-food {
-  background: #ef6c00;
-}
+/* Category Icons */
+.legend-faculty::before    { background-image: var(--icon-faculty); }
+.legend-facility::before   { background-image: var(--icon-facility); }
+.legend-restroom::before   { background-image: var(--icon-restroom); }
+.legend-elevator::before   { background-image: var(--icon-elevator); }
+.legend-classroom::before  { background-image: var(--icon-classroom); }
+.legend-laboratory::before { background-image: var(--icon-laboratory); }
+.legend-food::before       { background-image: var(--icon-food); }
 
 /* Responsive Map Legend */
 @media (max-width: 768px) {
@@ -137,7 +135,7 @@
     height: 21px;
   }
 
-  .legend-marker svg {
+  .legend-marker::before {
     width: 13px;
     height: 13px;
   }

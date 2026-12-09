@@ -1,19 +1,27 @@
+@import "../../data/locations.css";
+
 .pin {
   position: absolute;
-  width: 14px; height: 14px;
+  width: 14px;
+  height: 14px;
   border-radius: 50%;
   border: 2px solid #fff;
-  background: #1565c0;
+  background: var(--color-navigation);
   padding: 0;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
 }
-.pin.active { background: #d32f2f; width: 18px; height: 18px; z-index: 1; }
 
-.pin:hover {
-  width: 18px; height: 18px;
+.pin.active {
+  background: #d32f2f;
+  width: 18px;
+  height: 18px;
+  z-index: 1;
 }
 
-
+.pin:hover {
+  width: 18px;
+  height: 18px;
+}
 
 /* Facility and room markers */
 .location-marker {
@@ -30,15 +38,14 @@
   z-index: 2;
 }
 
-/* Marker Colors */
-.facility-marker   { --marker-color: #963d32; }
-.faculty-marker    { --marker-color: #7b1fa2; }
-.restroom-marker   { --marker-color: #3103ff; }
-.elevator-marker   { --marker-color: #455a64; }
-.classroom-marker  { --marker-color: #397a56; }
-.laboratory-marker { --marker-color: #0277bd; }
-.food-marker       { --marker-color: #ef6c00; }
-
+/* Marker Colors (Linked to theme.css) */
+.facility-marker   { --marker-color: var(--color-facility); }
+.faculty-marker    { --marker-color: var(--color-faculty); }
+.restroom-marker   { --marker-color: var(--color-restroom); }
+.elevator-marker   { --marker-color: var(--color-elevator); }
+.classroom-marker  { --marker-color: var(--color-classroom); }
+.laboratory-marker { --marker-color: var(--color-laboratory); }
+.food-marker       { --marker-color: var(--color-food); }
 
 /* Icon */
 .location-icon {
@@ -55,16 +62,28 @@
   flex-shrink: 0;
 }
 
-.location-icon svg {
+.location-icon::before {
+  content: "";
   width: 14px;
   height: 14px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
 }
 
+/* Category Icons (Linked to theme.css) */
+.location-icon.facility::before   { background-image: var(--icon-facility); }
+.location-icon.faculty::before    { background-image: var(--icon-faculty); }
+.location-icon.restroom::before   { background-image: var(--icon-restroom); }
+.location-icon.elevator::before   { background-image: var(--icon-elevator); }
+.location-icon.classroom::before  { background-image: var(--icon-classroom); }
+.location-icon.laboratory::before { background-image: var(--icon-laboratory); }
+.location-icon.food::before       { background-image: var(--icon-food); }
 
 /* Labels */
 .location-label {
   position: absolute;
-  left: 28px;  
+  left: 28px;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -105,9 +124,10 @@
   filter: brightness(1.15);
 }
 
+/* Building Pins */
 .building-pin {
   position: absolute;
-  display: flex;             /* Centers the SVG icon inside the circle */
+  display: flex;
   align-items: center;
   justify-content: center;
   width: 28px;
@@ -115,7 +135,7 @@
   padding: 0;
   border: 2px solid #fff;
   border-radius: 50%;
-  background: #2e7d32;
+  background: #00695c;
   color: #fff;
   font-size: 0.7rem;
   font-weight: 700;
@@ -146,7 +166,7 @@
 .building-name {
   padding: 3px 6px;
   border-radius: 4px;
-  background: #2e7d32;
+  background: #00695c;
   color: #fff;
   font-size: 0.65rem;
   font-weight: 600;
@@ -162,11 +182,10 @@
   margin-left: 5px;
   padding: 2px 5px;
   border-radius: 4px;
-  background: #1565c0;
+  background: var(--color-navigation);
   color: #fff;
   font-size: 11px;
   font-weight: 600;
   white-space: nowrap;
   pointer-events: none;
 }
-
