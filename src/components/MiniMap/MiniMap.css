@@ -49,3 +49,14 @@
   left: 4px; 
   bottom: 4px
 }
+
+.minimap-exit {
+  position: absolute; 
+  left: 4px; 
+  top: 4px;
+  width: 28px; height: 28px; padding: 0;
+  border: 0; border-radius: 6px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
+  line-height: 1;
+}

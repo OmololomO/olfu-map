@@ -27,10 +27,12 @@ function App() {
   const [selectedInfo, setSelectedInfo] = useState(null);
   const [devMode, setDevMode] = useState(false);
   const [locationFilter, setLocationFilter] = useState("all");
+  const [showOutsideMinimap, setShowOutsideMinimap] = useState(false);
 
   const info = selectedInfo?.sceneId === sceneId ? selectedInfo : null;
   const currentBuilding = scenes[sceneId]?.building;
-  const activeMapBuilding = view === "map" ? mapBuilding : currentBuilding;
+  const minimapBuilding = showOutsideMinimap ? "Outside" : currentBuilding;
+  const activeMapBuilding = view === "map" ? mapBuilding : minimapBuilding;
   const lastMapView = useRef(null);
   const mapSrc = BUILDING_MAPS[activeMapBuilding]?.[floor] || FLOOR_MAPS[floor];
 
@@ -45,6 +47,7 @@ function App() {
   useEffect(() => {
     const sceneFloor = scenes[sceneId]?.floor;
     if (sceneFloor) setFloor(sceneFloor);
+    setShowOutsideMinimap(false);
   }, [sceneId]);
 
   // Go To Scene In Tour Mode
@@ -52,6 +55,7 @@ function App() {
     setSceneId(id);
     setSelectedInfo(null);
     setMapFocus(null);
+    setShowOutsideMinimap(false);
     setView("tour");
   }
 
@@ -151,7 +155,6 @@ function App() {
       </header>
 
       {/* Main Content(Tour/Map) */}
-
       <main className="stage">
         {view === "tour" ? (
           <>
@@ -170,7 +173,7 @@ function App() {
               locations={locations}
               mainBuildings={mainBuildings}
               floor={floor}
-              building={currentBuilding}
+              building={minimapBuilding}
               mapSrc={mapSrc}
               onFloorChange={setFloor}
               startingSceneID={sceneId}
@@ -178,6 +181,7 @@ function App() {
               onLocationClick={focusLocationOnTour}
               devMode={devMode}
               focus={mapFocus}
+              onExitBuildingFloor={() => setShowOutsideMinimap(true)}
             />
           </>
         ) : (

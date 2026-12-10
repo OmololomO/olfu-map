@@ -18,6 +18,7 @@ export default function MiniMap({
   devMode,
   focus,
   mapSrc = FLOOR_MAPS[floor],
+  onExitBuildingFloor,
 }) {
   const [isExpanded, setIsExpanded] = useState(false);
   const savedPositions = useRef({});
@@ -44,7 +45,7 @@ export default function MiniMap({
 
   const centeredPin =
     building === "Outside" || building === "Canteen"
-      ? centerScene?.map
+      ? activeScene?.map ?? centerScene?.map
       : centerScene?.buildingMap;
 
   const { viewportRef, contentRef, contentStyle, view, dragged, bind, zoomBy, focusOn } =
@@ -105,6 +106,15 @@ export default function MiniMap({
             />
           </div>
         </div>
+        {building !== "Outside" && building !== "Canteen" && (
+          <button
+            type="button"
+            className="minimap-exit"
+            onClick={onExitBuildingFloor}
+          >
+            ×
+          </button>
+        )}
 
         <button
           className="minimap-toggle"
@@ -123,7 +133,8 @@ export default function MiniMap({
             floors={availableFloors}
             currentFloor={floor}
             onChange={(nextFloor) => {
-              savedPositions.current[centerKey] = {
+              // open the new floor at the spot coords being looked at
+              savedPositions.current[`${building}-${nextFloor}`] = {
                 centerX: view.centerX,
                 centerY: view.centerY,
               };
